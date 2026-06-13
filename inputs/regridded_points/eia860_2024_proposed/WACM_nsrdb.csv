@@ -1,0 +1,14 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+391674,756.0,37.05,-108.98,1489,United States,Colorado,Montezuma,-7,08083
+396885,110.0,37.69,-108.74,2137,United States,Colorado,Dolores,-7,08033
+396891,280.0,37.45,-108.74,2051,United States,Colorado,Montezuma,-7,08083
+413612,80.0,38.73,-107.98,1590,United States,Colorado,Delta,-7,08029
+463373,499.0,42.89,-105.82,1579,United States,Wyoming,Converse,-7,56009
+479485,4.5,40.09,-105.18,1559,United States,Colorado,Boulder,-7,08013
+486689,200.0,38.37,-104.9,1588,United States,Colorado,Pueblo,-7,08101
+490743,5.0,40.33,-104.74,1440,United States,Colorado,Weld,-7,08123
+492793,5.0,40.45,-104.66,1437,United States,Colorado,Weld,-7,08123
+496868,163.0,41.85,-104.5,1374,United States,Wyoming,Goshen,-7,56015
+499978,400.0,41.05,-104.38,1671,United States,Wyoming,Laramie,-7,56021
+519704,8.7,40.29,-103.62,1286,United States,Colorado,Morgan,-7,08087
+742768,300.0,37.93,-94.98,321,United States,Kansas,Bourbon,-6,20011

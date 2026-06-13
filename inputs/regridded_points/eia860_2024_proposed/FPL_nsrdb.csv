@@ -1,0 +1,34 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+932273,74.5,30.93,-86.22,88,United States,Florida,Walton,-6,12131
+951062,75.0,30.89,-85.3,43,United States,Florida,Jackson,-6,12063
+951898,298.0,30.45,-85.26,50,United States,Florida,Calhoun,-6,12013
+953549,74.5,30.49,-85.18,38,United States,Florida,Calhoun,-6,12013
+992769,74.5,30.37,-83.34,35,United States,Florida,Madison,-5,12079
+1009334,74.5,30.17,-82.54,59,United States,Florida,Columbia,-5,12023
+1016701,74.5,30.33,-82.18,40,United States,Florida,Baker,-5,12003
+1018423,74.5,27.41,-82.1,25,United States,Florida,Manatee,-5,12081
+1018424,74.5,27.37,-82.1,23,United States,Florida,Manatee,-5,12081
+1022436,74.5,30.53,-81.9,26,United States,Florida,Nassau,-5,12089
+1024168,74.5,27.13,-81.82,17,United States,Florida,Desoto,-5,12027
+1024169,74.5,27.09,-81.82,17,United States,Florida,Desoto,-5,12027
+1024986,223.5,27.29,-81.78,28,United States,Florida,Desoto,-5,12027
+1024993,74.5,27.01,-81.78,13,United States,Florida,Charlotte,-5,12015
+1030862,74.5,26.49,-81.5,14,United States,Florida,Collier,-5,12021
+1031730,74.5,26.49,-81.46,17,United States,Florida,Collier,-5,12021
+1036141,74.5,26.77,-81.26,11,United States,Florida,Glades,-5,12043
+1037939,74.5,26.77,-81.18,9,United States,Florida,Glades,-5,12043
+1041532,74.5,26.41,-81.02,13,United States,Florida,Hendry,-5,12051
+1046012,74.5,27.45,-80.82,23,United States,Florida,Okeechobee,-5,12093
+1046016,74.5,27.29,-80.82,14,United States,Florida,Okeechobee,-5,12093
+1046904,74.5,27.29,-80.78,16,United States,Florida,Okeechobee,-5,12093
+1047802,74.5,27.49,-80.74,20,United States,Florida,Okeechobee,-5,12093
+1048695,74.5,27.85,-80.7,10,United States,Florida,Brevard,-5,12009
+1049605,74.5,27.85,-80.66,10,United States,Florida,Brevard,-5,12009
+1050522,74.5,27.57,-80.62,11,United States,Florida,Indian River,-5,12061
+1051432,74.5,27.53,-80.58,11,United States,Florida,Saint Lucie,-5,12111
+1051433,74.5,27.49,-80.58,12,United States,Florida,Saint Lucie,-5,12111
+1051434,74.5,27.45,-80.58,13,United States,Florida,Saint Lucie,-5,12111
+1052389,74.5,25.53,-80.54,8,United States,Florida,Miami-Dade,-5,12086
+1053247,74.5,27.49,-80.5,11,United States,Florida,Saint Lucie,-5,12111
+1055055,74.5,26.77,-80.42,8,United States,Florida,Palm Beach,-5,12099
+1055946,74.5,27.05,-80.38,12,United States,Florida,Martin,-5,12085

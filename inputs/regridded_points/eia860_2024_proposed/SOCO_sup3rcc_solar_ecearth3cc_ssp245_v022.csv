@@ -1,0 +1,22 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code
+1388369,4.5,34.28765,-87.69375,257,0,United States,Alabama,Marion,-6.0,1,01093
+1450526,200.0,33.529755,-86.09062,160,0,United States,Alabama,Talladega,-6.0,1,01121
+1457557,250.0,33.44554,-82.40625,146,0,United States,Georgia,McDuffie,-5.0,1,13189
+1475934,80.0,33.22098,-83.05312,163,0,United States,Georgia,Hancock,-5.0,1,13141
+1494345,50.0,32.99642,-82.74375,129,0,United States,Georgia,Washington,-5.0,1,13303
+1508157,260.0,32.828,-82.40625,87,0,United States,Georgia,Jefferson,-5.0,1,13163
+1528832,150.0,32.57537,-83.109375,112,0,United States,Georgia,Laurens,-5.0,1,13175
+1538057,150.0,32.46309,-82.40625,69,0,United States,Georgia,Emanuel,-5.0,1,13107
+1549386,80.0,32.32274,-87.21562,57,0,United States,Alabama,Dallas,-6.0,1,01047
+1549415,80.0,32.32274,-86.4,50,0,United States,Alabama,Montgomery,-6.0,1,01101
+1554018,80.0,32.2666,-86.31563,72,0,United States,Alabama,Montgomery,-6.0,1,01101
+1572325,150.0,32.04204,-88.93125,102,0,United States,Mississippi,Jasper,-6.0,1,28061
+1577117,80.0,31.9859,-83.53125,120,0,United States,Georgia,Wilcox,-5.0,1,13315
+1581720,90.0,31.92976,-83.44688,116,0,United States,Georgia,Wilcox,-5.0,1,13315
+1600184,150.0,31.705196,-81.64687,24,0,United States,Georgia,Long,-5.0,1,13183
+1616259,300.0,31.508703,-82.35,52,0,United States,Georgia,Bacon,-5.0,1,13005
+1622969,160.0,31.424492,-87.69375,43,0,United States,Alabama,Clarke,-6.0,1,01025
+1630080,2100.0,31.340282,-81.75938,8,0,United States,Georgia,Brantley,-5.0,1,13025
+1655181,80.0,31.03151,-87.35625,89,0,United States,Alabama,Escambia,-6.0,1,01053
+1662047,8.3,30.9473,-88.3125,78,0,United States,Alabama,Mobile,-6.0,1,01097
+1708068,80.0,30.3859,-87.72188,21,0,United States,Alabama,Baldwin,-6.0,1,01003

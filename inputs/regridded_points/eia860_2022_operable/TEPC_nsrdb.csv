@@ -1,0 +1,26 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+283066,4.4,35.29,-114.02,1082,United States,Arizona,Mohave,-7,04015
+283067,1.0,35.25,-114.02,1042,United States,Arizona,Mohave,-7,04015
+285460,55.0,35.37,-113.9,975,United States,Arizona,Mohave,-7,04015
+340323,25.0,32.37,-111.3,622,United States,Arizona,Pima,-7,04019
+341199,20.0,32.37,-111.26,625,United States,Arizona,Pima,-7,04019
+341202,4.0,32.25,-111.26,675,United States,Arizona,Pima,-7,04019
+346511,1.3,32.33,-111.02,718,United States,Arizona,Pima,-7,04019
+346512,1.1,32.29,-111.02,696,United States,Arizona,Pima,-7,04019
+346532,6.0,31.49,-111.02,1053,United States,Arizona,Santa Cruz,-7,04023
+347408,4.3999999999999995,32.37,-110.98,822,United States,Arizona,Pima,-7,04019
+347411,1.0,32.25,-110.98,723,United States,Arizona,Pima,-7,04019
+347414,1.3,32.13,-110.98,764,United States,Arizona,Pima,-7,04019
+347417,29.0,32.01,-110.98,824,United States,Arizona,Pima,-7,04019
+348317,16.0,32.01,-110.94,820,United States,Arizona,Pima,-7,04019
+349214,12.6,32.17,-110.9,791,United States,Arizona,Pima,-7,04019
+349217,130.0,32.05,-110.9,839,United States,Arizona,Pima,-7,04019
+350116,3.0,32.17,-110.86,814,United States,Arizona,Pima,-7,04019
+350117,22.5,32.13,-110.86,831,United States,Arizona,Pima,-7,04019
+351010,1.1,32.17,-110.82,832,United States,Arizona,Pima,-7,04019
+351011,7.1,32.13,-110.82,857,United States,Arizona,Pima,-7,04019
+351012,16.1,32.09,-110.82,868,United States,Arizona,Pima,-7,04019
+361671,17.7,31.57,-110.34,1424,United States,Arizona,Cochise,-7,04003
+366928,51.0,32.29,-110.1,1530,United States,Arizona,Cochise,-7,04003
+367814,30.0,32.13,-110.06,1441,United States,Arizona,Cochise,-7,04003
+387340,13.4,34.33,-109.18,2098,United States,Arizona,Apache,-7,04001

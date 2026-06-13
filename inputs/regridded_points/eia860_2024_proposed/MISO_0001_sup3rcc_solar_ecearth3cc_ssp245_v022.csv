@@ -1,0 +1,23 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code,ba_code,ba_number
+302505,50.0,47.53672,-95.11875,432,0,United States,Minnesota,Beltrami,-6.0,1,27007,MISO_0001,0001
+376047,1.0,46.63848,-96.75,282,0,United States,Minnesota,Clay,-6.0,1,27027,MISO_0001,0001
+394444,295.1,46.41392,-96.83437,291,0,United States,North Dakota,Richland,-6.0,1,38077,MISO_0001,0001
+458923,1.0,45.62796,-94.6125,378,0,United States,Minnesota,Stearns,-6.0,1,27145,MISO_0001,0001
+458943,1.0,45.62796,-94.05,323,0,United States,Minnesota,Benton,-6.0,1,27009,MISO_0001,0001
+470485,1.0,45.48761,-92.86875,255,0,United States,Minnesota,Chisago,-6.0,1,27025,MISO_0001,0001
+475044,251.0,45.43147,-94.02187,299,0,United States,Minnesota,Sherburne,-6.0,1,27141,MISO_0001,0001
+479649,237.1,45.37533,-93.88125,295,0,United States,Minnesota,Sherburne,-6.0,1,27141,MISO_0001,0001
+511784,1.0,44.982346,-95.70937,307,0,United States,Minnesota,Chippewa,-6.0,1,27023,MISO_0001,0001
+516402,1.0,44.926205,-95.203125,330,0,United States,Minnesota,Kandiyohi,-6.0,1,27067,MISO_0001,0001
+527882,1.0,44.785854,-95.765625,325,0,United States,Minnesota,Yellow Medicine,-6.0,1,27173,MISO_0001,0001
+527892,1.0,44.785854,-95.484375,317,0,United States,Minnesota,Chippewa,-6.0,1,27023,MISO_0001,0001
+527906,1.0,44.785854,-95.09062,329,0,United States,Minnesota,Renville,-6.0,1,27129,MISO_0001,0001
+527944,0.9,44.785854,-94.02187,303,0,United States,Minnesota,McLeod,-6.0,1,27085,MISO_0001,0001
+548613,1.0,44.53322,-94.89375,306,0,United States,Minnesota,Renville,-6.0,1,27129,MISO_0001,0001
+553273,1.0,44.47708,-93.20625,304,0,United States,Minnesota,Dakota,-6.0,1,27037,MISO_0001,0001
+557875,1.0,44.42094,-93.15,325,0,United States,Minnesota,Rice,-6.0,1,27131,MISO_0001,0001
+562515,1.0,44.3648,-92.025,216,0,United States,Minnesota,Wabasha,-6.0,1,27157,MISO_0001,0001
+564816,2.0,44.33673,-91.99687,206,0,United States,Minnesota,Wabasha,-6.0,1,27157,MISO_0001,0001
+587791,1.0,44.05603,-92.7,378,0,United States,Minnesota,Dodge,-6.0,1,27039,MISO_0001,0001
+592262,1.0,43.99989,-96.328125,519,0,United States,Minnesota,Pipestone,-6.0,1,27117,MISO_0001,0001
+594577,1.0,43.97182,-95.90625,507,0,United States,Minnesota,Murray,-6.0,1,27101,MISO_0001,0001

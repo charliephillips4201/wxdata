@@ -1,0 +1,4 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+1012620,1.2,29.61,-82.38,34,United States,Florida,Alachua,-5,12001
+1013431,1.6,29.69,-82.34,62,United States,Florida,Alachua,-5,12001
+1014246,2.0,29.69,-82.3,60,United States,Florida,Alachua,-5,12001

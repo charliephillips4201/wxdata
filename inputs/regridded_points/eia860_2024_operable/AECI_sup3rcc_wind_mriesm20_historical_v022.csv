@@ -1,0 +1,9 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+366565,50.4,40.440884,-95.49,335,0,United States,Missouri,Atchison,-6.0,1,29005
+368039,5.0,40.396027,-95.535,329,0,United States,Missouri,Atchison,-6.0,1,29005
+369528,242.0,40.351166,-94.905,343,0,United States,Missouri,Nodaway,-6.0,1,29147
+372477,236.5,40.261448,-94.95,337,0,United States,Missouri,Nodaway,-6.0,1,29147
+372483,50.4,40.261448,-94.68,307,0,United States,Missouri,Nodaway,-6.0,1,29147
+378387,56.7,40.08201,-94.5,311,0,United States,Missouri,Gentry,-6.0,1,29075
+381337,168.0,39.992287,-94.5,316,0,United States,Missouri,De Kalb,-6.0,1,29063
+488963,150.4,36.71755,-96.705,312,0,United States,Oklahoma,Osage,-6.0,1,40113

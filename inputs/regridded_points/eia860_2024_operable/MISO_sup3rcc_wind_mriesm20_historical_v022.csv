@@ -1,0 +1,305 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code,miso_lrz
+86223,150.0,48.96417,-99.63,556,0,United States,North Dakota,Rolette,-6.0,1,38079,LRZ1
+96577,199.5,48.650154,-98.325,499,0,United States,North Dakota,Cavalier,-6.0,1,38019,LRZ1
+100966,149.0,48.515575,-99.945,490,0,United States,North Dakota,Pierce,-6.0,1,38069,LRZ1
+115694,11.9,48.066982,-100.935,486,0,United States,North Dakota,McHenry,-6.0,1,38049,LRZ1
+121697,4.6,47.887547,-96.3,315,0,United States,Minnesota,Red Lake,-6.0,1,27125,LRZ1
+123069,100.0,47.842686,-100.935,642,0,United States,North Dakota,McLean,-6.0,1,38055,LRZ1
+132104,25.0,47.573532,-92.61,542,0,United States,Minnesota,Saint Louis,-6.0,1,27137,LRZ1
+139361,49.5,47.34923,-97.92,468,0,United States,North Dakota,Steele,-6.0,1,38091,LRZ1
+140836,120.0,47.304375,-97.92,454,0,United States,North Dakota,Steele,-6.0,1,38091,LRZ1
+145188,98.6,47.169796,-101.205,632,0,United States,North Dakota,Oliver,-7.0,1,38065,LRZ1
+145246,200.0,47.169796,-98.595,475,0,United States,North Dakota,Stutsman,-6.0,1,38093,LRZ1
+146673,49.5,47.124935,-100.755,641,0,United States,North Dakota,Burleigh,-6.0,1,38015,LRZ1
+146674,151.9,47.124935,-100.71,663,0,United States,North Dakota,Burleigh,-6.0,1,38015,LRZ1
+146737,258.9,47.124935,-97.875,421,0,United States,North Dakota,Barnes,-6.0,1,38003,LRZ1
+151080,496.8,46.990356,-101.565,693,0,United States,North Dakota,Oliver,-7.0,1,38065,LRZ1
+151194,1.9,46.990356,-96.435,322,0,United States,Minnesota,Clay,-6.0,1,27027,LRZ1
+152549,106.7,46.945496,-101.835,667,0,United States,North Dakota,Morton,-7.0,1,38059,LRZ1
+152564,99.3,46.945496,-101.16,664,0,United States,North Dakota,Morton,-7.0,1,38059,LRZ1
+160049,51.8,46.7212,-96.21,421,0,United States,Minnesota,Clay,-6.0,1,27027,LRZ1
+167425,2.0,46.496902,-96.165,398,0,United States,Minnesota,Otter Tail,-6.0,1,27111,LRZ1
+171764,200.0,46.362324,-100.035,640,0,United States,North Dakota,Emmons,-6.0,1,38029,LRZ1
+173264,61.5,46.317463,-98.91,593,0,United States,North Dakota,Lamoure,-6.0,1,38045,LRZ1
+174622,30.0,46.272606,-104.175,942,0,United States,Montana,Fallon,-7.0,1,30025,LRZ1
+176106,19.5,46.227745,-103.77,877,0,United States,North Dakota,Bowman,-7.0,1,38011,LRZ1
+180558,155.5,46.093166,-102.555,797,0,United States,North Dakota,Adams,-7.0,1,38001,LRZ1
+180636,150.0,46.093166,-99.045,626,0,United States,North Dakota,McIntosh,-6.0,1,38051,LRZ1
+180640,150.0,46.093166,-98.865,596,0,United States,North Dakota,Dickey,-6.0,1,38021,LRZ1
+185063,180.0,45.95859,-98.955,653,0,United States,North Dakota,Dickey,-6.0,1,38021,LRZ1
+189556,21.0,45.824013,-95.895,368,0,United States,Minnesota,Grant,-6.0,1,27051,LRZ1
+191239,28.0,45.779152,-86.535,181,0,United States,Michigan,Delta,-5.0,1,26041,LRZ7
+194187,72.8,45.689434,-86.625,189,0,United States,Michigan,Delta,-5.0,1,26041,LRZ7
+195476,78.0,45.644577,-94.995,405,0,United States,Minnesota,Stearns,-6.0,1,27145,LRZ1
+196931,3.4,45.599716,-95.895,349,0,United States,Minnesota,Stevens,-6.0,1,27149,LRZ1
+208706,304.0,45.24084,-97.02,590,0,United States,South Dakota,Grant,-6.0,1,46051,LRZ1
+211660,200.1,45.151123,-96.84,504,0,United States,South Dakota,Grant,-6.0,1,46051,LRZ1
+213175,4.0,45.106262,-95.04,341,0,United States,Minnesota,Kandiyohi,-6.0,1,27067,LRZ1
+214588,200.0,45.0614,-97.83,543,0,United States,South Dakota,Clark,-6.0,1,46025,
+214656,20.0,45.0614,-94.77,349,0,United States,Minnesota,Kandiyohi,-6.0,1,27067,LRZ1
+216083,200.6,45.016544,-96.93,616,0,United States,South Dakota,Codington,-6.0,1,46029,LRZ1
+219082,20.0,44.926823,-94.725,341,0,United States,Minnesota,Meeker,-6.0,1,27093,LRZ1
+220517,300.0,44.881966,-96.525,461,0,United States,South Dakota,Deuel,-6.0,1,46039,LRZ1
+225019,2.5,44.747387,-93.06,276,0,United States,Minnesota,Dakota,-6.0,1,27037,LRZ1
+228090,11.0,44.657665,-87.615,236,0,United States,Wisconsin,Kewaunee,-6.0,1,55061,LRZ2
+229366,154.0,44.61281,-96.57,554,0,United States,South Dakota,Deuel,-6.0,1,46039,LRZ1
+232315,210.0,44.523087,-96.615,605,0,United States,South Dakota,Brookings,-6.0,1,46011,LRZ1
+232320,200.0,44.523087,-96.39,524,0,United States,Minnesota,Lincoln,-6.0,1,27081,
+232347,3.4,44.523087,-95.175,321,0,United States,Minnesota,Redwood,-6.0,1,27127,LRZ1
+233800,200.0,44.47823,-96.165,494,0,United States,Minnesota,Lincoln,-6.0,1,27081,
+233866,1.6,44.47823,-93.195,304,0,United States,Minnesota,Dakota,-6.0,1,27037,LRZ1
+233867,3.2,44.47823,-93.15,285,0,United States,Minnesota,Dakota,-6.0,1,27037,LRZ1
+235268,50.4,44.43337,-96.48,587,0,United States,South Dakota,Brookings,-6.0,1,46011,LRZ1
+235269,23.2,44.43337,-96.435,565,0,United States,Minnesota,Lincoln,-6.0,1,27081,
+235271,200.0,44.43337,-96.345,541,0,United States,Minnesota,Lincoln,-6.0,1,27081,
+235272,106.0,44.43337,-96.3,527,0,United States,Minnesota,Lincoln,-6.0,1,27081,
+236744,11.2,44.388508,-96.435,550,0,United States,Minnesota,Lincoln,-6.0,1,27081,
+238232,4.2,44.34365,-95.85,451,0,United States,Minnesota,Lyon,-6.0,1,27083,
+238233,10.5,44.34365,-95.805,420,0,United States,Minnesota,Lyon,-6.0,1,27083,
+238408,20.0,44.34365,-87.93,275,0,United States,Wisconsin,Brown,-6.0,1,55009,LRZ2
+239694,5.2,44.29879,-96.435,575,0,United States,Minnesota,Lincoln,-6.0,1,27081,
+239695,107.2,44.29879,-96.39,571,0,United States,Minnesota,Lincoln,-6.0,1,27081,
+239696,3.9,44.29879,-96.345,594,0,United States,Minnesota,Lincoln,-6.0,1,27081,
+239708,4.2,44.29879,-95.805,433,0,United States,Minnesota,Lyon,-6.0,1,27083,
+241170,30.0,44.25393,-96.39,569,0,United States,Minnesota,Lincoln,-6.0,1,27081,
+241171,150.0,44.25393,-96.345,575,0,United States,Minnesota,Lincoln,-6.0,1,27081,LRZ1
+241173,3.8,44.25393,-96.255,560,0,United States,Minnesota,Lincoln,-6.0,1,27081,
+242647,1.9,44.209072,-96.3,548,0,United States,Minnesota,Pipestone,-6.0,1,27117,
+242648,1.9,44.209072,-96.255,563,0,United States,Minnesota,Pipestone,-6.0,1,27117,
+242649,7.6,44.209072,-96.21,593,0,United States,Minnesota,Pipestone,-6.0,1,27117,
+242891,60.0,44.209072,-85.32,441,0,United States,Michigan,Missaukee,-5.0,1,26113,LRZ7
+244126,1.3,44.16421,-96.12,537,0,United States,Minnesota,Pipestone,-6.0,1,27117,LRZ1
+245601,200.2,44.119354,-96.12,579,0,United States,Minnesota,Pipestone,-6.0,1,27117,LRZ1
+245602,49.5,44.119354,-96.075,536,0,United States,Minnesota,Pipestone,-6.0,1,27117,
+245694,1.5,44.119354,-91.935,363,0,United States,Minnesota,Winona,-6.0,1,27169,LRZ1
+247077,51.0,44.074493,-96.075,560,0,United States,Minnesota,Pipestone,-6.0,1,27117,
+247095,50.0,44.074493,-95.265,418,0,United States,Minnesota,Cottonwood,-6.0,1,27033,LRZ1
+248544,8.5,44.029636,-96.435,509,0,United States,Minnesota,Pipestone,-6.0,1,27117,
+248551,3.5,44.029636,-96.12,537,0,United States,Minnesota,Pipestone,-6.0,1,27117,LRZ1
+248552,31.3,44.029636,-96.075,548,0,United States,Minnesota,Pipestone,-6.0,1,27117,
+248553,120.0,44.029636,-96.03,533,0,United States,Minnesota,Murray,-6.0,1,27101,LRZ1
+250019,4.5,43.984776,-96.435,486,0,United States,Minnesota,Pipestone,-6.0,1,27117,
+250024,10.0,43.984776,-96.21,532,0,United States,Minnesota,Pipestone,-6.0,1,27117,
+250027,9.2,43.984776,-96.075,540,0,United States,Minnesota,Pipestone,-6.0,1,27117,
+250099,43.0,43.984776,-92.835,403,0,United States,Minnesota,Dodge,-6.0,1,27039,LRZ1
+250120,5.0,43.984776,-91.89,356,0,United States,Minnesota,Winona,-6.0,1,27169,LRZ1
+251504,5.4,43.939915,-95.985,551,0,United States,Minnesota,Murray,-6.0,1,27101,LRZ1
+251505,10.4,43.939915,-95.94,501,0,United States,Minnesota,Murray,-6.0,1,27101,LRZ1
+251523,15.6,43.939915,-95.13,441,0,United States,Minnesota,Cottonwood,-6.0,1,27033,LRZ1
+251527,1.2,43.939915,-94.95,388,0,United States,Minnesota,Cottonwood,-6.0,1,27033,LRZ1
+251567,44.0,43.939915,-93.15,393,0,United States,Minnesota,Steele,-6.0,1,27147,LRZ1
+251795,261.1,43.939915,-82.89,217,0,United States,Michigan,Huron,-5.0,1,26063,LRZ7
+251797,29.4,43.939915,-82.8,213,0,United States,Michigan,Huron,-5.0,1,26063,LRZ7
+252974,2.0,43.895058,-96.21,509,0,United States,Minnesota,Pipestone,-6.0,1,27117,
+252978,10.0,43.895058,-96.03,536,0,United States,Minnesota,Murray,-6.0,1,27101,LRZ1
+253003,20.0,43.895058,-94.905,394,0,United States,Minnesota,Cottonwood,-6.0,1,27033,LRZ1
+253150,145.2,43.895058,-88.29,285,0,United States,Wisconsin,Fond du Lac,-6.0,1,55039,LRZ2
+253264,162.0,43.895058,-83.16,192,0,United States,Michigan,Huron,-5.0,1,26063,LRZ7
+254447,200.0,43.850197,-96.3,529,0,United States,Minnesota,Pipestone,-6.0,1,27117,
+254453,205.5,43.850197,-96.03,530,0,United States,Minnesota,Murray,-6.0,1,27101,LRZ1
+254477,200.0,43.850197,-94.95,416,0,United States,Minnesota,Cottonwood,-6.0,1,27033,LRZ1
+254668,100.8,43.850197,-86.355,240,0,United States,Michigan,Mason,-5.0,1,26105,LRZ7
+254737,14.4,43.850197,-83.25,189,0,United States,Michigan,Huron,-5.0,1,26063,LRZ7
+254738,52.8,43.850197,-83.205,194,0,United States,Michigan,Huron,-5.0,1,26063,LRZ7
+254739,59.4,43.850197,-83.16,195,0,United States,Michigan,Huron,-5.0,1,26063,LRZ7
+254747,84.0,43.850197,-82.8,220,0,United States,Michigan,Huron,-5.0,1,26063,LRZ7
+255932,250.0,43.80534,-95.85,529,0,United States,Minnesota,Nobles,-6.0,1,27105,LRZ1
+255954,100.5,43.80534,-94.86,404,0,United States,Minnesota,Jackson,-6.0,1,27063,LRZ1
+256000,200.0,43.80534,-92.79,422,0,United States,Minnesota,Mower,-6.0,1,27099,LRZ1
+256002,100.5,43.80534,-92.7,400,0,United States,Minnesota,Mower,-6.0,1,27099,LRZ1
+256211,100.0,43.80534,-83.295,192,0,United States,Michigan,Huron,-5.0,1,26063,LRZ7
+257407,1.5,43.76048,-95.85,527,0,United States,Minnesota,Nobles,-6.0,1,27105,LRZ1
+257427,99.0,43.76048,-94.95,419,0,United States,Minnesota,Jackson,-6.0,1,27063,LRZ1
+257686,149.6,43.76048,-83.295,194,0,United States,Michigan,Huron,-5.0,1,26063,LRZ7
+258883,30.0,43.715622,-95.805,514,0,United States,Minnesota,Nobles,-6.0,1,27105,LRZ1
+258885,201.0,43.715622,-95.715,527,0,United States,Minnesota,Nobles,-6.0,1,27105,LRZ1
+258935,201.3,43.715622,-93.465,388,0,United States,Minnesota,Freeborn,-6.0,1,27047,LRZ1
+258952,100.5,43.715622,-92.7,431,0,United States,Minnesota,Mower,-6.0,1,27099,LRZ1
+258994,5.0,43.715622,-90.81,403,0,United States,Wisconsin,Vernon,-6.0,1,55123,LRZ2
+259168,69.0,43.715622,-82.98,249,0,United States,Michigan,Huron,-5.0,1,26063,LRZ7
+260367,2.0,43.67076,-95.4,448,0,United States,Minnesota,Jackson,-6.0,1,27063,LRZ1
+260368,4.0,43.67076,-95.355,441,0,United States,Minnesota,Jackson,-6.0,1,27063,LRZ1
+260372,205.5,43.67076,-95.175,450,0,United States,Minnesota,Jackson,-6.0,1,27063,LRZ1
+260379,148.8,43.67076,-94.86,413,0,United States,Minnesota,Jackson,-6.0,1,27063,LRZ1
+260385,2.1,43.67076,-94.59,373,0,United States,Minnesota,Martin,-6.0,1,27091,LRZ1
+260395,2.6,43.67076,-94.14,333,0,United States,Minnesota,Faribault,-6.0,1,27043,LRZ1
+260429,100.7,43.67076,-92.61,417,0,United States,Minnesota,Mower,-6.0,1,27099,LRZ1
+260524,67.7,43.67076,-88.335,329,0,United States,Wisconsin,Fond du Lac,-6.0,1,55039,LRZ2
+260603,383.5,43.67076,-84.78,233,0,United States,Michigan,Isabella,-5.0,1,26073,LRZ7
+260648,122.0,43.67076,-82.755,242,0,United States,Michigan,Sanilac,-5.0,1,26151,LRZ7
+261820,110.0,43.6259,-96.39,456,0,United States,Minnesota,Rock,-6.0,1,27133,
+261823,5.0,43.6259,-96.255,461,0,United States,Minnesota,Rock,-6.0,1,27133,
+261837,5.6,43.6259,-95.625,488,0,United States,Minnesota,Nobles,-6.0,1,27105,LRZ1
+261842,22.5,43.6259,-95.4,453,0,United States,Minnesota,Jackson,-6.0,1,27063,LRZ1
+261843,8.4,43.6259,-95.355,448,0,United States,Minnesota,Jackson,-6.0,1,27063,LRZ1
+261869,36.0,43.6259,-94.185,337,0,United States,Minnesota,Faribault,-6.0,1,27043,LRZ1
+261904,98.9,43.6259,-92.61,433,0,United States,Minnesota,Mower,-6.0,1,27099,LRZ1
+261995,129.0,43.6259,-88.515,323,0,United States,Wisconsin,Fond du Lac,-6.0,1,55039,LRZ2
+262107,230.9,43.6259,-83.475,190,0,United States,Michigan,Tuscola,-5.0,1,26157,LRZ7
+263309,6.5,43.581043,-95.76,508,0,United States,Minnesota,Nobles,-6.0,1,27105,LRZ1
+263318,13.8,43.581043,-95.355,450,0,United States,Minnesota,Jackson,-6.0,1,27063,LRZ1
+263338,5.4,43.581043,-94.455,367,0,United States,Minnesota,Martin,-6.0,1,27091,LRZ1
+263364,2.5,43.581043,-93.285,376,0,United States,Minnesota,Freeborn,-6.0,1,27047,LRZ1
+263456,162.0,43.581043,-89.145,296,0,United States,Wisconsin,Columbia,-6.0,1,55021,LRZ2
+264772,3.8,43.536182,-96.3,448,0,United States,Minnesota,Rock,-6.0,1,27133,
+264851,23.3,43.536182,-92.745,381,0,United States,Minnesota,Mower,-6.0,1,27099,LRZ1
+265030,161.3,43.536182,-84.69,230,0,United States,Michigan,Isabella,-5.0,1,26073,LRZ7
+265053,120.0,43.536182,-83.655,184,0,United States,Michigan,Tuscola,-5.0,1,26157,LRZ7
+265055,100.3,43.536182,-83.565,191,0,United States,Michigan,Tuscola,-5.0,1,26157,LRZ7
+266316,218.0,43.491325,-93.195,381,0,United States,Iowa,Worth,-6.0,1,19195,LRZ3
+266329,300.0,43.491325,-92.61,406,0,United States,Iowa,Mitchell,-6.0,1,19131,LRZ3
+267742,49.6,43.446465,-95.4,466,0,United States,Iowa,Osceola,-6.0,1,19143,LRZ3
+267771,207.0,43.446465,-94.095,345,0,United States,Iowa,Kossuth,-6.0,1,19109,LRZ3
+267773,199.8,43.446465,-94.005,352,0,United States,Iowa,Kossuth,-6.0,1,19109,LRZ3
+267799,199.2,43.446465,-92.835,375,0,United States,Iowa,Mitchell,-6.0,1,19131,LRZ3
+267811,66.0,43.446465,-92.295,393,0,United States,Iowa,Howard,-6.0,1,19089,LRZ3
+267984,102.0,43.446465,-84.51,218,0,United States,Michigan,Gratiot,-5.0,1,26057,LRZ7
+267988,225.0,43.446465,-84.33,201,0,United States,Michigan,Saginaw,-5.0,1,26145,LRZ7
+268006,178.0,43.446465,-83.52,229,0,United States,Michigan,Tuscola,-5.0,1,26157,LRZ7
+269212,5.800000000000001,43.401608,-95.625,482,0,United States,Iowa,Osceola,-6.0,1,19143,LRZ3
+269219,43.5,43.401608,-95.31,445,0,United States,Iowa,Dickinson,-6.0,1,19059,LRZ3
+269230,1.7,43.401608,-94.815,407,0,United States,Iowa,Emmet,-6.0,1,19063,LRZ3
+269261,80.0,43.401608,-93.42,367,0,United States,Iowa,Worth,-6.0,1,19195,LRZ3
+269265,1.6,43.401608,-93.24,373,0,United States,Iowa,Worth,-6.0,1,19195,LRZ3
+269268,158.0,43.401608,-93.105,372,0,United States,Iowa,Worth,-6.0,1,19195,LRZ3
+269276,1.5,43.401608,-92.745,359,0,United States,Iowa,Mitchell,-6.0,1,19131,LRZ3
+269282,99.0,43.401608,-92.475,408,0,United States,Iowa,Howard,-6.0,1,19089,LRZ3
+269371,54.0,43.401608,-88.47,345,0,United States,Wisconsin,Dodge,-6.0,1,55027,LRZ2
+269460,110.4,43.401608,-84.465,220,0,United States,Michigan,Gratiot,-5.0,1,26057,LRZ7
+270694,100.0,43.356747,-95.31,461,0,United States,Iowa,Dickinson,-6.0,1,19059,LRZ3
+270738,29.7,43.356747,-93.33,386,0,United States,Iowa,Worth,-6.0,1,19195,LRZ3
+270739,80.0,43.356747,-93.285,388,0,United States,Iowa,Worth,-6.0,1,19195,LRZ3
+272201,66.0,43.311886,-93.87,369,0,United States,Iowa,Winnebago,-6.0,1,19189,LRZ3
+272203,20.0,43.311886,-93.78,382,0,United States,Iowa,Winnebago,-6.0,1,19189,LRZ3
+272214,1.6,43.311886,-93.285,381,0,United States,Iowa,Worth,-6.0,1,19195,LRZ3
+272247,1.6,43.311886,-91.8,313,0,United States,Iowa,Winneshiek,-6.0,1,19191,LRZ3
+273678,200.0,43.26703,-93.78,403,0,United States,Iowa,Winnebago,-6.0,1,19189,LRZ3
+273700,1.6,43.26703,-92.79,356,0,United States,Iowa,Mitchell,-6.0,1,19131,LRZ3
+273884,300.6,43.26703,-84.51,216,0,United States,Michigan,Gratiot,-5.0,1,26057,LRZ7
+275112,250.3,43.222168,-95.625,470,0,United States,Iowa,O'Brien,-6.0,1,19141,LRZ3
+275118,299.3,43.222168,-95.355,430,0,United States,Iowa,Clay,-6.0,1,19041,LRZ3
+275136,340.0,43.222168,-94.545,391,0,United States,Iowa,Palo Alto,-6.0,1,19147,LRZ3
+275152,150.0,43.222168,-93.825,406,0,United States,Iowa,Hancock,-6.0,1,19081,LRZ3
+275356,200.0,43.222168,-84.645,229,0,United States,Michigan,Gratiot,-5.0,1,26057,LRZ7
+276826,150.0,43.17731,-84.87,232,0,United States,Michigan,Montcalm,-5.0,1,26117,LRZ7
+278118,7.5,43.13245,-93.105,332,0,United States,Iowa,Cerro Gordo,-6.0,1,19033,LRZ3
+278135,202.4,43.13245,-92.34,360,0,United States,Iowa,Chickasaw,-6.0,1,19037,LRZ3
+279536,502.0,43.08759,-95.67,429,0,United States,Iowa,O'Brien,-6.0,1,19141,LRZ3
+279677,9.9,43.08759,-89.325,272,0,United States,Wisconsin,Dane,-6.0,1,55025,LRZ2
+281056,98.0,43.042732,-93.645,372,0,United States,Iowa,Hancock,-6.0,1,19081,LRZ3
+281060,84.0,43.042732,-93.465,393,0,United States,Iowa,Cerro Gordo,-6.0,1,19033,LRZ3
+282520,222.2,42.99787,-94.14,353,0,United States,Iowa,Kossuth,-6.0,1,19109,LRZ3
+282554,80.0,42.99787,-92.61,320,0,United States,Iowa,Floyd,-6.0,1,19067,LRZ3
+284041,35.0,42.95301,-92.07,359,0,United States,Iowa,Fayette,-6.0,1,19065,LRZ3
+284077,91.6,42.95301,-90.45,349,0,United States,Wisconsin,Grant,-6.0,1,55043,LRZ2
+284078,30.0,42.95301,-90.405,359,0,United States,Wisconsin,Iowa,-6.0,1,55049,LRZ2
+286905,202.7,42.863293,-95.94,432,0,United States,Iowa,Plymouth,-6.0,1,19149,LRZ3
+286909,211.7,42.863293,-95.76,435,0,United States,Iowa,Cherokee,-6.0,1,19035,LRZ3
+286917,80.2,42.863293,-95.4,434,0,United States,Iowa,Cherokee,-6.0,1,19035,LRZ3
+289911,201.3,42.773575,-93.42,384,0,United States,Iowa,Franklin,-6.0,1,19069,LRZ3
+291407,2.7,42.728714,-92.475,283,0,United States,Iowa,Bremer,-6.0,1,19017,LRZ3
+291509,3.0,42.728714,-87.885,212,0,United States,Wisconsin,Racine,-6.0,1,55101,LRZ2
+292817,113.9,42.683853,-95.4,440,0,United States,Iowa,Cherokee,-6.0,1,19035,LRZ3
+292931,98.0,42.683853,-90.27,320,0,United States,Wisconsin,Lafayette,-6.0,1,55065,LRZ2
+294341,199.7,42.638996,-93.195,367,0,United States,Iowa,Franklin,-6.0,1,19069,LRZ3
+295782,286.4,42.594135,-94.725,381,0,United States,Iowa,Pocahontas,-6.0,1,19151,LRZ3
+295813,99.0,42.594135,-93.33,366,0,United States,Iowa,Franklin,-6.0,1,19069,LRZ3
+295857,40.8,42.594135,-91.35,349,0,United States,Iowa,Delaware,-6.0,1,19055,LRZ3
+297244,175.5,42.549274,-95.31,440,0,United States,Iowa,Sac,-6.0,1,19161,LRZ3
+297258,80.0,42.549274,-94.68,376,0,United States,Iowa,Calhoun,-6.0,1,19025,LRZ3
+297281,201.2,42.549274,-93.645,381,0,United States,Iowa,Hamilton,-6.0,1,19079,LRZ3
+298762,3.0,42.504417,-93.375,355,0,United States,Iowa,Hardin,-6.0,1,19083,LRZ3
+300279,7.9,42.459557,-91.485,304,0,United States,Iowa,Delaware,-6.0,1,19055,LRZ3
+301676,80.0,42.414696,-94.995,389,0,United States,Iowa,Sac,-6.0,1,19161,LRZ3
+301752,55.4,42.414696,-91.575,327,0,United States,Iowa,Delaware,-6.0,1,19055,LRZ3
+303142,301.09999999999997,42.36984,-95.4,400,0,United States,Iowa,Ida,-6.0,1,19093,LRZ3
+303146,130.9,42.36984,-95.22,433,0,United States,Iowa,Sac,-6.0,1,19161,LRZ3
+303196,140.8,42.36984,-92.97,339,0,United States,Iowa,Grundy,-6.0,1,19075,LRZ3
+304616,201.0,42.324978,-95.445,408,0,United States,Iowa,Ida,-6.0,1,19093,LRZ3
+304644,251.0,42.324978,-94.185,355,0,United States,Iowa,Webster,-6.0,1,19187,LRZ3
+304672,90.8,42.324978,-92.925,333,0,United States,Iowa,Grundy,-6.0,1,19075,LRZ3
+307601,224.4,42.23526,-93.87,325,0,United States,Iowa,Hamilton,-6.0,1,19079,LRZ3
+307612,150.0,42.23526,-93.375,355,0,United States,Iowa,Hardin,-6.0,1,19083,LRZ3
+309082,1.5,42.1904,-93.6,314,0,United States,Iowa,Story,-6.0,1,19169,LRZ3
+310516,100.0,42.14554,-95.445,447,0,United States,Iowa,Crawford,-6.0,1,19047,LRZ3
+310527,159.1,42.14554,-94.95,411,0,United States,Iowa,Carroll,-6.0,1,19027,LRZ3
+310575,150.2,42.14554,-92.79,318,0,United States,Iowa,Marshall,-6.0,1,19127,LRZ3
+310583,1.5,42.14554,-92.43,291,0,United States,Iowa,Tama,-6.0,1,19171,LRZ3
+311998,105.0,42.10068,-95.13,411,0,United States,Iowa,Crawford,-6.0,1,19047,LRZ3
+312015,14.7,42.10068,-94.365,329,0,United States,Iowa,Greene,-6.0,1,19073,LRZ3
+312017,8.0,42.10068,-94.275,340,0,United States,Iowa,Greene,-6.0,1,19073,LRZ3
+312019,340.0,42.10068,-94.185,330,0,United States,Iowa,Greene,-6.0,1,19073,LRZ3
+312039,150.0,42.10068,-93.285,349,0,United States,Iowa,Story,-6.0,1,19169,LRZ3
+314968,50.0,42.01096,-94.23,316,0,United States,Iowa,Greene,-6.0,1,19073,LRZ3
+314984,15.0,42.01096,-93.51,294,0,United States,Iowa,Story,-6.0,1,19169,LRZ3
+314986,3.0,42.01096,-93.42,305,0,United States,Iowa,Story,-6.0,1,19169,LRZ3
+316455,3.0,41.966103,-93.69,313,0,United States,Iowa,Story,-6.0,1,19169,LRZ3
+317903,20.7,41.92124,-94.905,414,0,United States,Iowa,Carroll,-6.0,1,19027,LRZ3
+317975,2.5,41.92124,-91.665,232,0,United States,Iowa,Linn,-6.0,1,19113,LRZ3
+318135,150.0,41.92124,-84.465,368,0,United States,Michigan,Hillsdale,-5.0,1,26059,LRZ7
+319406,3.0,41.876385,-93.645,310,0,United States,Iowa,Story,-6.0,1,19169,LRZ3
+319422,123.4,41.876385,-92.925,314,0,United States,Iowa,Marshall,-6.0,1,19127,LRZ3
+320935,6.0,41.831524,-91.215,265,0,United States,Iowa,Cedar,-6.0,1,19031,LRZ3
+323802,200.0,41.741806,-94.95,420,0,United States,Iowa,Audubon,-6.0,1,19009,LRZ3
+323853,3.0,41.741806,-92.655,304,0,United States,Iowa,Poweshiek,-6.0,1,19157,LRZ3
+325280,103.5,41.696945,-94.815,428,0,United States,Iowa,Audubon,-6.0,1,19009,LRZ3
+326806,340.0,41.65209,-92.52,278,0,United States,Iowa,Poweshiek,-6.0,1,19157,LRZ3
+326814,252.5,41.65209,-92.16,269,0,United States,Iowa,Iowa,-6.0,1,19095,LRZ3
+329708,207.1,41.56237,-94.68,446,0,United States,Iowa,Guthrie,-6.0,1,19077,LRZ3
+329759,171.5,41.56237,-92.385,278,0,United States,Iowa,Poweshiek,-6.0,1,19157,LRZ3
+332646,165.2,41.47265,-95.22,406,0,United States,Iowa,Pottawattamie,-6.0,1,19155,LRZ3
+332660,110.9,41.47265,-94.59,411,0,United States,Iowa,Adair,-6.0,1,19001,LRZ3
+332666,1.9,41.47265,-94.32,373,0,United States,Iowa,Adair,-6.0,1,19001,LRZ3
+332759,3.0,41.47265,-90.135,191,0,United States,Illinois,Henry,-6.0,1,17073,LRZ4
+334133,174.8,41.42779,-94.68,412,0,United States,Iowa,Adair,-6.0,1,19001,LRZ3
+334177,168.0,41.42779,-92.7,252,0,United States,Iowa,Mahaska,-6.0,1,19123,LRZ3
+335604,1.6,41.38293,-94.86,384,0,United States,Iowa,Cass,-6.0,1,19029,LRZ3
+335606,3.5,41.38293,-94.77,417,0,United States,Iowa,Cass,-6.0,1,19029,LRZ3
+335613,3.1,41.38293,-94.455,403,0,United States,Iowa,Adair,-6.0,1,19001,LRZ3
+335617,310.0,41.38293,-94.275,369,0,United States,Iowa,Adair,-6.0,1,19001,LRZ3
+337085,1.6,41.338074,-94.59,376,0,United States,Iowa,Adair,-6.0,1,19001,LRZ3
+338562,3.2,41.293213,-94.5,373,0,United States,Iowa,Adair,-6.0,1,19001,LRZ3
+338670,8.4,41.293213,-89.64,268,0,United States,Illinois,Bureau,-6.0,1,17011,LRZ4
+340038,1.6,41.248356,-94.455,404,0,United States,Iowa,Adair,-6.0,1,19001,LRZ3
+340133,81.0,41.248356,-90.18,233,0,United States,Illinois,Henry,-6.0,1,17073,LRZ4
+341506,484.2,41.203495,-94.77,402,0,United States,Iowa,Cass,-6.0,1,19029,LRZ3
+341513,1.5,41.203495,-94.455,406,0,United States,Iowa,Adair,-6.0,1,19001,LRZ3
+341514,500.8,41.203495,-94.41,400,0,United States,Iowa,Adair,-6.0,1,19001,LRZ3
+341521,119.6,41.203495,-94.095,349,0,United States,Iowa,Madison,-6.0,1,19121,LRZ3
+341606,119.0,41.203495,-90.27,242,0,United States,Illinois,Henry,-6.0,1,17073,LRZ4
+344460,38.7,41.113777,-94.59,390,0,United States,Iowa,Adams,-6.0,1,19003,LRZ3
+344463,254.1,41.113777,-94.455,397,0,United States,Iowa,Union,-6.0,1,19175,LRZ3
+349007,93.0,40.9792,-89.1,218,0,United States,Illinois,Marshall,-6.0,1,17123,LRZ4
+350358,154.3,40.93434,-94.68,365,0,United States,Iowa,Adams,-6.0,1,19003,LRZ3
+350431,1.5,40.93434,-91.395,244,0,United States,Iowa,Henry,-6.0,1,19087,LRZ3
+354953,201.6,40.799763,-87.03,212,0,United States,Indiana,White,-5.0,1,18181,LRZ6
+356263,3.6,40.7549,-94.455,360,0,United States,Iowa,Ringgold,-6.0,1,19159,LRZ3
+356431,102.0,40.7549,-86.895,211,0,United States,Indiana,White,-5.0,1,18181,LRZ6
+357774,7.9,40.71004,-92.835,304,0,United States,Iowa,Appanoose,-6.0,1,19007,LRZ3
+357891,150.4,40.71004,-87.57,212,0,United States,Illinois,Iroquois,-6.0,1,17075,LRZ4
+357893,130.5,40.71004,-87.48,228,0,United States,Indiana,Benton,-5.0,1,18007,LRZ6
+357898,106.0,40.71004,-87.255,236,0,United States,Indiana,Benton,-5.0,1,18007,LRZ6
+357901,200.4,40.71004,-87.12,228,0,United States,Indiana,Benton,-5.0,1,18007,LRZ6
+359205,112.4,40.665184,-94.815,363,0,United States,Iowa,Taylor,-6.0,1,19173,LRZ3
+359382,302.4,40.665184,-86.85,212,0,United States,Indiana,White,-5.0,1,18181,LRZ6
+362139,146.0,40.575462,-95.535,320,0,United States,Missouri,Atchison,-6.0,1,29005,
+362245,150.0,40.575462,-90.765,234,0,United States,Illinois,McDonough,-6.0,1,17109,LRZ4
+362283,150.0,40.575462,-89.055,258,0,United States,Illinois,McLean,-6.0,1,17113,LRZ4
+362299,121.3,40.575462,-88.335,250,0,United States,Illinois,Ford,-6.0,1,17053,LRZ4
+363759,1.7,40.530605,-89.01,250,0,United States,Illinois,McLean,-6.0,1,17113,LRZ4
+365256,150.4,40.485744,-88.02,238,0,United States,Illinois,Iroquois,-6.0,1,17075,LRZ4
+368106,400.0,40.396027,-92.52,302,0,United States,Missouri,Schuyler,-6.0,1,29197,LRZ5
+368211,98.0,40.396027,-87.795,230,0,United States,Illinois,Vermilion,-6.0,1,17183,LRZ4
+368220,398.6,40.396027,-87.39,224,0,United States,Indiana,Warren,-5.0,1,18171,LRZ6
+369650,100.5,40.351166,-89.415,214,0,United States,Illinois,Tazewell,-6.0,1,17179,LRZ4
+371143,259.8,40.306305,-88.605,223,0,United States,Illinois,McLean,-6.0,1,17113,LRZ4
+372594,185.0,40.261448,-89.685,181,0,United States,Illinois,Mason,-6.0,1,17125,LRZ4
+374109,217.0,40.216587,-87.885,221,0,United States,Illinois,Vermilion,-6.0,1,17183,LRZ4
+375539,171.0,40.171726,-89.91,151,0,United States,Illinois,Mason,-6.0,1,17125,LRZ4
+378503,202.0,40.08201,-89.28,185,0,United States,Illinois,Logan,-6.0,1,17107,LRZ4
+378526,0.1,40.08201,-88.245,228,0,United States,Illinois,Champaign,-6.0,1,17019,LRZ4
+381421,1.5,39.992287,-90.72,206,0,United States,Illinois,Brown,-6.0,1,17009,LRZ4
+387338,302.0,39.81285,-89.955,194,0,United States,Illinois,Sangamon,-6.0,1,17167,LRZ4
+387380,202.0,39.81285,-88.065,199,0,United States,Illinois,Douglas,-6.0,1,17041,LRZ4
+393218,1.7,39.63341,-90.855,242,0,United States,Illinois,Pike,-6.0,1,17149,LRZ4
+562853,184.5,34.47458,-90.405,53,0,United States,Mississippi,Tunica,-6.0,1,28143,LRZ10

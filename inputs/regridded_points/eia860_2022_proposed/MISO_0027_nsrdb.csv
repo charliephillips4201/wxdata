@@ -1,0 +1,33 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code,ba_code,ba_number
+827287,50.0,42.77,-90.94,276,United States,Wisconsin,Grant,-6,55043,MISO_0027,0027
+832775,200.0,42.73,-90.7,287,United States,Wisconsin,Grant,-6,55043,MISO_0027,0027
+841360,150.0,42.93,-90.34,337,United States,Wisconsin,Iowa,-6,55049,MISO_0027,0027
+846081,1.5,43.85,-90.14,280,United States,Wisconsin,Juneau,-6,55057,MISO_0027,0027
+848867,3.0,43.73,-90.02,282,United States,Wisconsin,Juneau,-6,55057,MISO_0027,0027
+863848,50.0,42.65,-89.38,247,United States,Wisconsin,Green,-6,55045,MISO_0027,0027
+865684,99.0,44.05,-89.3,270,United States,Wisconsin,Waushara,-6,55137,MISO_0027,0027
+867581,17.3,43.05,-89.22,273,United States,Wisconsin,Dane,-6,55025,MISO_0027,0027
+870375,200.0,43.49,-89.1,293,United States,Wisconsin,Columbia,-6,55021,MISO_0027,0027
+870398,65.0,42.57,-89.1,267,United States,Wisconsin,Rock,-6,55105,MISO_0027,0027
+875936,75.0,43.01,-88.86,248,United States,Wisconsin,Jefferson,-6,55055,MISO_0027,0027
+877759,50.0,43.49,-88.78,287,United States,Wisconsin,Dodge,-6,55027,MISO_0027,0027
+878691,250.0,42.61,-88.74,269,United States,Wisconsin,Walworth,-6,55127,MISO_0027,0027
+884973,100.0,43.61,-88.46,331,United States,Wisconsin,Dodge,-6,55027,MISO_0027,0027
+894751,200.0,42.65,-88.02,224,United States,Wisconsin,Kenosha,-6,55059,MISO_0027,0027
+897328,150.0,43.61,-87.9,236,United States,Wisconsin,Sheboygan,-6,55117,MISO_0027,0027
+929609,104.0,43.69,-86.34,214,United States,Michigan,Oceana,-5,26127,MISO_0027,0027
+936752,250.0,43.25,-85.98,213,United States,Michigan,Muskegon,-5,26121,MISO_0027,0027
+954089,20.0,41.93,-85.14,288,United States,Michigan,Branch,-5,26023,MISO_0027,0027
+955766,200.0,41.89,-85.06,305,United States,Michigan,Branch,-5,26023,MISO_0027,0027
+956593,100.0,42.29,-85.02,281,United States,Michigan,Calhoun,-5,26025,MISO_0027,0027
+960777,125.0,42.25,-84.82,300,United States,Michigan,Calhoun,-5,26025,MISO_0027,0027
+965801,20.0,42.53,-84.58,283,United States,Michigan,Ingham,-5,26065,MISO_0027,0027
+968339,20.0,42.49,-84.46,300,United States,Michigan,Ingham,-5,26065,MISO_0027,0027
+975119,20.0,42.97,-84.14,232,United States,Michigan,Shiawassee,-5,26155,MISO_0027,0027
+975141,20.0,42.09,-84.14,307,United States,Michigan,Jackson,-5,26075,MISO_0027,0027
+977710,20.0,41.93,-84.02,238,United States,Michigan,Lenawee,-5,26091,MISO_0027,0027
+978569,20.0,41.93,-83.98,231,United States,Michigan,Lenawee,-5,26091,MISO_0027,0027
+984679,20.0,42.21,-83.7,256,United States,Michigan,Washtenaw,-5,26161,MISO_0027,0027
+985527,51.0,43.09,-83.66,231,United States,Michigan,Genesee,-5,26049,MISO_0027,0027
+987266,12.5,43.09,-83.58,234,United States,Michigan,Genesee,-5,26049,MISO_0027,0027
+1005723,107.7,43.09,-82.7,232,United States,Michigan,Saint Clair,-5,26147,MISO_0027,0027

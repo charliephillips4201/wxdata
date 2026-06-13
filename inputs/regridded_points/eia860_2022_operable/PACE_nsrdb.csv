@@ -1,0 +1,36 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+290214,3.0,37.65,-113.66,1594,United States,Utah,Iron,-7,49021
+291019,202.0,37.65,-113.62,1592,United States,Utah,Iron,-7,49021
+291020,58.0,37.61,-113.62,1618,United States,Utah,Iron,-7,49021
+291034,2.0,37.05,-113.62,813,United States,Utah,Washington,-7,49053
+296655,50.4,37.81,-113.34,1648,United States,Utah,Iron,-7,49021
+297462,3.0,37.81,-113.3,1631,United States,Utah,Iron,-7,49021
+298281,3.0,37.77,-113.26,1654,United States,Utah,Iron,-7,49021
+299101,80.0,37.77,-113.22,1754,United States,Utah,Iron,-7,49021
+299102,3.0,37.73,-113.22,1711,United States,Utah,Iron,-7,49021
+299104,6.0,37.65,-113.22,1669,United States,Utah,Iron,-7,49021
+299927,3.0,37.65,-113.18,1674,United States,Utah,Iron,-7,49021
+300746,80.0,37.81,-113.14,1696,United States,Utah,Iron,-7,49021
+300748,80.0,37.73,-113.14,1686,United States,Utah,Iron,-7,49021
+301568,3.0,37.81,-113.1,1667,United States,Utah,Iron,-7,49021
+302378,2.9,38.33,-113.06,1525,United States,Utah,Beaver,-7,49001
+303200,80.0,38.53,-113.02,1507,United States,Utah,Beaver,-7,49001
+303201,179.0,38.49,-113.02,1521,United States,Utah,Beaver,-7,49001
+303206,6.0,38.29,-113.02,1539,United States,Utah,Beaver,-7,49001
+304031,80.0,38.49,-112.98,1506,United States,Utah,Beaver,-7,49001
+304033,3.0,38.41,-112.98,1519,United States,Utah,Beaver,-7,49001
+304034,3.0,38.37,-112.98,1525,United States,Utah,Beaver,-7,49001
+305707,80.0,37.89,-112.9,1741,United States,Utah,Iron,-7,49021
+309012,2.2,38.25,-112.74,1724,United States,Utah,Beaver,-7,49001
+309018,3.0,38.01,-112.74,1762,United States,Utah,Iron,-7,49021
+316609,50.0,38.97,-112.38,1472,United States,Utah,Millard,-7,49027
+317463,70.0,39.17,-112.34,1486,United States,Utah,Millard,-7,49027
+324440,80.0,38.85,-112.02,1924,United States,Utah,Sevier,-7,49041
+327004,1.3,40.77,-111.9,1383,United States,Utah,Salt Lake,-7,49035
+327027,80.0,39.85,-111.9,1537,United States,Utah,Juab,-7,49023
+328791,1.5,39.17,-111.82,1634,United States,Utah,Sanpete,-7,49039
+333126,4.0,40.13,-111.62,1415,United States,Utah,Utah,-7,49049
+345389,57.6,41.77,-111.06,1900,United States,Utah,Rich,-7,49033
+345455,100.0,39.13,-111.06,1778,United States,Utah,Emery,-7,49015
+353540,80.0,39.53,-110.7,1657,United States,Utah,Carbon,-7,49007
+375536,92.0,41.61,-109.7,1935,United States,Wyoming,Sweetwater,-7,56037

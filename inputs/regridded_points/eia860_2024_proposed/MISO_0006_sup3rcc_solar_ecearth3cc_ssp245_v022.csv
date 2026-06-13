@@ -1,0 +1,25 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code,ba_code,ba_number
+799584,100.0,41.47359,-87.27187,209,0,United States,Indiana,Lake,-6.0,1,18089,MISO_0006,0006
+820296,435.0,41.22096,-86.93437,205,0,United States,Indiana,Jasper,-6.0,1,18073,MISO_0006,0006
+834109,3.3,41.05254,-86.56875,215,0,United States,Indiana,Pulaski,-5.0,1,18131,MISO_0006,0006
+861720,200.0,40.715694,-86.25938,222,0,United States,Indiana,Cass,-5.0,1,18017,MISO_0006,0006
+896227,2.7,40.29464,-86.0625,267,0,United States,Indiana,Tipton,-5.0,1,18159,MISO_0006,0006
+909983,200.0,40.12622,-87.3,208,0,United States,Indiana,Fountain,-5.0,1,18045,MISO_0006,0006
+912285,1.4,40.09815,-87.24375,187,0,United States,Indiana,Fountain,-5.0,1,18045,MISO_0006,0006
+932978,185.0,39.84552,-87.44063,191,0,United States,Indiana,Vermillion,-5.0,1,18165,MISO_0006,0006
+951442,199.0,39.62096,-85.640625,272,0,United States,Indiana,Shelby,-5.0,1,18145,MISO_0006,0006
+985875,250.0,39.19991,-87.525,163,0,United States,Indiana,Sullivan,-5.0,1,18153,MISO_0006,0006
+1027283,150.0,38.69465,-87.3,160,0,United States,Indiana,Knox,-5.0,1,18083,MISO_0006,0006
+1041087,210.0,38.52623,-87.1875,143,0,United States,Indiana,Pike,-6.0,1,18125,MISO_0006,0006
+1057175,200.0,38.32974,-87.525,142,0,United States,Indiana,Gibson,-6.0,1,18051,MISO_0006,0006
+1057178,200.0,38.32974,-87.44063,144,0,United States,Indiana,Gibson,-6.0,1,18051,MISO_0006,0006
+1061794,100.0,38.2736,-86.99062,167,0,United States,Indiana,Dubois,-5.0,1,18037,MISO_0006,0006
+1073266,250.0,38.13325,-87.77812,128,0,United States,Indiana,Posey,-6.0,1,18129,MISO_0006,0006
+1087082,100.0,37.96483,-87.328125,120,0,United States,Indiana,Warrick,-6.0,1,18173,MISO_0006,0006
+1087083,100.0,37.96483,-87.3,120,0,United States,Indiana,Warrick,-6.0,1,18173,MISO_0006,0006
+1089368,191.0,37.93676,-87.72188,122,0,United States,Indiana,Posey,-6.0,1,18129,MISO_0006,0006
+1091720,200.0,37.90869,-86.25938,213,0,United States,Kentucky,Meade,-5.0,1,21163,MISO_0006,0006
+1100911,100.0,37.79641,-86.5125,181,0,United States,Kentucky,Breckinridge,-6.0,1,21027,MISO_0006,0006
+1110074,395.0,37.68413,-87.55312,127,0,United States,Kentucky,Henderson,-6.0,1,21101,MISO_0006,0006
+1112374,160.0,37.65606,-87.55312,128,0,United States,Kentucky,Henderson,-6.0,1,21101,MISO_0006,0006
+1174435,200.0,36.89816,-88.65,119,0,United States,Kentucky,Graves,-6.0,1,21083,MISO_0006,0006

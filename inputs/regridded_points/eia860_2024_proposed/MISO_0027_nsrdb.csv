@@ -1,0 +1,37 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code,ba_code,ba_number
+797771,101.0,45.13,-92.3,344,United States,Wisconsin,Saint Croix,-6,55109,MISO_0027,0027
+859075,1182.0,44.45,-89.58,328,United States,Wisconsin,Portage,-6,55097,MISO_0027,0027
+862888,1.4,43.21,-89.42,298,United States,Wisconsin,Dane,-6,55025,MISO_0027,0027
+862894,20.0,42.97,-89.42,314,United States,Wisconsin,Dane,-6,55025,MISO_0027,0027
+863840,6.0,42.97,-89.38,284,United States,Wisconsin,Dane,-6,55025,MISO_0027,0027
+865711,2.3,42.97,-89.3,270,United States,Wisconsin,Dane,-6,55025,MISO_0027,0027
+866645,1.4,43.01,-89.26,269,United States,Wisconsin,Dane,-6,55025,MISO_0027,0027
+870375,200.0,43.49,-89.1,293,United States,Wisconsin,Columbia,-6,55021,MISO_0027,0027
+872258,3.6999999999999997,42.73,-89.02,279,United States,Wisconsin,Rock,-6,55105,MISO_0027,0027
+875918,1.6,43.73,-88.86,303,United States,Wisconsin,Fond du Lac,-6,55039,MISO_0027,0027
+875936,149.0,43.01,-88.86,248,United States,Wisconsin,Jefferson,-6,55055,MISO_0027,0027
+878691,250.0,42.61,-88.74,269,United States,Wisconsin,Walworth,-6,55127,MISO_0027,0027
+893872,6.0,42.77,-88.06,246,United States,Wisconsin,Racine,-6,55101,MISO_0027,0027
+895620,6.0,42.81,-87.98,233,United States,Wisconsin,Racine,-6,55101,MISO_0027,0027
+929609,120.0,43.69,-86.34,214,United States,Michigan,Oceana,-5,26127,MISO_0027,0027
+936752,250.0,43.25,-85.98,213,United States,Michigan,Muskegon,-5,26121,MISO_0027,0027
+947482,220.0,42.37,-85.46,283,United States,Michigan,Kalamazoo,-5,26077,MISO_0027,0027
+952429,140.0,42.21,-85.22,291,United States,Michigan,Calhoun,-5,26025,MISO_0027,0027
+954924,150.0,42.05,-85.1,288,United States,Michigan,Branch,-5,26023,MISO_0027,0027
+955766,200.0,41.89,-85.06,305,United States,Michigan,Branch,-5,26023,MISO_0027,0027
+956572,146.2,43.13,-85.02,248,United States,Michigan,Montcalm,-5,26117,MISO_0027,0027
+956594,360.0,42.25,-85.02,284,United States,Michigan,Calhoun,-5,26025,MISO_0027,0027
+956603,150.0,41.89,-85.02,309,United States,Michigan,Branch,-5,26023,MISO_0027,0027
+960777,125.0,42.25,-84.82,300,United States,Michigan,Calhoun,-5,26025,MISO_0027,0027
+961577,172.0,43.69,-84.78,234,United States,Michigan,Isabella,-5,26073,MISO_0027,0027
+962410,2.0,43.85,-84.74,255,United States,Michigan,Clare,-5,26035,MISO_0027,0027
+962458,150.0,41.93,-84.74,345,United States,Michigan,Hillsdale,-5,26059,MISO_0027,0027
+963258,80.0,43.45,-84.7,237,United States,Michigan,Gratiot,-5,26057,MISO_0027,0027
+966628,100.0,43.21,-84.54,213,United States,Michigan,Gratiot,-5,26057,MISO_0027,0027
+967467,50.0,43.45,-84.5,216,United States,Michigan,Gratiot,-5,26057,MISO_0027,0027
+973410,120.0,43.29,-84.22,190,United States,Michigan,Saginaw,-5,26145,MISO_0027,0027
+978569,20.0,41.93,-83.98,231,United States,Michigan,Lenawee,-5,26091,MISO_0027,0027
+983719,150.0,45.33,-83.74,227,United States,Michigan,Presque Isle,-5,26141,MISO_0027,0027
+985527,40.8,43.09,-83.66,231,United States,Michigan,Genesee,-5,26049,MISO_0027,0027
+985551,140.0,42.13,-83.66,218,United States,Michigan,Washtenaw,-5,26161,MISO_0027,0027
+1005723,96.5,43.09,-82.7,232,United States,Michigan,Saint Clair,-5,26147,MISO_0027,0027

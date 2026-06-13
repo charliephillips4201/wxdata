@@ -1,0 +1,39 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+196528,3.0,34.13,-118.7,351,United States,California,Los Angeles,-8,06037
+198571,6.0,34.25,-118.58,274,United States,California,Los Angeles,-8,06037
+198573,1.9,34.17,-118.58,288,United States,California,Los Angeles,-8,06037
+199269,0.6000000000000001,34.25,-118.54,267,United States,California,Los Angeles,-8,06037
+199968,4.4,34.25,-118.5,270,United States,California,Los Angeles,-8,06037
+199969,5.7,34.21,-118.5,235,United States,California,Los Angeles,-8,06037
+200673,1.3,34.17,-118.46,218,United States,California,Los Angeles,-8,06037
+201372,2.0,34.33,-118.42,822,United States,California,Los Angeles,-8,06037
+201373,1.6,34.29,-118.42,320,United States,California,Los Angeles,-8,06037
+202078,1.9,34.21,-118.38,232,United States,California,Los Angeles,-8,06037
+202081,1.6,34.09,-118.38,171,United States,California,Los Angeles,-8,06037
+203493,3.8,33.85,-118.3,16,United States,California,Los Angeles,-8,06037
+203495,16.3,33.77,-118.3,27,United States,California,Los Angeles,-8,06037
+203496,1.1,33.73,-118.3,45,United States,California,Los Angeles,-8,06037
+204192,0.9,34.01,-118.26,73,United States,California,Los Angeles,-8,06037
+204197,1.3,33.81,-118.26,15,United States,California,Los Angeles,-8,06037
+204199,2.8,33.73,-118.26,6,nan,nan,nan,-8,
+204892,1.0,34.13,-118.22,192,United States,California,Los Angeles,-8,06037
+204894,1.1,34.05,-118.22,107,United States,California,Los Angeles,-8,06037
+204895,1.0,34.01,-118.22,79,United States,California,Los Angeles,-8,06037
+205566,8.5,35.21,-118.18,1397,United States,California,Kern,-8,06029
+205594,1.3,34.09,-118.18,183,United States,California,Los Angeles,-8,06037
+205596,5.5,34.01,-118.18,78,United States,California,Los Angeles,-8,06037
+206301,1.8,33.81,-118.14,23,United States,California,Los Angeles,-8,06037
+207651,60.0,35.21,-118.06,730,United States,California,Kern,-8,06029
+208303,1.0,36.29,-118.02,1105,United States,California,Inyo,-8,06027
+208329,199.8,35.25,-118.02,674,United States,California,Kern,-8,06029
+208331,90.0,35.17,-118.02,732,United States,California,Kern,-8,06029
+208995,202.3,35.25,-117.98,659,United States,California,Kern,-8,06029
+208996,309.6,35.21,-117.98,689,United States,California,Kern,-8,06029
+209662,105.0,35.25,-117.94,677,United States,California,Kern,-8,06029
+209678,3.0,34.61,-117.94,809,United States,California,Los Angeles,-8,06037
+218429,6.8,34.57,-117.42,899,United States,California,San Bernardino,-8,06071
+219130,2.6,34.05,-117.38,314,United States,California,San Bernardino,-8,06071
+219132,2.5,33.97,-117.38,297,United States,California,Riverside,-8,06065
+220506,2.5,34.09,-117.3,320,United States,California,San Bernardino,-8,06071
+240590,1.0,33.69,-116.18,-11,United States,California,Riverside,-8,06065
+264524,255.0,35.89,-114.94,532,United States,Nevada,Clark,-8,32003

@@ -1,0 +1,4 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+949232,2.1,38.21,-85.38,236,United States,Kentucky,Shelby,-5,21211
+963400,13.0,37.77,-84.7,268,United States,Kentucky,Garrard,-5,21079
+1009163,3.0,37.01,-82.54,741,United States,Virginia,Wise,-5,51195

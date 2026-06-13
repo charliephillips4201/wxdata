@@ -1,0 +1,9 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+199269,0.8,34.25,-118.54,267,United States,California,Los Angeles,-8,06037
+204199,1.8,33.73,-118.26,6,nan,nan,nan,-8,
+208996,400.0,35.21,-117.98,689,United States,California,Kern,-8,06029
+219130,2.6,34.05,-117.38,314,United States,California,San Bernardino,-8,06071
+220506,2.5,34.09,-117.3,320,United States,California,San Bernardino,-8,06071
+310662,324.0,39.53,-112.66,1398,United States,Utah,Millard,-7,49027
+313204,300.0,39.53,-112.54,1449,United States,Utah,Millard,-7,49027
+314045,300.0,39.49,-112.5,1452,United States,Utah,Millard,-7,49027

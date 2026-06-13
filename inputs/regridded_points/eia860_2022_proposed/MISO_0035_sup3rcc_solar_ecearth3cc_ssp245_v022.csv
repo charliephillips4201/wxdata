@@ -1,0 +1,6 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code,ba_code,ba_number
+776390,3.9,41.75429,-92.72813,311,0,United States,Iowa,Poweshiek,-6.0,1,19157,MISO_0035,0035
+978811,30.0,39.28412,-92.1375,255,0,United States,Missouri,Audrain,-6.0,1,29007,MISO_0035,0035
+990321,50.0,39.14377,-91.85625,241,0,United States,Missouri,Audrain,-6.0,1,29007,MISO_0035,0035
+999557,162.8,39.03149,-90.84375,220,0,United States,Missouri,Lincoln,-6.0,1,29113,MISO_0035,0035
+1011047,139.0,38.89114,-91.125,218,0,United States,Missouri,Warren,-6.0,1,29219,MISO_0035,0035

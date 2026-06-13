@@ -1,0 +1,6 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+265327,180.0,35.93,-114.9,620,United States,Nevada,Clark,-8,32003
+272658,15.3,34.97,-114.54,293,United States,Arizona,Mohave,-7,04015
+290311,32.5,33.77,-113.66,613,United States,Arizona,La Paz,-7,04012
+363295,55.3,36.77,-110.26,1753,United States,Arizona,Navajo,-7,04017
+371350,40.0,32.05,-109.9,1293,United States,Arizona,Cochise,-7,04003

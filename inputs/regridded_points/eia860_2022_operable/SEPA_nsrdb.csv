@@ -1,0 +1,5 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+971102,0.6,33.65,-84.34,279,United States,Georgia,DeKalb,-5,13089
+991855,20.0,32.65,-83.38,149,United States,Georgia,Twiggs,-5,13289
+1011719,1.0,32.89,-82.42,89,United States,Georgia,Jefferson,-5,13163
+1096662,3.4,35.21,-78.66,45,United States,North Carolina,Cumberland,-5,37051

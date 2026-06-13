@@ -1,0 +1,21 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+204634,2.8,44.45,-118.22,1234,United States,Oregon,Baker,-8,41001
+212101,15.0,44.69,-117.78,1196,United States,Oregon,Baker,-8,41001
+217503,3.0,44.17,-117.46,842,United States,Oregon,Malheur,-7,41045
+218883,6.0,43.93,-117.38,721,United States,Oregon,Malheur,-7,41045
+220953,10.0,43.97,-117.26,710,United States,Oregon,Malheur,-7,41045
+223743,4.5,44.01,-117.1,710,United States,Oregon,Malheur,-7,41045
+224445,3.0,43.97,-117.06,694,United States,Oregon,Malheur,-7,41045
+224449,10.0,43.81,-117.06,674,United States,Oregon,Malheur,-7,41045
+225145,9.0,44.17,-117.02,746,United States,Oregon,Malheur,-7,41045
+225146,3.0,44.13,-117.02,741,United States,Oregon,Malheur,-7,41045
+225856,10.0,43.93,-116.98,660,United States,Oregon,Malheur,-7,41045
+235940,20.0,43.21,-116.42,901,United States,Idaho,Owyhee,-7,16073
+237399,40.0,43.45,-116.34,849,United States,Idaho,Ada,-7,16001
+238132,20.0,43.45,-116.3,859,United States,Idaho,Ada,-7,16001
+241848,80.0,42.97,-116.1,735,United States,Idaho,Owyhee,-7,16073
+244834,20.0,43.29,-115.94,982,United States,Idaho,Elmore,-7,16039
+248638,20.0,43.13,-115.74,962,United States,Idaho,Elmore,-7,16039
+270847,120.0,42.17,-114.62,1642,United States,Idaho,Twin Falls,-7,16083
+274901,2.0,42.53,-114.42,1171,United States,Idaho,Twin Falls,-7,16083
+308898,40.0,42.81,-112.74,1376,United States,Idaho,Power,-7,16077

@@ -1,0 +1,31 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+229213,239.8,45.179058,-108.7,1422,0,United States,Montana,Carbon,-7.0,1,30009
+286351,119.7,43.52042,-111.8,1695,0,United States,Idaho,Bonneville,-7.0,1,16019
+287650,124.5,43.482723,-111.85,1664,0,United States,Idaho,Bonneville,-7.0,1,16019
+290250,64.5,43.40733,-111.85,1841,0,United States,Idaho,Bonneville,-7.0,1,16019
+292846,160.0,43.331936,-112.05,1512,0,United States,Idaho,Bingham,-7.0,1,16011
+302070,115.8,43.06806,-105.85,1773,0,United States,Wyoming,Converse,-7.0,1,56009
+302075,133.0,43.06806,-105.6,1677,0,United States,Wyoming,Converse,-7.0,1,56009
+303367,99.0,43.030365,-106.0,1740,0,United States,Wyoming,Converse,-7.0,1,56009
+303370,165.6,43.030365,-105.85,1727,0,United States,Wyoming,Converse,-7.0,1,56009
+303378,200.0,43.030365,-105.45,1602,0,United States,Wyoming,Converse,-7.0,1,56009
+305980,200.0,42.954975,-105.35,1595,0,United States,Wyoming,Converse,-7.0,1,56009
+307271,200.0,42.91728,-105.8,1577,0,United States,Wyoming,Converse,-7.0,1,56009
+308563,17.0,42.87958,-106.2,1588,0,United States,Wyoming,Natrona,-7.0,1,56025
+313632,22.5,42.728794,-112.75,1755,0,United States,Idaho,Power,-7.0,1,16077
+313770,80.0,42.728794,-105.85,2034,0,United States,Wyoming,Converse,-7.0,1,56009
+314932,22.5,42.6911,-112.75,1776,0,United States,Idaho,Power,-7.0,1,16077
+333262,503.2,42.16335,-106.25,2121,0,United States,Wyoming,Carbon,-7.0,1,56007
+337164,129.5,42.050262,-106.15,2057,0,United States,Wyoming,Carbon,-7.0,1,56007
+341059,146.2,41.937172,-106.4,2097,0,United States,Wyoming,Carbon,-7.0,1,56007
+341060,250.9,41.937172,-106.35,2032,0,United States,Wyoming,Carbon,-7.0,1,56007
+341070,329.8,41.937172,-105.85,2096,0,United States,Wyoming,Albany,-7.0,1,56001
+348867,35.2,41.710995,-106.0,2127,0,United States,Wyoming,Albany,-7.0,1,56001
+350167,122.1,41.673298,-106.0,2168,0,United States,Wyoming,Albany,-7.0,1,56001
+351463,134.8,41.6356,-106.2,2382,0,United States,Wyoming,Carbon,-7.0,1,56007
+363076,144.0,41.296333,-110.55,2233,0,United States,Wyoming,Uinta,-7.0,1,56041
+363077,61.0,41.296333,-110.5,2197,0,United States,Wyoming,Uinta,-7.0,1,56041
+364376,80.0,41.25864,-110.55,2335,0,United States,Wyoming,Uinta,-7.0,1,56041
+390340,3.2,40.50471,-112.35,1477,0,United States,Utah,Tooele,-7.0,1,49045
+404655,18.9,40.090054,-111.6,1449,0,United States,Utah,Utah,-7.0,1,49049
+480100,62.1,37.903664,-109.35,2163,0,United States,Utah,San Juan,-7.0,1,49037

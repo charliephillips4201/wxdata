@@ -1,0 +1,5 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code
+545477,1.5,36.01885,-90.5,88,0,United States,Arkansas,Greene,-6.0,1,05055
+562310,1.0,35.528797,-93.85,187,0,United States,Arkansas,Franklin,-6.0,1,05047
+564917,5.0,35.453403,-93.5,132,0,United States,Arkansas,Johnson,-6.0,1,05071
+627333,12.0,33.64398,-92.7,44,0,United States,Arkansas,Calhoun,-6.0,1,05013

@@ -1,0 +1,59 @@
+bchrrr_gid,bchrrr_nameplate,bchrrr_lat,bchrrr_lon,bchrrr_elevation,bchrrr_offshore,bchrrr_country,bchrrr_state,bchrrr_county,bchrrr_timezone,bchrrr_county_FIPS_Code
+2279124,10.0,44.658237,-73.07678,227,0,United States,Vermont,Chittenden,-5,50007
+2299848,65.0,44.755104,-72.434326,721,0,United States,Vermont,Orleans,-5,50019
+2301609,1.5,42.549587,-73.28693,683,0,United States,Massachusetts,Berkshire,-5,25003
+2301611,19.6,42.58531,-73.2728,473,0,United States,Massachusetts,Berkshire,-5,25003
+2307280,30.0,42.87519,-72.998566,707,0,United States,Vermont,Bennington,-5,50003
+2308211,28.5,42.727165,-73.03168,579,0,United States,Massachusetts,Berkshire,-5,25003
+2309155,6.0,42.864635,-72.94986,802,0,United States,Vermont,Bennington,-5,50003
+2312056,40.0,44.684387,-72.1084,484,0,United States,Vermont,Caledonia,-5,50005
+2315599,5.0,41.95367,-73.12985,382,0,United States,Connecticut,Litchfield,-5,09005
+2315614,1.5,42.22122,-73.02371,484,0,United States,Massachusetts,Berkshire,-5,25003
+2321082,5.0,42.207363,-72.87213,343,0,United States,Massachusetts,Hampden,-5,25013
+2331831,24.0,43.22915,-72.13446,481,0,United States,New Hampshire,Sullivan,-5,33019
+2334492,48.0,43.76396,-71.825806,555,0,United States,New Hampshire,Grafton,-5,33009
+2337928,28.8,43.066296,-72.01636,453,0,United States,New Hampshire,Hillsborough,-5,33011
+2338020,99.0,44.700768,-71.30496,447,0,United States,New Hampshire,Coos,-5,33007
+2343977,14.3,44.46593,-71.21805,515,0,United States,New Hampshire,Coos,-5,33007
+2345551,3.4,42.590206,-71.97803,325,0,United States,Massachusetts,Worcester,-5,25027
+2347238,3.4,42.561436,-71.937225,368,0,United States,Massachusetts,Worcester,-5,25027
+2349778,3.0,42.473835,-71.89484,323,0,United States,Massachusetts,Worcester,-5,25027
+2352588,132.0,45.382896,-70.52109,599,0,United States,Maine,Franklin,-5,23007
+2360730,65.9,44.622696,-70.62488,351,0,United States,Maine,Oxford,-5,23017
+2366243,20.0,44.410873,-70.557495,439,0,United States,Maine,Oxford,-5,23017
+2367006,3.0,41.69419,-71.72363,161,0,United States,Rhode Island,Kent,-5,44003
+2367920,12.0,41.670902,-71.70734,153,0,United States,Rhode Island,Kent,-5,44003
+2368998,34.2,44.6056,-70.38486,268,0,United States,Maine,Franklin,-5,23007
+2371552,6.0,41.79048,-71.55258,134,0,United States,Rhode Island,Providence,-5,44007
+2371553,6.0,41.808205,-71.545105,125,0,United States,Rhode Island,Providence,-5,44007
+2372451,6.0,41.784893,-71.52881,108,0,United States,Rhode Island,Providence,-5,44007
+2372452,3.0,41.802616,-71.5213,99,0,United States,Rhode Island,Providence,-5,44007
+2373502,22.8,44.505547,-70.29376,174,0,United States,Maine,Oxford,-5,23017
+2376912,1.5,41.579685,-71.48511,16,0,United States,Rhode Island,Washington,-5,44009
+2376924,9.0,41.792294,-71.39493,-7,0,United States,Rhode Island,Providence,-5,44007
+2378744,1.5,42.400867,-71.08026,10,0,United States,Massachusetts,Middlesex,-5,25017
+2381577,186.0,45.105377,-69.76019,430,0,United States,Maine,Somerset,-5,23025
+2382335,1.6,42.714264,-70.83652,12,0,United States,Massachusetts,Essex,-5,25009
+2383207,1.2,42.354633,-70.9682,0,0,United States,Massachusetts,Suffolk,-5,25025
+2384059,1.5,41.623226,-71.257996,-8,0,United States,Rhode Island,Newport,-5,44005
+2386750,2.0,41.747826,-71.12622,21,0,United States,Massachusetts,Bristol,-5,25005
+2388566,1.8,42.267155,-70.8479,23,0,United States,Massachusetts,Plymouth,-5,25023
+2389479,4.0,42.63273,-70.65979,18,0,United States,Massachusetts,Essex,-5,25009
+2393925,1.5,42.179554,-70.72797,0,0,United States,Massachusetts,Plymouth,-5,25023
+2396569,3.0,41.649662,-70.88092,-6,0,United States,Massachusetts,Bristol,-5,25005
+2401016,1.5,41.921253,-70.63104,39,0,United States,Massachusetts,Plymouth,-5,25023
+2403648,8.0,41.780243,-70.61432,0,0,United States,Massachusetts,Plymouth,-5,25023
+2403802,4.5,44.49625,-69.36066,207,0,United States,Maine,Waldo,-5,23027
+2406266,1.7,41.603924,-70.61322,36,0,United States,Massachusetts,Barnstable,-5,25001
+2406269,4.5,41.656902,-70.589966,33,0,United States,Massachusetts,Barnstable,-5,25001
+2406275,3.4,41.76283,-70.543304,65,0,United States,Massachusetts,Barnstable,-5,25001
+2416838,148.0,46.053738,-68.155945,193,0,United States,Maine,Aroostook,-5,23003
+2420947,60.0,45.338715,-68.383606,273,0,United States,Maine,Penobscot,-5,23019
+2424916,4.5,44.09666,-68.866516,12,0,United States,Maine,Knox,-5,23013
+2424955,29.1,44.781204,-68.526306,134,0,United States,Maine,Penobscot,-5,23019
+2428937,25.5,45.608063,-67.961914,175,0,United States,Maine,Washington,-5,23029
+2429682,42.9,45.07645,-68.20862,105,0,United States,Maine,Hancock,-5,23009
+2429705,57.0,45.479168,-68.00076,171,0,United States,Maine,Penobscot,-5,23019
+2433480,34.5,44.729465,-68.24588,71,0,United States,Maine,Hancock,-5,23009
+2435743,72.6,44.727966,-68.162994,101,0,United States,Maine,Hancock,-5,23009
+2435745,51.0,44.762993,-68.14514,82,0,United States,Maine,Hancock,-5,23009

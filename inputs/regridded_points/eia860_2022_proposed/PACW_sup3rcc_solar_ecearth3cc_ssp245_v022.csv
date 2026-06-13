@@ -1,0 +1,5 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code
+384420,100.0,46.5262,-120.00938,535,0,United States,Washington,Yakima,-8.0,1,53077
+384422,80.0,46.5262,-119.953125,450,0,United States,Washington,Yakima,-8.0,1,53077
+676404,2.5,42.9613,-123.27187,373,0,United States,Oregon,Douglas,-8.0,1,41019
+738556,2.8,42.20341,-121.80937,1348,0,United States,Oregon,Klamath,-8.0,1,41035

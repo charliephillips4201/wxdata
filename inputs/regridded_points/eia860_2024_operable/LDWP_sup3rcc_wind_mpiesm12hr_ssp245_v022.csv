@@ -1,0 +1,4 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+600701,102.0,38.580624,-112.9125,1513,0,United States,Utah,Millard,-7.0,1,49027
+602450,203.5,38.543224,-112.95,1503,0,United States,Utah,Beaver,-7.0,1,49001
+756311,135.0,35.251812,-118.1625,1310,0,United States,California,Kern,-8.0,1,06029

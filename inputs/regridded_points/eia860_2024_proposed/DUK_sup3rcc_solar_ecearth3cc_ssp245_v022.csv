@@ -1,0 +1,25 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code
+1209273,80.0,36.47711,-79.14375,145,0,United States,North Carolina,Person,-5.0,1,37145
+1220738,34.5,36.33676,-80.12813,218,0,United States,North Carolina,Stokes,-5.0,1,37169
+1229923,22.0,36.22448,-80.55,314,0,United States,North Carolina,Yadkin,-5.0,1,37197
+1234567,34.9,36.16834,-79.3125,203,0,United States,North Carolina,Alamance,-5.0,1,37001
+1243755,40.0,36.05606,-79.65,207,0,United States,North Carolina,Guilford,-5.0,1,37081
+1250617,10.0,35.97185,-80.71875,253,0,United States,North Carolina,Iredell,-5.0,1,37097
+1250623,7.5,35.97185,-80.55,230,0,United States,North Carolina,Davie,-5.0,1,37059
+1250626,5.0,35.97185,-80.46562,229,0,United States,North Carolina,Davie,-5.0,1,37059
+1259822,30.0,35.85957,-80.578125,220,0,United States,North Carolina,Davie,-5.0,1,37059
+1278237,55.0,35.63501,-80.15625,187,0,United States,North Carolina,Davidson,-5.0,1,37057
+1280539,80.0,35.60694,-80.1,216,0,United States,North Carolina,Davidson,-5.0,1,37057
+1280602,73.0,35.60694,-78.328125,65,0,United States,North Carolina,Johnston,-5.0,1,37101
+1294274,70.0,35.43852,-81.92812,328,0,United States,North Carolina,Rutherford,-5.0,1,37161
+1296590,28.9,35.41045,-81.47813,278,0,United States,North Carolina,Cleveland,-5.0,1,37045
+1298906,73.0,35.38238,-81.02812,211,0,United States,North Carolina,Gaston,-5.0,1,37071
+1298909,2.0,35.38238,-80.94375,213,0,United States,North Carolina,Mecklenburg,-5.0,1,37119
+1308200,5.0,35.2701,-78.38438,57,0,United States,North Carolina,Johnston,-5.0,1,37101
+1317408,80.0,35.15782,-78.15938,48,0,United States,North Carolina,Duplin,-5.0,1,37061
+1326644,80.0,35.04554,-77.14687,3,0,United States,North Carolina,Jones,-5.0,1,37103
+1358670,40.8,34.65256,-82.04063,199,0,United States,South Carolina,Laurens,-5.0,1,45059
+1420786,75.0,33.89467,-81.59062,197,0,United States,South Carolina,Saluda,-5.0,1,45081
+1466858,200.0,33.33326,-79.56563,2,0,United States,South Carolina,Georgetown,-5.0,1,45043
+1466860,50.0,33.33326,-79.50938,6,0,United States,South Carolina,Georgetown,-5.0,1,45043
+1528788,200.0,32.57537,-84.34688,186,0,United States,Georgia,Taylor,-5.0,1,13269

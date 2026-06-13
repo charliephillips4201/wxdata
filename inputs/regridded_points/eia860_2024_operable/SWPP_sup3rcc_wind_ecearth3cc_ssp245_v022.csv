@@ -1,0 +1,217 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+203338,199.4,48.74373,-102.62813,741,0,United States,North Dakota,Burke,-6.0,1,38013
+221727,150.0,48.51917,-102.9375,747,0,United States,North Dakota,Williams,-6.0,1,38105
+224021,298.8,48.4911,-103.10625,737,0,United States,North Dakota,Williams,-6.0,1,38105
+263186,4.5,48.01391,-101.27812,633,0,United States,North Dakota,Ward,-6.0,1,38101
+270086,115.5,47.9297,-101.27812,674,0,United States,North Dakota,Ward,-6.0,1,38101
+336774,198.8,47.11567,-101.61562,614,0,United States,North Dakota,Oliver,-7.0,1,38065
+355348,1.4,46.89111,-96.72188,276,0,United States,Minnesota,Clay,-6.0,1,27027
+375833,150.0,46.63848,-102.76875,832,0,United States,North Dakota,Stark,-7.0,1,38089
+378132,150.0,46.61041,-102.796875,851,0,United States,North Dakota,Hettinger,-7.0,1,38041
+449522,94.3,45.74024,-100.265625,584,0,United States,South Dakota,Campbell,-6.0,1,46021
+488734,153.6,45.26305,-97.11562,578,0,United States,South Dakota,Grant,-6.0,1,46051
+493306,99.0,45.20691,-97.90312,578,0,United States,South Dakota,Day,-6.0,1,46037
+516312,19.5,44.926205,-97.734375,542,0,United States,South Dakota,Clark,-6.0,1,46025
+520989,44.6,44.870064,-95.56875,312,0,United States,Minnesota,Chippewa,-6.0,1,27023
+525317,105.0,44.813923,-103.21875,916,0,United States,South Dakota,Butte,-7.0,1,46019
+553062,25.0,44.47708,-99.140625,621,0,United States,South Dakota,Hand,-6.0,1,46059
+559946,250.2,44.39287,-99.59062,603,0,United States,South Dakota,Hyde,-6.0,1,46069
+559974,200.0,44.39287,-98.80312,565,0,United States,South Dakota,Hand,-6.0,1,46059
+562244,200.0,44.3648,-99.64687,597,0,United States,South Dakota,Hyde,-6.0,1,46069
+592182,51.0,43.99989,-98.578125,518,0,United States,South Dakota,Jerauld,-6.0,1,46073
+601375,162.0,43.88761,-98.775,591,0,United States,South Dakota,Aurora,-6.0,1,46003
+615170,20.0,43.71919,-98.91563,516,0,United States,South Dakota,Brule,-6.0,1,46015
+615175,20.0,43.71919,-98.775,478,0,United States,South Dakota,Aurora,-6.0,1,46003
+638294,98.2,43.43849,-95.42812,469,0,United States,Iowa,Osceola,-6.0,1,19143
+638310,10.5,43.43849,-94.97813,446,0,United States,Iowa,Dickinson,-6.0,1,19059
+642940,10.5,43.38235,-94.13438,351,0,United States,Iowa,Kossuth,-6.0,1,19109
+661200,80.0,43.15779,-98.07188,568,0,United States,South Dakota,Bon Homme,-6.0,1,46009
+670419,220.0,43.04551,-97.5375,421,0,United States,South Dakota,Yankton,-6.0,1,46135
+670512,21.0,43.04551,-94.921875,429,0,United States,Iowa,Clay,-6.0,1,19041
+670540,2.3,43.04551,-94.13438,379,0,United States,Iowa,Kossuth,-6.0,1,19109
+686410,1.9,42.84902,-100.60313,825,0,United States,Nebraska,Cherry,-6.0,1,31031
+688739,3.0,42.82095,-99.7875,751,0,United States,Nebraska,Keya Paha,-6.0,1,31103
+698016,81.0,42.70867,-97.62187,548,0,United States,Nebraska,Knox,-6.0,1,31107
+698017,40.0,42.70867,-97.59375,527,0,United States,Nebraska,Knox,-6.0,1,31107
+707187,400.0,42.59639,-98.4375,587,0,United States,Nebraska,Holt,-6.0,1,31089
+718635,59.4,42.45604,-99.9,805,0,United States,Nebraska,Brown,-6.0,1,31017
+725644,318.1,42.37183,-96.83437,478,0,United States,Nebraska,Dixon,-6.0,1,31051
+730225,160.0,42.31569,-97.36875,544,0,United States,Nebraska,Pierce,-6.0,1,31139
+734831,298.0,42.25955,-97.2,489,0,United States,Nebraska,Wayne,-6.0,1,31179
+741704,202.5,42.17534,-97.95937,594,0,United States,Nebraska,Antelope,-6.0,1,31003
+741731,230.0,42.17534,-97.2,490,0,United States,Nebraska,Wayne,-6.0,1,31179
+750894,300.0,42.06306,-98.24062,612,0,United States,Nebraska,Antelope,-6.0,1,31003
+755543,2.5,42.00692,-96.8625,440,0,United States,Nebraska,Cuming,-6.0,1,31039
+757795,109.2,41.97885,-98.2125,602,0,United States,Nebraska,Antelope,-6.0,1,31003
+760100,206.5,41.95078,-98.07188,596,0,United States,Nebraska,Antelope,-6.0,1,31003
+767002,79.9,41.86657,-98.015625,612,0,United States,Nebraska,Boone,-6.0,1,31011
+767004,40.5,41.86657,-97.95937,617,0,United States,Nebraska,Boone,-6.0,1,31011
+783124,13.7,41.67008,-97.39687,517,0,United States,Nebraska,Platte,-6.0,1,31141
+801447,79.9,41.44552,-99.5625,817,0,United States,Nebraska,Custer,-6.0,1,31041
+810656,73.1,41.33324,-99.30937,736,0,United States,Nebraska,Custer,-6.0,1,31041
+824518,2.5,41.16482,-97.56563,514,0,United States,Nebraska,Polk,-6.0,1,31143
+847531,1.7,40.884117,-97.2,471,0,United States,Nebraska,Seward,-6.0,1,31159
+868215,6.8999999999999995,40.631485,-97.65,508,0,United States,Nebraska,Fillmore,-6.0,1,31059
+872791,1.7,40.575344,-98.325,579,0,United States,Nebraska,Adams,-6.0,1,31001
+877497,299.0,40.519203,-95.34375,321,0,United States,Missouri,Atchison,-6.0,1,29005
+879730,300.0,40.49113,-97.22813,457,0,United States,Nebraska,Saline,-6.0,1,31151
+886702,300.0,40.40692,-95.203125,327,0,United States,Missouri,Atchison,-6.0,1,29005
+893468,5.6,40.32271,-98.97188,648,0,United States,Nebraska,Franklin,-6.0,1,31061
+895788,250.7,40.29464,-98.40938,599,0,United States,Nebraska,Webster,-6.0,1,31181
+900388,89.7,40.2385,-98.40938,579,0,United States,Nebraska,Webster,-6.0,1,31181
+916540,74.8,40.04201,-96.94688,439,0,United States,Nebraska,Jefferson,-6.0,1,31095
+918876,60.0,40.01394,-95.93437,367,0,United States,Nebraska,Richardson,-6.0,1,31147
+934923,643.4,39.81745,-97.425,477,0,United States,Kansas,Republic,-6.0,1,20157
+939628,200.9,39.76131,-94.47188,296,0,United States,Missouri,De Kalb,-6.0,1,29063
+944159,300.6,39.70517,-96.4125,353,0,United States,Kansas,Marshall,-6.0,1,20117
+944161,73.8,39.70517,-96.35625,352,0,United States,Kansas,Marshall,-6.0,1,20117
+948773,300.0,39.64903,-96.01875,395,0,United States,Kansas,Nemaha,-6.0,1,20131
+967114,201.0,39.42447,-97.67812,494,0,United States,Kansas,Cloud,-6.0,1,20029
+976193,471.40000000000003,39.31219,-101.08125,977,0,United States,Kansas,Thomas,-6.0,1,20193
+992305,2.7,39.1157,-100.74375,907,0,United States,Kansas,Gove,-6.0,1,20063
+1001552,200.5,39.00342,-99.421875,681,0,United States,Kansas,Ellis,-6.0,1,20051
+1010797,249.3,38.89114,-98.15625,514,0,United States,Kansas,Lincoln,-6.0,1,20105
+1013053,4.0,38.86307,-99.39375,676,0,United States,Kansas,Ellis,-6.0,1,20051
+1015392,201.0,38.835,-98.296875,533,0,United States,Kansas,Ellsworth,-6.0,1,20053
+1026841,198.6,38.69465,-99.73125,737,0,United States,Kansas,Ness,-6.0,1,20135
+1038431,299.3,38.5543,-97.2,439,0,United States,Kansas,Marion,-6.0,1,20115
+1042890,99.0,38.49816,-101.16563,972,0,United States,Kansas,Wichita,-6.0,1,20203
+1045375,200.1,38.47009,-95.9625,368,0,United States,Kansas,Lyon,-6.0,1,20111
+1049849,50.7,38.41395,-99.50625,662,0,United States,Kansas,Rush,-6.0,1,20165
+1063736,200.6,38.24553,-97.05937,426,0,United States,Kansas,Marion,-6.0,1,20115
+1063780,199.0,38.24553,-95.82188,317,0,United States,Kansas,Coffey,-6.0,1,20031
+1086801,199.3,37.96483,-95.23125,327,0,United States,Kansas,Allen,-6.0,1,20001
+1091218,131.0,37.90869,-100.37813,838,0,United States,Kansas,Gray,-6.0,1,20069
+1093521,165.6,37.88062,-100.29375,827,0,United States,Kansas,Gray,-6.0,1,20069
+1095837,108.0,37.85255,-99.84375,747,0,United States,Kansas,Ford,-6.0,1,20057
+1095840,148.5,37.85255,-99.75938,749,0,United States,Kansas,Ford,-6.0,1,20057
+1095843,280.6,37.85255,-99.675,726,0,United States,Kansas,Ford,-6.0,1,20057
+1098139,167.9,37.82448,-99.7875,743,0,United States,Kansas,Ford,-6.0,1,20057
+1107508,197.4,37.7122,-95.03438,331,0,United States,Kansas,Bourbon,-6.0,1,20011
+1111932,297.6,37.65606,-99.984375,790,0,United States,Kansas,Ford,-6.0,1,20057
+1114193,249.8,37.62799,-101.08125,935,0,United States,Kansas,Haskell,-6.0,1,20081
+1114222,98.9,37.62799,-100.265625,843,0,United States,Kansas,Gray,-6.0,1,20069
+1116518,112.2,37.59992,-100.37813,854,0,United States,Kansas,Gray,-6.0,1,20069
+1116582,423.1,37.59992,-98.578125,567,0,United States,Kansas,Pratt,-6.0,1,20151
+1118954,150.0,37.57185,-96.55312,480,0,United States,Kansas,Butler,-6.0,1,20015
+1121155,12.5,37.54378,-99.3375,706,0,United States,Kansas,Kiowa,-6.0,1,20097
+1121174,243.5,37.54378,-98.80312,607,0,United States,Kansas,Pratt,-6.0,1,20151
+1123451,104.0,37.51571,-99.45,727,0,United States,Kansas,Kiowa,-6.0,1,20097
+1125734,178.2,37.48764,-99.92812,790,0,United States,Kansas,Ford,-6.0,1,20057
+1125896,301.0,37.48764,-95.37187,297,0,United States,Kansas,Neosho,-6.0,1,20133
+1128088,128.0,37.459568,-98.40938,529,0,United States,Kansas,Kingman,-6.0,1,20095
+1128159,200.0,37.459568,-96.4125,379,0,United States,Kansas,Elk,-6.0,1,20049
+1132827,149.4,37.403427,-94.5,282,0,United States,Missouri,Barton,-6.0,1,29011
+1134932,198.8,37.37536,-99.984375,786,0,United States,Kansas,Clark,-6.0,1,20025
+1134986,94.0,37.37536,-98.46562,545,0,United States,Kansas,Barber,-6.0,1,20007
+1134993,470.4,37.37536,-98.26875,510,0,United States,Kansas,Harper,-6.0,1,20077
+1137232,400.0,37.347286,-99.984375,785,0,United States,Kansas,Clark,-6.0,1,20025
+1144343,149.4,37.263077,-94.05,351,0,United States,Missouri,Lawrence,-6.0,1,29109
+1155730,150.0,37.122723,-97.22813,355,0,United States,Kansas,Sumner,-6.0,1,20191
+1167213,147.2,36.982372,-97.70625,369,0,United States,Oklahoma,Grant,-6.0,1,40053
+1171813,151.8,36.92623,-97.70625,363,0,United States,Oklahoma,Grant,-6.0,1,40053
+1171823,154.5,36.92623,-97.425,348,0,United States,Oklahoma,Kay,-6.0,1,40071
+1178723,59.8,36.84202,-97.425,341,0,United States,Oklahoma,Kay,-6.0,1,40071
+1181037,351.8,36.81395,-97.03125,339,0,United States,Oklahoma,Kay,-6.0,1,40071
+1183244,18.9,36.78588,-99.64687,601,0,United States,Oklahoma,Harper,-6.0,1,40059
+1194746,120.0,36.64553,-99.59062,639,0,United States,Oklahoma,Harper,-6.0,1,40059
+1194749,94.5,36.64553,-99.50625,643,0,United States,Oklahoma,Harper,-6.0,1,40059
+1197055,102.0,36.61746,-99.3375,589,0,United States,Oklahoma,Harper,-6.0,1,40059
+1199303,100.0,36.58939,-100.8,887,0,United States,Oklahoma,Beaver,-6.0,1,40007
+1201608,200.0,36.56132,-100.65938,863,0,United States,Oklahoma,Beaver,-6.0,1,40007
+1201611,198.0,36.56132,-100.575,868,0,United States,Oklahoma,Beaver,-6.0,1,40007
+1201676,199.0,36.56132,-98.74687,501,0,United States,Oklahoma,Woods,-6.0,1,40151
+1201714,300.0,36.56132,-97.67812,337,0,United States,Oklahoma,Garfield,-6.0,1,40047
+1203876,200.0,36.53325,-101.55937,964,0,United States,Oklahoma,Texas,-6.0,1,40139
+1203954,148.4,36.53325,-99.36562,622,0,United States,Oklahoma,Woodward,-6.0,1,40153
+1204001,250.0,36.53325,-98.04375,414,0,United States,Oklahoma,Garfield,-6.0,1,40047
+1204033,297.8,36.53325,-97.14375,297,0,United States,Oklahoma,Noble,-6.0,1,40103
+1206174,20.0,36.50518,-101.61562,1005,0,United States,Oklahoma,Texas,-6.0,1,40139
+1206182,114.0,36.50518,-101.390625,947,0,United States,Oklahoma,Texas,-6.0,1,40139
+1206201,299.7,36.50518,-100.85625,894,0,United States,Oklahoma,Beaver,-6.0,1,40007
+1208467,10.0,36.47711,-101.8125,1070,0,United States,Texas,Sherman,-6.0,1,48421
+1208541,250.0,36.47711,-99.73125,714,0,United States,Oklahoma,Ellis,-6.0,1,40045
+1208614,98.8,36.47711,-97.67812,338,0,United States,Oklahoma,Garfield,-6.0,1,40047
+1210765,10.0,36.44904,-101.86875,1062,0,United States,Texas,Sherman,-6.0,1,48421
+1213082,79.8,36.42097,-101.390625,964,0,United States,Texas,Hansford,-6.0,1,48195
+1215521,248.2,36.3929,-97.48125,335,0,United States,Oklahoma,Garfield,-6.0,1,40047
+1220050,101.2,36.33676,-99.47813,719,0,United States,Oklahoma,Woodward,-6.0,1,40153
+1222277,1027.0,36.30869,-101.53125,1000,0,United States,Texas,Hansford,-6.0,1,48195
+1222418,247.3,36.30869,-97.56563,359,0,United States,Oklahoma,Garfield,-6.0,1,40047
+1224650,151.8,36.28062,-99.47813,706,0,United States,Oklahoma,Woodward,-6.0,1,40153
+1224697,288.0,36.28062,-98.15625,389,0,United States,Oklahoma,Major,-6.0,1,40093
+1226896,249.9,36.25255,-100.99687,921,0,United States,Texas,Ochiltree,-6.0,1,48357
+1233846,225.0,36.16834,-99.59062,760,0,United States,Oklahoma,Woodward,-6.0,1,40153
+1233855,198.6,36.16834,-99.3375,689,0,United States,Oklahoma,Woodward,-6.0,1,40153
+1238467,297.6,36.1122,-99.0,563,0,United States,Oklahoma,Dewey,-6.0,1,40043
+1243110,299.3,36.05606,-97.79063,352,0,United States,Oklahoma,Kingfisher,-6.0,1,40073
+1245264,10.0,36.02799,-101.89687,1080,0,United States,Texas,Moore,-6.0,1,48341
+1245377,227.5,36.02799,-98.71875,589,0,United States,Oklahoma,Dewey,-6.0,1,40043
+1247565,10.0,35.99992,-101.86875,1076,0,United States,Texas,Moore,-6.0,1,48341
+1247717,201.5,35.99992,-97.59375,317,0,United States,Oklahoma,Logan,-6.0,1,40083
+1249867,10.0,35.97185,-101.8125,1069,0,United States,Texas,Moore,-6.0,1,48341
+1249877,10.0,35.97185,-101.53125,1015,0,United States,Texas,Hutchinson,-6.0,1,48233
+1249977,199.0,35.97185,-98.71875,583,0,United States,Oklahoma,Dewey,-6.0,1,40043
+1252164,49.5,35.94378,-101.89687,1083,0,United States,Texas,Moore,-6.0,1,48341
+1254477,10.0,35.91571,-101.53125,1023,0,United States,Texas,Hutchinson,-6.0,1,48233
+1259168,130.0,35.85957,-98.97188,601,0,United States,Oklahoma,Dewey,-6.0,1,40043
+1263660,8.8,35.80343,-102.00938,1095,0,United States,Texas,Moore,-6.0,1,48341
+1263661,10.0,35.80343,-101.98125,1096,0,United States,Texas,Moore,-6.0,1,48341
+1266110,298.0,35.77536,-97.79063,357,0,United States,Oklahoma,Kingfisher,-6.0,1,40073
+1270673,999.0,35.71922,-98.83125,535,0,United States,Oklahoma,Custer,-6.0,1,40039
+1277602,293.7,35.63501,-98.015625,412,0,United States,Oklahoma,Canadian,-6.0,1,40017
+1286738,132.0,35.52273,-99.81563,740,0,United States,Oklahoma,Roger Mills,-6.0,1,40129
+1286753,123.0,35.52273,-99.39375,608,0,United States,Oklahoma,Roger Mills,-6.0,1,40129
+1286776,147.0,35.52273,-98.74687,532,0,United States,Oklahoma,Custer,-6.0,1,40039
+1291287,80.0,35.46659,-101.25,1042,0,United States,Texas,Carson,-6.0,1,48065
+1291335,198.10000000000002,35.46659,-99.9,728,0,United States,Oklahoma,Roger Mills,-6.0,1,40129
+1298175,79.6,35.38238,-101.5875,1087,0,United States,Texas,Carson,-6.0,1,48065
+1298177,79.5,35.38238,-101.53125,1077,0,United States,Texas,Carson,-6.0,1,48065
+1298293,130.0,35.38238,-98.26875,485,0,United States,Oklahoma,Canadian,-6.0,1,40017
+1298296,100.8,35.38238,-98.18437,445,0,United States,Oklahoma,Canadian,-6.0,1,40017
+1302777,11.5,35.32624,-101.53125,1076,0,United States,Texas,Carson,-6.0,1,48065
+1302900,100.8,35.32624,-98.07188,443,0,United States,Oklahoma,Grady,-6.0,1,40051
+1305050,161.0,35.29817,-102.29063,1169,0,United States,Texas,Oldham,-6.0,1,48359
+1305208,99.1,35.29817,-97.84688,401,0,United States,Oklahoma,Grady,-6.0,1,40051
+1307503,99.2,35.2701,-97.9875,417,0,United States,Oklahoma,Grady,-6.0,1,40051
+1309653,239.2,35.24203,-102.20625,1194,0,United States,Texas,Oldham,-6.0,1,48359
+1312063,301.7,35.21396,-99.1125,527,0,United States,Oklahoma,Washita,-6.0,1,40149
+1314370,74.0,35.18589,-98.91563,495,0,United States,Oklahoma,Washita,-6.0,1,40149
+1316498,1.5,35.15782,-103.75313,1267,0,United States,New Mexico,Quay,-7.0,1,35037
+1318967,148.8,35.12975,-99.0,502,0,United States,Oklahoma,Washita,-6.0,1,40149
+1330312,100.0,34.9894,-103.359375,1437,0,United States,New Mexico,Quay,-7.0,1,35037
+1330489,303.2,34.9894,-98.38125,420,0,United States,Oklahoma,Caddo,-6.0,1,40015
+1332668,3.5,34.96133,-101.78438,1101,0,United States,Texas,Randall,-6.0,1,48381
+1332793,99.5,34.96133,-98.26875,442,0,United States,Oklahoma,Caddo,-6.0,1,40015
+1332796,201.5,34.96133,-98.18437,404,0,United States,Oklahoma,Caddo,-6.0,1,40015
+1337383,99.8,34.90519,-98.55,538,0,United States,Oklahoma,Caddo,-6.0,1,40015
+1339681,151.4,34.87712,-98.60625,542,0,United States,Oklahoma,Caddo,-6.0,1,40015
+1341982,74.3,34.84905,-98.578125,593,0,United States,Oklahoma,Comanche,-6.0,1,40031
+1344286,99.0,34.82098,-98.46562,463,0,United States,Oklahoma,Comanche,-6.0,1,40031
+1344304,108.0,34.82098,-97.95937,433,0,United States,Oklahoma,Grady,-6.0,1,40051
+1351013,9.9,34.73677,-103.33125,1415,0,United States,New Mexico,Curry,-7.0,1,35009
+1351014,9.9,34.73677,-103.30312,1406,0,United States,New Mexico,Curry,-7.0,1,35009
+1355809,249.9,34.68063,-97.81875,378,0,United States,Oklahoma,Stephens,-6.0,1,40137
+1362802,100.0,34.59642,-95.203125,388,0,United States,Oklahoma,Pushmataha,-6.0,1,40127
+1364843,276.0,34.56835,-102.4875,1210,0,United States,Texas,Castro,-6.0,1,48069
+1369641,117.0,34.51221,-96.91875,362,0,United States,Oklahoma,Murray,-6.0,1,40099
+1371946,303.5,34.48414,-96.77812,347,0,United States,Oklahoma,Johnston,-6.0,1,40069
+1374229,150.0,34.45607,-97.25625,414,0,United States,Oklahoma,Murray,-6.0,1,40099
+1376528,140.0,34.428,-97.28438,411,0,United States,Oklahoma,Murray,-6.0,1,40099
+1378833,100.0,34.39993,-97.14375,368,0,United States,Oklahoma,Murray,-6.0,1,40099
+1408537,148.4,34.03502,-102.65625,1185,0,United States,Texas,Bailey,-6.0,1,48017
+1413094,120.0,33.978878,-103.86562,1388,0,United States,New Mexico,Chaves,-7.0,1,35005
+1415418,522.0,33.95081,-103.19063,1284,0,United States,New Mexico,Roosevelt,-7.0,1,35041
+1417707,250.0,33.922737,-103.5,1333,0,United States,New Mexico,Roosevelt,-7.0,1,35041
+1417769,478.0,33.922737,-101.75625,1016,0,United States,Texas,Hale,-6.0,1,48189
+1420012,50.0,33.89467,-103.359375,1327,0,United States,New Mexico,Roosevelt,-7.0,1,35041
+1433879,20.0,33.726246,-101.475,960,0,United States,Texas,Crosby,-6.0,1,48107
+1433966,200.6,33.726246,-99.02812,358,0,United States,Texas,Baylor,-6.0,1,48023
+1436177,80.0,33.698174,-101.53125,968,0,United States,Texas,Crosby,-6.0,1,48107
+1438482,10.0,33.670105,-101.390625,948,0,United States,Texas,Crosby,-6.0,1,48107
+1445358,8.7,33.58589,-102.06563,1017,0,United States,Texas,Lubbock,-6.0,1,48303
+1449926,150.0,33.529755,-102.96562,1186,0,United States,Texas,Cochran,-6.0,1,48079
+1463716,29.9,33.361332,-103.24687,1216,0,United States,New Mexico,Lea,-7.0,1,35025
+1491294,15.0,33.02449,-103.86562,1324,0,United States,New Mexico,Chaves,-7.0,1,35005
+1491371,61.2,33.02449,-101.7,918,0,United States,Texas,Lynn,-6.0,1,48305
+1498215,27.3,32.94028,-103.275,1172,0,United States,New Mexico,Lea,-7.0,1,35025

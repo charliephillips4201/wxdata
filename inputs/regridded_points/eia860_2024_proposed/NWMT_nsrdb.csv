@@ -1,0 +1,4 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+302210,200.0,45.05,-113.06,1772,United States,Montana,Beaverhead,-7,30001
+307153,200.0,46.13,-112.82,1506,United States,Montana,Deer Lodge,-7,30023
+336476,2.0,45.93,-111.46,1285,United States,Montana,Gallatin,-7,30031

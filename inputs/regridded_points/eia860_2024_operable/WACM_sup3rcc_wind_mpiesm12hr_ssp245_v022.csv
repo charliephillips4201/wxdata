@@ -1,0 +1,17 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+214240,104.0,46.846546,-102.075,754,0,United States,North Dakota,Morton,-7.0,1,38059
+321059,40.5,44.565006,-99.4875,556,0,United States,South Dakota,Hyde,-6.0,1,46069
+326387,97.4,44.452797,-96.5625,593,0,United States,South Dakota,Brookings,-6.0,1,46011
+387376,124.3,43.143715,-106.35,1710,0,United States,Wyoming,Natrona,-7.0,1,56025
+474947,30.0,41.273598,-103.6875,1480,0,United States,Nebraska,Kimball,-7.0,1,31105
+481912,52.5,41.123985,-105.0,1994,0,United States,Wyoming,Laramie,-7.0,1,56021
+483659,226.0,41.086586,-105.1125,2152,0,United States,Wyoming,Laramie,-7.0,1,56021
+485412,105.7,41.049183,-105.0,1996,0,United States,Wyoming,Laramie,-7.0,1,56021
+490691,145.0,40.936974,-103.9125,1594,0,United States,Colorado,Weld,-7.0,1,08123
+499472,96.1,40.74996,-102.75,1264,0,United States,Colorado,Logan,-7.0,1,08075
+506467,205.6,40.600353,-102.9375,1337,0,United States,Colorado,Logan,-7.0,1,08075
+565983,51.0,39.328674,-102.3375,1281,0,United States,Colorado,Kit Carson,-7.0,1,08063
+579970,104.0,39.029453,-102.825,1472,0,United States,Colorado,Cheyenne,-7.0,1,08017
+620172,1.8,38.169197,-104.625,1502,0,United States,Colorado,Pueblo,-7.0,1,08101
+639416,8.0,37.75777,-104.85,1852,0,United States,Colorado,Huerfano,-7.0,1,08055
+639477,75.0,37.75777,-102.5625,1309,0,United States,Colorado,Prowers,-7.0,1,08099

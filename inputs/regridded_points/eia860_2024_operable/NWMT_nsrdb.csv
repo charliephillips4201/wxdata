@@ -1,0 +1,10 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+308837,80.0,45.25,-112.74,1719,United States,Montana,Beaverhead,-7,30001
+319012,3.0,46.81,-112.26,1426,United States,Montana,Lewis and Clark,-7,30049
+323374,3.0,46.69,-112.06,1274,United States,Montana,Lewis and Clark,-7,30049
+336476,2.0,45.93,-111.46,1285,United States,Montana,Gallatin,-7,30031
+340820,3.0,47.53,-111.26,1046,United States,Montana,Cascade,-7,30013
+378099,2.0,45.69,-109.58,1279,United States,Montana,Sweet Grass,-7,30097
+392314,3.0,46.29,-108.94,1056,United States,Montana,Golden Valley,-7,30037
+399299,80.0,45.85,-108.62,1084,United States,Montana,Yellowstone,-7,30111
+421494,3.0,45.73,-107.62,890,United States,Montana,Big Horn,-7,30003

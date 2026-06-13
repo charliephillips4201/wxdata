@@ -1,0 +1,27 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+157486,100.7,47.14,-120.675,744,0,United States,Washington,Kittitas,-8.0,1,53037
+169118,6.0,46.78,-124.075,5,0,United States,Washington,Pacific,-8.0,1,53049
+177043,342.7,46.54,-117.825,441,0,United States,Washington,Garfield,-8.0,1,53023
+180943,156.6,46.42,-117.825,712,0,United States,Washington,Columbia,-8.0,1,53013
+191318,95.9,46.1,-119.075,391,0,United States,Washington,Benton,-8.0,1,53005
+192621,176.9,46.06,-118.925,266,0,United States,Washington,Walla Walla,-8.0,1,53071
+193923,122.8,46.02,-118.825,343,0,United States,Washington,Walla Walla,-8.0,1,53071
+196526,25.0,45.94,-118.675,550,0,United States,Oregon,Umatilla,-8.0,1,41059
+196528,66.1,45.94,-118.575,432,0,United States,Oregon,Umatilla,-8.0,1,41059
+199083,136.3,45.86,-120.825,558,0,United States,Washington,Klickitat,-8.0,1,53039
+200393,302.9,45.82,-120.325,736,0,United States,Washington,Klickitat,-8.0,1,53039
+201689,103.4,45.78,-120.525,512,0,United States,Washington,Klickitat,-8.0,1,53039
+202983,262.2,45.74,-120.825,517,0,United States,Washington,Klickitat,-8.0,1,53039
+202984,50.0,45.74,-120.775,884,0,United States,Washington,Klickitat,-8.0,1,53039
+202998,265.0,45.74,-120.075,201,0,United States,Oregon,Gilliam,-8.0,1,41021
+204295,102.9,45.7,-120.225,207,0,United States,Oregon,Gilliam,-8.0,1,41021
+204298,290.0,45.7,-120.075,218,0,United States,Oregon,Gilliam,-8.0,1,41021
+205593,102.9,45.66,-120.325,345,0,United States,Oregon,Gilliam,-8.0,1,41021
+205595,110.4,45.66,-120.225,309,0,United States,Oregon,Gilliam,-8.0,1,41021
+205600,72.0,45.66,-119.975,214,0,United States,Oregon,Morrow,-8.0,1,41049
+206887,9.0,45.62,-120.625,472,0,United States,Oregon,Sherman,-8.0,1,41055
+208199,290.0,45.58,-120.025,311,0,United States,Oregon,Gilliam,-8.0,1,41021
+209507,300.0,45.54,-119.625,386,0,United States,Oregon,Morrow,-8.0,1,41049
+214713,20.0,45.38,-119.325,917,0,United States,Oregon,Morrow,-8.0,1,41049
+218594,49.8,45.26,-120.275,914,0,United States,Oregon,Gilliam,-8.0,1,41021
+279865,57.6,43.38,-111.725,1878,0,United States,Idaho,Bonneville,-7.0,1,16019

@@ -1,0 +1,23 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code
+1701337,74.9,30.47011,-82.96875,46,0,United States,Florida,Hamilton,-5.0,1,12047
+1703629,74.9,30.44204,-83.19375,26,0,United States,Florida,Hamilton,-5.0,1,12047
+1708230,8.8,30.3859,-83.16563,27,0,United States,Florida,Suwannee,-5.0,1,12121
+1728916,5.1,30.13327,-83.55937,19,0,United States,Florida,Taylor,-5.0,1,12123
+1731150,74.9,30.1052,-85.41563,8,0,United States,Florida,Bay,-6.0,1,12005
+1749647,74.9,29.88064,-82.6875,22,0,United States,Florida,Columbia,-5.0,1,12023
+1770341,74.9,29.62801,-82.85625,15,0,United States,Florida,Gilchrist,-5.0,1,12041
+1779556,74.9,29.51573,-82.43437,23,0,United States,Florida,Alachua,-5.0,1,12001
+1820948,74.9,29.010468,-82.65938,14,0,United States,Florida,Citrus,-5.0,1,12017
+1830195,74.5,28.898188,-81.3375,5,0,United States,Florida,Volusia,-5.0,1,12127
+1848594,1.5,28.673624,-81.36562,27,0,United States,Florida,Seminole,-5.0,1,12117
+1860099,1.9,28.533272,-81.225,21,0,United States,Florida,Orange,-5.0,1,12095
+1864701,5.1,28.47713,-81.16875,24,0,United States,Florida,Orange,-5.0,1,12095
+1871585,52.0,28.39292,-81.61875,34,0,United States,Florida,Orange,-5.0,1,12095
+1873887,4.9,28.36485,-81.5625,30,0,United States,Florida,Orange,-5.0,1,12095
+1899147,1.9,28.05608,-82.6875,10,0,United States,Florida,Pinellas,-5.0,1,12103
+1899198,3.8,28.05608,-81.25313,19,0,United States,Florida,Osceola,-5.0,1,12097
+1910678,7.3,27.91573,-81.81563,34,0,United States,Florida,Polk,-5.0,1,12105
+1933674,74.9,27.63503,-81.92812,37,0,United States,Florida,Hardee,-5.0,1,12049
+1933684,74.9,27.63503,-81.64687,31,0,United States,Florida,Hardee,-5.0,1,12049
+1938269,74.5,27.57889,-82.06875,42,0,United States,Florida,Manatee,-5.0,1,12081
+1958994,45.0,27.32626,-81.36562,46,0,United States,Florida,Highlands,-5.0,1,12055

@@ -1,0 +1,199 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code,miso_lrz
+701520,295.1,46.41,-96.82,288,United States,North Dakota,Richland,-6,38077,LRZ1
+703390,1.0,46.65,-96.74,279,United States,Minnesota,Clay,-6,27027,LRZ1
+712722,1.0,44.01,-96.34,501,United States,Minnesota,Pipestone,-6,27117,LRZ1
+722642,1.0,43.97,-95.9,507,United States,Minnesota,Murray,-6,27101,LRZ1
+725273,1.0,44.81,-95.78,323,United States,Minnesota,Yellow Medicine,-6,27173,LRZ1
+727029,1.0,44.97,-95.7,305,United States,Minnesota,Chippewa,-6,27023,LRZ1
+728260,150.0,30.73,-95.66,102,United States,Texas,Walker,-6,48471,LRZ9
+732264,1.0,44.77,-95.46,301,United States,Minnesota,Renville,-6,27129,LRZ1
+733518,225.0,29.29,-95.42,14,United States,Texas,Brazoria,-6,48039,
+738308,1.0,44.93,-95.18,334,United States,Minnesota,Kandiyohi,-6,27067,LRZ1
+739104,50.0,47.53,-95.14,444,United States,Minnesota,Beltrami,-6,27007,LRZ1
+740030,1.0,44.81,-95.1,327,United States,Minnesota,Renville,-6,27129,LRZ1
+744305,1.0,44.53,-94.9,272,United States,Minnesota,Renville,-6,27129,LRZ1
+750190,1.0,45.61,-94.62,378,United States,Minnesota,Stearns,-6,27145,LRZ1
+753064,140.0,30.85,-94.5,100,United States,Texas,Tyler,-6,48457,LRZ9
+755240,1.4,41.09,-94.38,395,United States,Iowa,Union,-6,19175,LRZ3
+756314,115.0,30.41,-94.34,34,United States,Texas,Hardin,-6,48199,LRZ9
+757931,200.0,30.29,-94.26,24,United States,Texas,Hardin,-6,48199,LRZ9
+761583,1.0,45.61,-94.06,321,United States,Minnesota,Benton,-6,27009,LRZ1
+762396,250.0,45.45,-94.02,300,United States,Minnesota,Sherburne,-6,27141,LRZ1
+762397,1.0,45.41,-94.02,293,United States,Minnesota,Sherburne,-6,27141,LRZ1
+762412,0.9,44.81,-94.02,299,United States,Minnesota,McLeod,-6,27085,LRZ1
+762538,25.0,39.77,-94.02,282,United States,Missouri,Caldwell,-6,29025,
+765638,237.1,45.37,-93.86,291,United States,Minnesota,Sherburne,-6,27141,LRZ1
+770859,240.0,31.97,-93.62,105,United States,Louisiana,De Soto,-6,22031,LRZ9
+778734,1.0,44.49,-93.22,303,United States,Minnesota,Dakota,-6,27037,LRZ1
+780385,1.0,44.41,-93.14,333,United States,Minnesota,Rice,-6,27131,LRZ1
+784830,4.5,32.57,-92.94,119,United States,Louisiana,Bienville,-6,22013,LRZ9
+786168,1.0,45.49,-92.86,271,United States,Minnesota,Chisago,-6,27025,LRZ1
+788754,5.0,41.73,-92.74,306,United States,Iowa,Poweshiek,-6,19157,LRZ3
+789527,1.0,44.05,-92.7,372,United States,Minnesota,Dodge,-6,27039,LRZ1
+792116,250.0,40.17,-92.58,294,United States,Missouri,Adair,-6,29001,LRZ5
+794022,65.0,30.05,-92.5,4,United States,Louisiana,Vermilion,-6,22113,LRZ9
+795665,150.0,30.41,-92.42,15,United States,Louisiana,Acadia,-6,22001,LRZ9
+797771,101.0,45.13,-92.3,344,United States,Wisconsin,Saint Croix,-6,55109,LRZ2
+799675,4.9,34.69,-92.22,86,United States,Arkansas,Pulaski,-6,05119,LRZ8
+803029,49.0,32.69,-92.06,29,United States,Louisiana,Ouachita,-6,22073,LRZ9
+803086,4.3,30.41,-92.06,19,United States,Louisiana,Saint Landry,-6,22097,LRZ9
+803569,1.0,44.37,-92.02,210,United States,Minnesota,Wabasha,-6,27157,LRZ1
+803570,1.0,44.33,-92.02,274,United States,Minnesota,Wabasha,-6,27157,LRZ1
+804404,1.0,44.33,-91.98,207,United States,Minnesota,Wabasha,-6,27157,LRZ1
+805380,250.0,38.97,-91.94,266,United States,Missouri,Callaway,-6,29027,LRZ5
+806363,75.0,33.33,-91.9,48,United States,Arkansas,Ashley,-6,05003,LRZ8
+806376,4.8,32.81,-91.9,39,United States,Louisiana,Morehouse,-6,22067,LRZ9
+806378,4.8,32.73,-91.9,51,United States,Louisiana,Morehouse,-6,22067,LRZ9
+807062,50.0,39.17,-91.86,236,United States,Missouri,Audrain,-6,29007,LRZ5
+807183,4.8,34.33,-91.86,64,United States,Arkansas,Jefferson,-6,05069,LRZ8
+807945,200.0,38.17,-91.82,270,United States,Missouri,Maries,-6,29125,LRZ5
+811554,4.8,32.17,-91.66,29,United States,Louisiana,Franklin,-6,22041,LRZ9
+813067,100.0,42.29,-91.58,285,United States,Iowa,Linn,-6,19113,LRZ3
+813313,3.0,32.45,-91.58,29,United States,Louisiana,Richland,-6,22083,LRZ9
+813361,150.0,30.53,-91.58,10,United States,Louisiana,Pointe Coupee,-6,22077,LRZ9
+814014,60.0,39.37,-91.54,227,United States,Missouri,Ralls,-6,29173,LRZ5
+814124,4.8,34.97,-91.54,61,United States,Arkansas,Prairie,-6,05117,LRZ8
+815064,4.8,32.45,-91.5,31,United States,Louisiana,Richland,-6,22083,LRZ9
+815894,4.8,34.57,-91.46,63,United States,Arkansas,Prairie,-6,05117,LRZ8
+815911,4.8,33.89,-91.46,49,United States,Arkansas,Desha,-6,05041,LRZ8
+819308,140.0,39.81,-91.3,206,United States,Illinois,Adams,-6,17001,LRZ4
+823728,24.0,41.37,-91.1,166,United States,Iowa,Muscatine,-6,19139,LRZ3
+823890,200.0,34.89,-91.1,60,United States,Arkansas,Saint Francis,-6,05123,LRZ8
+826562,4.8,35.49,-90.98,69,United States,Arkansas,Poinsett,-6,05111,LRZ8
+829200,167.2,39.01,-90.86,192,United States,Missouri,Lincoln,-6,29113,LRZ5
+830263,200.0,33.13,-90.82,33,United States,Mississippi,Washington,-6,28151,LRZ10
+831123,4.8,35.37,-90.78,79,United States,Arkansas,Cross,-6,05037,LRZ8
+831127,139.8,35.21,-90.78,94,United States,Arkansas,Cross,-6,05037,LRZ8
+831133,4.8,34.97,-90.78,99,United States,Arkansas,Saint Francis,-6,05123,LRZ8
+832039,135.0,35.37,-90.74,104,United States,Arkansas,Cross,-6,05037,LRZ8
+832174,150.0,29.97,-90.74,6,United States,Louisiana,Saint James,-6,22093,LRZ9
+832979,4.8,34.57,-90.7,65,United States,Arkansas,Phillips,-6,05107,LRZ8
+832998,80.0,33.81,-90.7,43,United States,Mississippi,Bolivar,-6,28011,LRZ10
+833937,100.0,33.69,-90.66,41,United States,Mississippi,Bolivar,-6,28011,LRZ10
+834871,200.0,34.45,-90.62,53,United States,Arkansas,Phillips,-6,05107,LRZ8
+835658,5.0,41.21,-90.58,234,United States,Illinois,Mercer,-6,17131,LRZ4
+836877,100.0,30.81,-90.54,67,United States,Louisiana,Tangipahoa,-6,22105,LRZ9
+839643,450.0,35.05,-90.42,61,United States,Arkansas,Saint Francis,-6,05123,LRZ8
+840667,150.0,32.41,-90.38,84,United States,Mississippi,Hinds,-6,28049,LRZ10
+841424,150.0,40.37,-90.34,196,United States,Illinois,Fulton,-6,17057,LRZ4
+841434,3.5,39.97,-90.34,161,United States,Illinois,Cass,-6,17017,LRZ4
+841585,100.0,33.93,-90.34,44,United States,Mississippi,Tallahatchie,-6,28135,LRZ10
+843466,190.0,34.85,-90.26,62,United States,Mississippi,Tunica,-6,28143,LRZ10
+844246,1.3,41.81,-90.22,184,United States,Iowa,Clinton,-6,19045,LRZ3
+846131,4.3,41.85,-90.14,187,United States,Illinois,Whiteside,-6,17195,LRZ4
+846200,5.0,39.09,-90.14,199,United States,Illinois,Macoupin,-6,17117,LRZ4
+847058,2.3,41.85,-90.1,188,United States,Illinois,Whiteside,-6,17195,LRZ4
+848067,5.0,38.61,-90.06,132,United States,Illinois,Saint Clair,-6,17163,LRZ4
+848989,2.5,38.85,-90.02,153,United States,Illinois,Madison,-6,17119,LRZ4
+849824,4.0,42.49,-89.98,304,United States,Illinois,Jo Daviess,-6,17085,LRZ4
+851792,200.0,37.41,-89.9,179,United States,Missouri,Bollinger,-6,29017,
+852753,200.0,35.93,-89.86,77,United States,Arkansas,Mississippi,-6,05093,LRZ8
+853610,5.0,38.57,-89.82,136,United States,Illinois,Saint Clair,-6,17163,LRZ4
+855434,50.0,40.17,-89.74,175,United States,Illinois,Mason,-6,17125,LRZ4
+856353,4.9,40.81,-89.7,208,United States,Illinois,Peoria,-6,17143,LRZ4
+857293,2.0,40.61,-89.66,164,United States,Illinois,Peoria,-6,17143,LRZ4
+857382,100.0,37.05,-89.66,97,United States,Missouri,Scott,-6,29201,LRZ5
+859075,1182.0,44.45,-89.58,328,United States,Wisconsin,Portage,-6,55097,LRZ2
+859169,1.0,40.69,-89.58,153,United States,Illinois,Peoria,-6,17143,LRZ4
+860121,2.0,40.37,-89.54,180,United States,Illinois,Tazewell,-6,17179,LRZ4
+861037,5.0,41.57,-89.5,264,United States,Illinois,Bureau,-6,17011,LRZ4
+861040,5.0,41.45,-89.5,213,United States,Illinois,Bureau,-6,17011,LRZ4
+861290,96.0,31.45,-89.5,80,United States,Mississippi,Covington,-6,28031,LRZ10
+862044,5.0,39.13,-89.46,192,United States,Illinois,Montgomery,-6,17135,LRZ4
+862888,1.4,43.21,-89.42,298,United States,Wisconsin,Dane,-6,55025,LRZ2
+862894,20.0,42.97,-89.42,314,United States,Wisconsin,Dane,-6,55025,LRZ2
+863840,6.0,42.97,-89.38,284,United States,Wisconsin,Dane,-6,55025,LRZ2
+864800,5.0,42.01,-89.34,242,United States,Illinois,Ogle,-6,17141,
+864862,1.1,39.53,-89.34,184,United States,Illinois,Christian,-6,17021,LRZ4
+865711,2.3,42.97,-89.3,270,United States,Wisconsin,Dane,-6,55025,LRZ2
+865727,5.0,42.33,-89.3,233,United States,Illinois,Winnebago,-6,17201,LRZ4
+865762,35.0,40.93,-89.3,208,United States,Illinois,Marshall,-6,17123,LRZ4
+865789,2.0,39.85,-89.3,181,United States,Illinois,Sangamon,-6,17167,LRZ4
+866645,1.4,43.01,-89.26,269,United States,Wisconsin,Dane,-6,55025,LRZ2
+866697,10.8,40.93,-89.26,218,United States,Illinois,Marshall,-6,17123,LRZ4
+866755,2.0,38.61,-89.26,139,United States,Illinois,Clinton,-6,17027,LRZ4
+868629,50.0,38.61,-89.18,148,United States,Illinois,Clinton,-6,17027,LRZ4
+868636,5.0,38.33,-89.18,167,United States,Illinois,Washington,-6,17189,LRZ4
+869473,4.6,42.25,-89.14,241,United States,Illinois,Winnebago,-6,17201,LRZ4
+869567,2.0,38.49,-89.14,154,United States,Illinois,Marion,-6,17121,LRZ4
+870375,200.0,43.49,-89.1,293,United States,Wisconsin,Columbia,-6,55021,LRZ2
+870496,1.0,38.65,-89.1,157,United States,Illinois,Marion,-6,17121,LRZ4
+871382,5.0,40.49,-89.06,247,United States,Illinois,McLean,-6,17113,LRZ4
+871383,5.0,40.45,-89.06,236,United States,Illinois,McLean,-6,17113,LRZ4
+871449,2.0,37.81,-89.06,126,United States,Illinois,Williamson,-6,17199,LRZ4
+871450,2.0,37.77,-89.06,137,United States,Illinois,Williamson,-6,17199,LRZ4
+872258,3.6999999999999997,42.73,-89.02,279,United States,Wisconsin,Rock,-6,55105,LRZ2
+872338,250.0,39.53,-89.02,191,United States,Illinois,Shelby,-6,17173,LRZ4
+873281,99.0,38.65,-88.98,170,United States,Illinois,Marion,-6,17121,LRZ4
+874113,12.5,42.25,-88.94,229,United States,Illinois,Boone,-6,17007,LRZ4
+875057,3.9,41.33,-88.9,159,United States,Illinois,La Salle,-6,17099,LRZ4
+875092,2.0,39.93,-88.9,209,United States,Illinois,Macon,-6,17115,LRZ4
+875918,1.6,43.73,-88.86,303,United States,Wisconsin,Fond du Lac,-6,55039,LRZ2
+875936,149.0,43.01,-88.86,248,United States,Wisconsin,Jefferson,-6,55055,LRZ2
+876897,3.6,41.41,-88.82,189,United States,Illinois,La Salle,-6,17099,LRZ4
+878691,250.0,42.61,-88.74,269,United States,Wisconsin,Walworth,-6,55127,LRZ2
+880650,200.0,36.89,-88.66,125,United States,Kentucky,Graves,-6,21083,LRZ6
+881449,2.0,41.17,-88.62,203,United States,Illinois,La Salle,-6,17099,LRZ4
+884138,2.0,41.29,-88.5,189,United States,Illinois,Grundy,-6,17063,
+885117,150.0,37.85,-88.46,112,United States,Illinois,Saline,-6,17165,LRZ4
+885967,99.0,39.53,-88.42,204,United States,Illinois,Coles,-6,17029,LRZ4
+888683,150.0,38.01,-88.3,134,United States,Illinois,White,-6,17193,LRZ4
+889552,52.0,38.93,-88.26,165,United States,Illinois,Jasper,-6,17079,LRZ4
+893872,6.0,42.77,-88.06,246,United States,Wisconsin,Racine,-6,55101,LRZ2
+893941,150.0,40.01,-88.06,207,United States,Illinois,Champaign,-6,17019,LRZ4
+895620,6.0,42.81,-87.98,233,United States,Wisconsin,Racine,-6,55101,LRZ2
+895671,4.5,40.77,-87.98,195,United States,Illinois,Iroquois,-6,17075,LRZ4
+895702,2.0,39.53,-87.98,215,United States,Illinois,Coles,-6,17029,LRZ4
+898221,7.0,42.41,-87.86,213,United States,Illinois,Lake,-6,17097,
+899972,1.0,41.93,-87.78,197,United States,Illinois,Cook,-6,17031,
+900067,250.0,38.13,-87.78,135,United States,Indiana,Posey,-6,18129,LRZ6
+900853,2.0,41.45,-87.74,234,United States,Illinois,Will,-6,17197,
+900941,191.0,37.93,-87.74,126,United States,Indiana,Posey,-6,18129,LRZ6
+901768,2.0,39.61,-87.7,221,United States,Illinois,Edgar,-6,17045,LRZ4
+901769,4.0,39.57,-87.7,220,United States,Illinois,Edgar,-6,17045,LRZ4
+902627,4.0,39.89,-87.66,213,United States,Illinois,Vermilion,-6,17183,LRZ4
+905209,250.0,39.21,-87.54,167,United States,Indiana,Sullivan,-5,18153,LRZ6
+905231,200.0,38.33,-87.54,149,United States,Indiana,Gibson,-6,18051,LRZ6
+905247,395.0,37.69,-87.54,136,United States,Kentucky,Henderson,-6,21101,LRZ6
+905248,160.0,37.65,-87.54,126,United States,Kentucky,Henderson,-6,21101,LRZ6
+907712,185.0,39.85,-87.42,195,United States,Indiana,Vermillion,-5,18165,LRZ6
+907750,200.0,38.33,-87.42,143,United States,Indiana,Gibson,-6,18051,LRZ6
+909438,100.0,37.97,-87.34,119,United States,Indiana,Warrick,-6,18173,LRZ6
+910223,200.0,40.13,-87.3,210,United States,Indiana,Fountain,-5,18045,LRZ6
+910259,150.0,38.69,-87.3,148,United States,Indiana,Knox,-5,18083,LRZ6
+910277,100.0,37.97,-87.3,128,United States,Indiana,Warrick,-6,18173,LRZ6
+911036,100.0,41.45,-87.26,212,United States,Indiana,Lake,-6,18089,LRZ6
+911070,1.4,40.09,-87.26,193,United States,Indiana,Fountain,-5,18045,LRZ6
+912786,210.0,38.53,-87.18,138,United States,Indiana,Pike,-6,18125,LRZ6
+916098,100.0,38.25,-87.02,161,United States,Indiana,Dubois,-5,18037,LRZ6
+917651,435.0,41.21,-86.94,208,United States,Indiana,Jasper,-6,18073,LRZ6
+924961,3.3,41.05,-86.58,218,United States,Indiana,Pulaski,-5,18131,LRZ6
+926640,100.0,37.81,-86.5,181,United States,Kentucky,Breckinridge,-6,21027,LRZ6
+929609,120.0,43.69,-86.34,214,United States,Michigan,Oceana,-5,26127,LRZ7
+931247,200.0,40.69,-86.26,230,United States,Indiana,Cass,-5,18017,LRZ6
+931317,200.0,37.89,-86.26,209,United States,Kentucky,Meade,-5,21163,LRZ6
+935201,2.7,40.29,-86.06,266,United States,Indiana,Tipton,-5,18159,LRZ6
+936752,250.0,43.25,-85.98,213,United States,Michigan,Muskegon,-5,26121,LRZ7
+943440,199.0,39.61,-85.66,270,United States,Indiana,Shelby,-5,18145,LRZ6
+947482,220.0,42.37,-85.46,283,United States,Michigan,Kalamazoo,-5,26077,LRZ7
+952429,140.0,42.21,-85.22,291,United States,Michigan,Calhoun,-5,26025,LRZ7
+952520,200.0,38.57,-85.22,238,United States,Kentucky,Trimble,-5,21223,
+954924,150.0,42.05,-85.1,288,United States,Michigan,Branch,-5,26023,LRZ7
+955766,200.0,41.89,-85.06,305,United States,Michigan,Branch,-5,26023,LRZ7
+956572,146.2,43.13,-85.02,248,United States,Michigan,Montcalm,-5,26117,LRZ7
+956594,360.0,42.25,-85.02,284,United States,Michigan,Calhoun,-5,26025,LRZ7
+956603,150.0,41.89,-85.02,309,United States,Michigan,Branch,-5,26023,LRZ7
+960777,125.0,42.25,-84.82,300,United States,Michigan,Calhoun,-5,26025,LRZ7
+961577,172.0,43.69,-84.78,234,United States,Michigan,Isabella,-5,26073,LRZ7
+962410,2.0,43.85,-84.74,255,United States,Michigan,Clare,-5,26035,LRZ7
+962458,150.0,41.93,-84.74,345,United States,Michigan,Hillsdale,-5,26059,LRZ7
+963258,80.0,43.45,-84.7,237,United States,Michigan,Gratiot,-5,26057,LRZ7
+966628,100.0,43.21,-84.54,213,United States,Michigan,Gratiot,-5,26057,LRZ7
+967467,50.0,43.45,-84.5,216,United States,Michigan,Gratiot,-5,26057,LRZ7
+973410,120.0,43.29,-84.22,190,United States,Michigan,Saginaw,-5,26145,LRZ7
+978569,20.0,41.93,-83.98,231,United States,Michigan,Lenawee,-5,26091,LRZ7
+981125,80.0,43.65,-83.86,176,United States,Michigan,Bay,-5,26017,
+983719,150.0,45.33,-83.74,227,United States,Michigan,Presque Isle,-5,26141,LRZ7
+985527,40.8,43.09,-83.66,231,United States,Michigan,Genesee,-5,26049,LRZ7
+985551,140.0,42.13,-83.66,218,United States,Michigan,Washtenaw,-5,26161,LRZ7
+1005723,96.5,43.09,-82.7,232,United States,Michigan,Saint Clair,-5,26147,LRZ7

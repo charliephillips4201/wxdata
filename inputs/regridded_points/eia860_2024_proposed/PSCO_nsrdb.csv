@@ -1,0 +1,13 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+395975,100.0,39.21,-108.78,1403,United States,Colorado,Mesa,-7,08077
+411812,11.2,39.41,-108.06,1800,United States,Colorado,Garfield,-7,08045
+418938,145.0,40.33,-107.74,1944,United States,Colorado,Moffat,-7,08081
+419854,11.2,39.53,-107.7,1667,United States,Colorado,Garfield,-7,08045
+486640,5.0,40.33,-104.9,1473,United States,Colorado,Weld,-7,08123
+487658,257.0,40.61,-104.86,1561,United States,Colorado,Weld,-7,08123
+489717,5.0,40.33,-104.78,1442,United States,Colorado,Weld,-7,08123
+492792,5.0,40.49,-104.66,1452,United States,Colorado,Weld,-7,08123
+495932,335.0,38.17,-104.54,1467,United States,Colorado,Pueblo,-7,08101
+496960,300.0,38.17,-104.5,1468,United States,Colorado,Pueblo,-7,08101
+496978,200.0,37.45,-104.5,1832,United States,Colorado,Las Animas,-7,08071
+497959,74.9,39.41,-104.46,1924,United States,Colorado,Elbert,-7,08039

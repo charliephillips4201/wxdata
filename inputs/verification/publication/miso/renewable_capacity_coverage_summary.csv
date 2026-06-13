@@ -1,0 +1,5 @@
+ba_code,source_key,tech,weather_year,cf_dataset,combined_rows,regridded_gid_count_2022,matched_gid_count_after_backfill,remaining_missing_2022_gid_count,nameplate_mw_2022_total,nameplate_mw_2022_matched,backfilled_nameplate_mw
+MISO,bchrrr,wind,2022,wind_gen_custom_losses_v1,8757.0,305.0,305.0,0.0,29845.3,29845.3,22.8
+MISO,bchrrr,wind,2023,wind_gen_custom_losses_v1,8760.0,305.0,305.0,0.0,29845.3,29845.3,22.8
+MISO,nsrdb,solar,2022,i_pvwattsv8_tracking,8757.0,539.0,539.0,0.0,4548.700000000001,4548.7,5.5
+MISO,nsrdb,solar,2023,i_pvwattsv8_tracking,8760.0,539.0,539.0,0.0,4548.700000000001,4548.7,5.5

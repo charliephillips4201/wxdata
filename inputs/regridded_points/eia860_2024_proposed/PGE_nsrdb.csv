@@ -1,0 +1,6 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+121576,2.6,45.05,-123.54,131,United States,Oregon,Polk,-8,41053
+135419,2.5,45.25,-122.54,209,United States,Oregon,Clackamas,-8,41005
+135994,2.0,45.29,-122.5,171,United States,Oregon,Clackamas,-8,41005
+153317,247.0,44.61,-121.34,794,United States,Oregon,Jefferson,-8,41031
+164584,450.0,45.61,-120.62,455,United States,Oregon,Sherman,-8,41055

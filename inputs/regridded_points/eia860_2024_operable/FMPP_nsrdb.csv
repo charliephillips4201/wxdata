@@ -1,0 +1,6 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+1019227,3.0,27.97,-82.06,43,United States,Florida,Hillsborough,-5,12057
+1020047,6.0,28.05,-82.02,43,United States,Florida,Polk,-5,12105
+1037896,8.899999999999999,28.49,-81.18,28,United States,Florida,Orange,-5,12095
+1039690,74.5,28.17,-81.1,25,United States,Florida,Osceola,-5,12097
+1040581,74.5,28.49,-81.06,26,United States,Florida,Orange,-5,12095

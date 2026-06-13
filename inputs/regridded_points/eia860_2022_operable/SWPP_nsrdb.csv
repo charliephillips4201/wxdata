@@ -1,0 +1,72 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+492807,12.0,39.89,-104.66,1625,United States,Colorado,Denver,-7,08031
+494864,4.5,39.77,-104.58,1667,United States,Colorado,Adams,-7,08001
+495895,3.0,39.65,-104.54,1786,United States,Colorado,Arapahoe,-7,08005
+497080,2.0,33.37,-104.5,1091,United States,New Mexico,Chaves,-7,35005
+498108,140.0,33.45,-104.46,1084,United States,New Mexico,Chaves,-7,35005
+499142,2.3,33.29,-104.42,1083,United States,New Mexico,Chaves,-7,35005
+504322,10.1,32.33,-104.22,970,United States,New Mexico,Eddy,-7,35015
+518617,4.4,41.89,-103.66,1201,United States,Nebraska,Scotts Bluff,-7,31157
+526126,25.0,34.97,-103.38,1460,United States,New Mexico,Quay,-7,35037
+526176,5.0,32.97,-103.38,1209,United States,New Mexico,Lea,-7,35025
+527238,10.0,32.45,-103.34,1099,United States,New Mexico,Lea,-7,35025
+528281,10.1,32.69,-103.3,1133,United States,New Mexico,Lea,-7,35025
+529288,2.0,34.41,-103.26,1323,United States,New Mexico,Curry,-7,35009
+531444,10.0,32.17,-103.18,992,United States,New Mexico,Lea,-7,35025
+532495,10.0,32.13,-103.14,954,United States,New Mexico,Lea,-7,35025
+568257,20.0,37.53,-101.78,1035,United States,Kansas,Stanton,-6,20187
+588527,1.0,39.41,-101.02,964,United States,Kansas,Thomas,-6,20193
+616555,2.0,40.89,-99.98,766,United States,Nebraska,Dawson,-6,31047
+621992,1.0,40.77,-99.78,736,United States,Nebraska,Dawson,-6,31047
+623080,3.5,40.77,-99.74,733,United States,Nebraska,Dawson,-6,31047
+641596,5.8,40.73,-99.06,659,United States,Nebraska,Buffalo,-6,31019
+650417,6.0,37.73,-98.74,597,United States,Kansas,Pratt,-6,20151
+658170,3.0,35.01,-98.46,428,United States,Oklahoma,Caddo,-6,40015
+659129,1.5,40.61,-98.42,592,United States,Nebraska,Adams,-6,31001
+660356,3.0,35.49,-98.38,503,United States,Oklahoma,Caddo,-6,40015
+664772,5.0,34.89,-98.22,407,United States,Oklahoma,Caddo,-6,40015
+667964,2.0,39.45,-98.1,438,United States,Kansas,Mitchell,-6,20123
+671312,1.0,38.01,-97.98,484,United States,Kansas,Reno,-6,20155
+674699,4.0,35.25,-97.86,396,United States,Oklahoma,Grady,-6,40051
+679064,1.0,37.61,-97.7,426,United States,Kansas,Sedgwick,-6,20173
+680224,2.5,35.45,-97.66,383,United States,Oklahoma,Oklahoma,-6,40109
+682414,10.0,36.33,-97.58,352,United States,Oklahoma,Garfield,-6,40047
+687795,2.0,35.21,-97.38,360,United States,Oklahoma,Cleveland,-6,40027
+695040,5.0,34.49,-97.1,268,United States,Oklahoma,Murray,-6,40099
+695054,3.0,33.93,-97.1,261,United States,Oklahoma,Love,-6,40085
+695958,1.0,37.77,-97.06,410,United States,Kansas,Butler,-6,20015
+700790,1.0,37.97,-96.86,430,United States,Kansas,Butler,-6,20015
+701660,4.0,40.81,-96.82,372,United States,Nebraska,Lancaster,-6,31109
+701703,1.3,39.09,-96.82,359,United States,Kansas,Riley,-6,20161
+703516,0.7,41.61,-96.74,411,United States,Nebraska,Dodge,-6,31053
+710026,2.3,41.41,-96.46,359,United States,Nebraska,Dodge,-6,31053
+710922,2.3,42.45,-96.42,333,United States,Nebraska,Dakota,-6,31043
+711134,10.0,33.97,-96.42,220,United States,Oklahoma,Bryan,-6,40013
+715519,0.7,41.85,-96.22,313,United States,Nebraska,Burt,-6,31021
+717414,1.0,38.57,-96.14,380,United States,Kansas,Lyon,-6,20111
+720032,5.0,41.45,-96.02,342,United States,Nebraska,Washington,-6,31177
+747981,3.0,32.85,-94.74,119,United States,Texas,Upshur,-6,48459
+748667,1.0,39.17,-94.7,246,United States,Kansas,Wyandotte,-6,20209
+754530,2.3,37.13,-94.42,319,United States,Missouri,Jasper,-6,29097
+756118,2.8,38.25,-94.34,258,United States,Missouri,Bates,-6,29013
+756902,3.0,39.13,-94.3,270,United States,Missouri,Jackson,-6,29095
+756909,3.0,38.85,-94.3,301,United States,Missouri,Jackson,-6,29095
+757712,8.5,39.05,-94.26,290,United States,Missouri,Jackson,-6,29095
+760208,5.0,36.05,-94.14,409,United States,Arkansas,Washington,-6,05143
+761012,1.0,36.17,-94.1,408,United States,Arkansas,Washington,-6,05143
+761821,5.0,36.09,-94.06,382,United States,Arkansas,Washington,-6,05143
+764268,5.0,35.29,-93.94,156,United States,Arkansas,Franklin,-6,05047
+768236,2.5,39.01,-93.74,236,United States,Missouri,Lafayette,-6,29107
+768329,1.5,35.29,-93.74,129,United States,Arkansas,Logan,-6,05083
+770655,2.8,40.13,-93.62,241,United States,Missouri,Grundy,-6,29079
+772296,2.5,39.77,-93.54,230,United States,Missouri,Livingston,-6,29117
+774038,2.2,35.49,-93.46,137,United States,Arkansas,Johnson,-6,05071
+776456,7.9,37.05,-93.34,392,United States,Missouri,Christian,-6,29043
+778869,2.8,39.09,-93.22,227,United States,Missouri,Saline,-6,29195
+779739,4.9,37.25,-93.18,424,United States,Missouri,Greene,-6,29077
+779810,1.0,34.41,-93.18,162,United States,Arkansas,Garland,-6,05051
+790519,2.5,37.65,-92.66,394,United States,Missouri,Laclede,-6,29105
+794605,2.8,39.77,-92.46,260,United States,Missouri,Macon,-6,29121
+798778,2.8,37.81,-92.26,323,United States,Missouri,Pulaski,-6,29169
+807122,8.0,36.77,-91.86,327,United States,Missouri,Howell,-6,29091
+810537,2.8,37.97,-91.7,326,United States,Missouri,Phelps,-6,29161

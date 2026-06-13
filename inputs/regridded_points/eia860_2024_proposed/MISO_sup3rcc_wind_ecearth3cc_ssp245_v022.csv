@@ -1,0 +1,17 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code,miso_lrz
+410446,250.0,46.21743,-99.59062,671,0,United States,North Dakota,McIntosh,-6.0,1,38051,LRZ1
+580796,400.0,44.14024,-95.37187,396,0,United States,Minnesota,Cottonwood,-6.0,1,27033,LRZ1
+592382,230.7,43.99989,-92.953125,395,0,United States,Minnesota,Dodge,-6.0,1,27039,LRZ1
+677571,67.2,42.9613,-90.45,349,0,United States,Wisconsin,Grant,-6.0,1,55043,LRZ2
+689260,200.0,42.82095,-85.13438,260,0,United States,Michigan,Ionia,-5.0,1,26067,LRZ7
+838616,178.0,40.9964,-89.18437,207,0,United States,Illinois,Marshall,-6.0,1,17123,LRZ4
+857088,200.1,40.771835,-87.15938,223,0,United States,Indiana,Jasper,-6.0,1,18073,LRZ6
+868296,214.3,40.631485,-95.37187,349,0,United States,Iowa,Page,-6.0,1,19145,LRZ3
+877788,200.2,40.519203,-87.15938,218,0,United States,Indiana,Benton,-5.0,1,18007,LRZ6
+905337,300.0,40.18236,-88.59375,221,0,United States,Illinois,Piatt,-6.0,1,17147,LRZ4
+914503,202.5,40.07008,-89.55,179,0,United States,Illinois,Logan,-6.0,1,17107,LRZ4
+951256,54.4,39.62096,-90.87187,249,0,United States,Illinois,Pike,-6.0,1,17149,LRZ4
+953652,300.0,39.59289,-88.171875,205,0,United States,Illinois,Coles,-6.0,1,17029,LRZ4
+960489,200.0,39.50868,-89.94375,209,0,United States,Illinois,Macoupin,-6.0,1,17117,LRZ4
+1224866,183.0,36.28062,-93.40312,514,0,United States,Arkansas,Carroll,-6.0,1,05015,LRZ8
+1310060,144.0,35.24203,-90.75938,100,0,United States,Arkansas,Cross,-6.0,1,05037,LRZ8

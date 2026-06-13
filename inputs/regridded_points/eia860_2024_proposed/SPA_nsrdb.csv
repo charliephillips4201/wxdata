@@ -1,0 +1,4 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+643932,100.0,34.65,-98.98,411,United States,Oklahoma,Kiowa,-6,40075
+735939,84.0,36.21,-95.3,201,United States,Oklahoma,Mayes,-6,40097
+764192,400.0,38.33,-93.94,242,United States,Missouri,Henry,-6,29083

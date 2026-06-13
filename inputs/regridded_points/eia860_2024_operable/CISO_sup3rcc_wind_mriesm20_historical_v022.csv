@@ -1,0 +1,60 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+351230,101.2,40.88948,-121.815,1460,0,United States,California,Shasta,-8.0,1,06089
+376297,1.0,40.126865,-122.175,82,0,United States,California,Tehama,-8.0,1,06103
+423502,1.0,38.69137,-121.95,40,0,United States,California,Yolo,-8.0,1,06113
+432355,1.0,38.42221,-121.815,14,0,United States,California,Solano,-8.0,1,06095
+438249,3.1,38.242775,-122.085,17,0,United States,California,Solano,-8.0,1,06095
+441204,355.0,38.153053,-121.86,38,0,United States,California,Solano,-8.0,1,06095
+441205,198.8,38.153053,-121.815,53,0,United States,California,Solano,-8.0,1,06095
+442679,150.0,38.108196,-121.86,6,0,United States,California,Solano,-8.0,1,06095
+442680,93.7,38.108196,-121.815,43,0,United States,California,Solano,-8.0,1,06095
+442681,300.5,38.108196,-121.77,55,0,United States,California,Solano,-8.0,1,06095
+453007,78.2,37.794178,-121.725,300,0,United States,California,Contra Costa,-8.0,1,06013
+453008,38.0,37.794178,-121.68,170,0,United States,California,Contra Costa,-8.0,1,06013
+454483,57.5,37.749317,-121.68,243,0,United States,California,Alameda,-8.0,1,06001
+454484,64.0,37.749317,-121.635,232,0,United States,California,Alameda,-8.0,1,06001
+455959,85.9,37.70446,-121.635,385,0,United States,California,Alameda,-8.0,1,06001
+455962,2.0,37.70446,-121.5,56,0,United States,California,San Joaquin,-8.0,1,06077
+458915,1.0,37.61474,-121.365,78,0,United States,California,San Joaquin,-8.0,1,06077
+478094,17.4,37.031567,-121.185,417,0,United States,California,Merced,-8.0,1,06047
+495788,2.8,36.493248,-121.455,43,0,United States,California,Monterey,-8.0,1,06053
+495790,1.8,36.493248,-121.365,174,0,United States,California,Monterey,-8.0,1,06053
+497265,7.3999999999999995,36.44839,-121.365,51,0,United States,California,Monterey,-8.0,1,06053
+498741,1.0,36.40353,-121.32,56,0,United States,California,Monterey,-8.0,1,06053
+503169,1.9,36.26895,-121.185,99,0,United States,California,Monterey,-8.0,1,06053
+534211,162.0,35.32691,-118.17,1068,0,United States,California,Kern,-8.0,1,06029
+535684,60.2,35.28205,-118.26,1334,0,United States,California,Kern,-8.0,1,06029
+541581,9.8,35.10261,-118.395,1284,0,United States,California,Kern,-8.0,1,06029
+541582,89.7,35.10261,-118.35,1256,0,United States,California,Kern,-8.0,1,06029
+541583,43.2,35.10261,-118.305,1251,0,United States,California,Kern,-8.0,1,06029
+541585,19.8,35.10261,-118.215,1035,0,United States,California,Kern,-8.0,1,06029
+543056,126.4,35.05775,-118.395,1731,0,United States,California,Kern,-8.0,1,06029
+543057,160.5,35.05775,-118.35,1286,0,United States,California,Kern,-8.0,1,06029
+543058,345.79999999999995,35.05775,-118.305,1128,0,United States,California,Kern,-8.0,1,06029
+543059,519.1999999999999,35.05775,-118.26,1038,0,United States,California,Kern,-8.0,1,06029
+543060,385.2,35.05775,-118.215,878,0,United States,California,Kern,-8.0,1,06029
+543061,27.1,35.05775,-118.17,833,0,United States,California,Kern,-8.0,1,06029
+544532,150.0,35.012894,-118.35,1200,0,United States,California,Kern,-8.0,1,06029
+544533,450.0,35.012894,-118.305,1023,0,United States,California,Kern,-8.0,1,06029
+544534,372.0,35.012894,-118.26,981,0,United States,California,Kern,-8.0,1,06029
+544535,282.0,35.012894,-118.215,877,0,United States,California,Kern,-8.0,1,06029
+547480,189.0,34.923172,-118.44,1085,0,United States,California,Kern,-8.0,1,06029
+548955,151.7,34.878315,-118.44,873,0,United States,California,Kern,-8.0,1,06029
+554860,1.9,34.698875,-118.215,711,0,United States,California,Los Angeles,-8.0,1,06037
+557834,3.0,34.609158,-117.135,1044,0,United States,California,San Bernardino,-8.0,1,06071
+559233,95.3,34.564297,-120.555,345,0,United States,California,Santa Barbara,-8.0,1,06083
+559305,3.2,34.564297,-117.315,823,0,United States,California,San Bernardino,-8.0,1,06071
+575525,1.0,34.070843,-117.54,303,0,United States,California,San Bernardino,-8.0,1,06071
+579966,2.0,33.936264,-116.82,619,0,United States,California,Riverside,-8.0,1,06065
+579968,85.0,33.936264,-116.73,450,0,United States,California,Riverside,-8.0,1,06065
+579969,63.6,33.936264,-116.685,402,0,United States,California,Riverside,-8.0,1,06065
+579970,108.3,33.936264,-116.64,410,0,United States,California,Riverside,-8.0,1,06065
+579971,146.3,33.936264,-116.595,395,0,United States,California,Riverside,-8.0,1,06065
+579972,129.7,33.936264,-116.55,265,0,United States,California,Riverside,-8.0,1,06065
+581446,67.7,33.891403,-116.595,291,0,United States,California,Riverside,-8.0,1,06065
+581447,58.0,33.891403,-116.55,207,0,United States,California,Riverside,-8.0,1,06065
+581449,20.0,33.891403,-116.46,228,0,United States,California,Riverside,-8.0,1,06065
+618333,265.4,32.769913,-116.055,177,0,United States,California,Imperial,-8.0,1,06025
+619802,50.0,32.72505,-116.325,1224,0,United States,California,San Diego,-8.0,1,06073
+621276,1.0,32.680195,-116.37,1082,0,United States,California,San Diego,-8.0,1,06073
+621278,143.0,32.680195,-116.28,1068,0,United States,California,San Diego,-8.0,1,06073

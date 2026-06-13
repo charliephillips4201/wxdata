@@ -1,0 +1,12 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+24118,7.0,21.45,-158.18,16,United States,Hawaii,Honolulu,-10,15003
+24493,12.5,21.37,-158.06,53,United States,Hawaii,Honolulu,-10,15003
+24494,15.0,21.33,-158.06,19,United States,Hawaii,Honolulu,-10,15003
+24613,52.0,21.41,-158.02,76,United States,Hawaii,Honolulu,-10,15003
+24733,30.0,21.45,-157.98,197,United States,Hawaii,Honolulu,-10,15003
+24734,36.0,21.41,-157.98,57,United States,Hawaii,Honolulu,-10,15003
+29034,20.0,20.97,-156.66,124,United States,Hawaii,Maui,-10,15009
+29519,60.0,20.85,-156.5,248,United States,Hawaii,Maui,-10,15009
+29729,15.0,20.69,-156.42,333,United States,Hawaii,Maui,-10,15009
+31595,30.0,19.89,-155.78,546,United States,Hawaii,Hawaii,-10,15001
+31964,30.0,19.93,-155.66,837,United States,Hawaii,Hawaii,-10,15001

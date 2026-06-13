@@ -1,0 +1,27 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+296070,100.7,45.08864,-117.825,1045,0,United States,Oregon,Union,-8.0,1,41061
+327585,23.0,44.415394,-117.2625,1315,0,United States,Oregon,Baker,-8.0,1,41001
+329333,10.0,44.377995,-117.3375,1104,0,United States,Oregon,Baker,-8.0,1,41001
+329335,10.0,44.377995,-117.2625,892,0,United States,Oregon,Baker,-8.0,1,41001
+331083,10.0,44.34059,-117.3375,1078,0,United States,Oregon,Baker,-8.0,1,41001
+390633,44.0,43.06891,-115.4625,999,0,United States,Idaho,Elmore,-7.0,1,16039
+392382,23.0,43.03151,-115.5,964,0,United States,Idaho,Elmore,-7.0,1,16039
+392383,21.0,43.03151,-115.4625,973,0,United States,Idaho,Elmore,-7.0,1,16039
+392384,46.0,43.03151,-115.425,975,0,United States,Idaho,Elmore,-7.0,1,16039
+392385,23.0,43.03151,-115.3875,982,0,United States,Idaho,Elmore,-7.0,1,16039
+394133,23.0,42.994106,-115.4625,945,0,United States,Idaho,Elmore,-7.0,1,16039
+394135,22.4,42.994106,-115.3875,948,0,United States,Idaho,Elmore,-7.0,1,16039
+399394,40.0,42.881897,-115.05,984,0,United States,Idaho,Elmore,-7.0,1,16039
+399395,35.7,42.881897,-115.0125,962,0,United States,Idaho,Twin Falls,-7.0,1,16083
+399396,12.0,42.881897,-114.975,1015,0,United States,Idaho,Twin Falls,-7.0,1,16083
+401144,8.4,42.844498,-115.05,1013,0,United States,Idaho,Elmore,-7.0,1,16039
+401146,24.0,42.844498,-114.975,1033,0,United States,Idaho,Twin Falls,-7.0,1,16083
+401147,10.5,42.844498,-114.9375,1040,0,United States,Idaho,Twin Falls,-7.0,1,16083
+402894,22.5,42.807095,-115.05,1029,0,United States,Idaho,Elmore,-7.0,1,16039
+402895,31.5,42.807095,-115.0125,1058,0,United States,Idaho,Twin Falls,-7.0,1,16083
+404646,21.0,42.76969,-114.975,1065,0,United States,Idaho,Twin Falls,-7.0,1,16083
+408146,21.0,42.694885,-114.975,1078,0,United States,Idaho,Twin Falls,-7.0,1,16083
+409951,79.2,42.657486,-112.9125,1449,0,United States,Idaho,Power,-7.0,1,16077
+416924,21.3,42.507874,-113.925,1312,0,United States,Idaho,Cassia,-7.0,1,16031
+418672,19.5,42.470474,-114.0,1312,0,United States,Idaho,Cassia,-7.0,1,16031
+420424,12.0,42.43307,-113.925,1330,0,United States,Idaho,Cassia,-7.0,1,16031

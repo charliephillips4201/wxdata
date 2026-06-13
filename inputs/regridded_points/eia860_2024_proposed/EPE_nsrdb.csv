@@ -1,0 +1,6 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+420931,130.0,32.33,-107.66,1327,United States,New Mexico,Luna,-7,35029
+442795,150.0,31.81,-106.7,1248,United States,New Mexico,Dona Ana,-7,35013
+443735,150.0,31.81,-106.66,1243,United States,New Mexico,Dona Ana,-7,35013
+453223,10.0,31.57,-106.26,1106,United States,Texas,El Paso,-7,48141
+458922,153.0,31.53,-106.02,1218,United States,Texas,El Paso,-7,48141

@@ -1,0 +1,10 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code
+1354138,75.0,34.7087,-80.12813,104,0,United States,South Carolina,Chesterfield,-5.0,1,45025
+1393255,10.0,34.23151,-79.65,31,0,United States,South Carolina,Florence,-5.0,1,45041
+1420793,75.0,33.89467,-81.39375,157,0,United States,South Carolina,Lexington,-5.0,1,45063
+1432305,75.0,33.754314,-81.05625,126,0,United States,South Carolina,Calhoun,-5.0,1,45017
+1434675,55.0,33.726246,-79.0875,8,0,United States,South Carolina,Horry,-5.0,1,45051
+1439281,3.6,33.670105,-78.91875,6,0,United States,South Carolina,Horry,-5.0,1,45051
+1446113,1.2,33.58589,-80.83125,92,0,United States,South Carolina,Orangeburg,-5.0,1,45075
+1482934,6.0,33.13677,-80.24062,22,0,United States,South Carolina,Berkeley,-5.0,1,45015
+1501318,2.5,32.91221,-80.69063,19,0,United States,South Carolina,Colleton,-5.0,1,45029

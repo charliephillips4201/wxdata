@@ -1,0 +1,6 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code,ba_code,ba_number
+309192,400.0,47.45251,-101.109375,618,0,United States,North Dakota,McLean,-6.0,1,38055,MISO_0001,0001
+410446,252.0,46.21743,-99.59062,671,0,United States,North Dakota,McIntosh,-6.0,1,38051,MISO_0001,0001
+580796,400.0,44.14024,-95.37187,396,0,United States,Minnesota,Cottonwood,-6.0,1,27033,MISO_0001,0001
+592272,100.0,43.99989,-96.046875,559,0,United States,Minnesota,Murray,-6.0,1,27101,MISO_0001,0001
+592382,260.0,43.99989,-92.953125,395,0,United States,Minnesota,Dodge,-6.0,1,27039,MISO_0001,0001

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use wxdata or the paper companion package, please cite the archived software release and the Zenodo dataset record."
+type: software
+title: "wxdata"
+authors:
+  - family-names: "Phillips"
+    given-names: "Charlie"
+version: "paper-data-v1.0.0"
+date-released: "2026-06-05"
+abstract: "Config-driven pipeline for creating balancing-authority load, weather, wind capacity-factor, solar capacity-factor, and net-load scenario datasets."
+keywords:
+  - "load forecasting"
+  - "net load"
+  - "wind capacity factor"
+  - "solar capacity factor"
+  - "balancing authority"
+  - "weather data"

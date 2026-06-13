@@ -1,0 +1,29 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+861315,78.5,30.45,-89.5,18,United States,Mississippi,Hancock,-6,28045
+862208,1.5,32.57,-89.46,114,United States,Mississippi,Scott,-6,28123
+875291,78.5,31.97,-88.9,99,United States,Mississippi,Clarke,-6,28023
+925212,80.0,31.01,-86.58,73,United States,Alabama,Covington,-6,01039
+929896,100.0,32.21,-86.34,78,United States,Alabama,Montgomery,-6,01101
+946114,85.1,31.29,-85.54,107,United States,Alabama,Dale,-6,01045
+951016,80.0,32.73,-85.3,228,United States,Alabama,Lee,-6,01081
+952633,3.0,34.05,-85.22,262,United States,Georgia,Polk,-5,13233
+972819,3.0,32.93,-84.26,227,United States,Georgia,Upson,-5,13293
+973691,1.8,32.05,-84.22,114,United States,Georgia,Sumter,-5,13261
+977961,65.0,31.89,-84.02,90,United States,Georgia,Lee,-5,13177
+977962,60.0,31.85,-84.02,95,United States,Georgia,Lee,-5,13177
+994366,38.0,33.89,-83.26,209,United States,Georgia,Clarke,-5,13059
+994386,3.5,33.09,-83.26,123,United States,Georgia,Baldwin,-5,13009
+1004362,107.0,31.69,-82.78,89,United States,Georgia,Jeff Davis,-5,13161
+1005126,40.0,34.05,-82.74,171,United States,Georgia,Elbert,-5,13105
+1006788,80.0,33.37,-82.66,148,United States,Georgia,Warren,-5,13301
+1007661,80.0,31.41,-82.62,58,United States,Georgia,Ware,-5,13299
+1009283,80.0,32.21,-82.54,85,United States,Georgia,Montgomery,-5,13209
+1011721,260.0,32.81,-82.42,85,United States,Georgia,Jefferson,-5,13163
+1012549,150.0,32.45,-82.38,68,United States,Georgia,Emanuel,-5,13107
+1016628,70.0,33.25,-82.18,118,United States,Georgia,Burke,-5,13033
+1016673,118.0,31.45,-82.18,38,United States,Georgia,Pierce,-5,13229
+1017483,3.0,32.05,-82.14,52,United States,Georgia,Tattnall,-5,13267
+1018275,3.0,33.33,-82.1,118,United States,Georgia,Richmond,-5,13245
+1020738,40.0,33.13,-81.98,79,United States,Georgia,Burke,-5,13033
+1024037,6.0,32.37,-81.82,53,United States,Georgia,Bulloch,-5,13031
+1026517,1.9,32.13,-81.7,40,United States,Georgia,Bryan,-5,13029

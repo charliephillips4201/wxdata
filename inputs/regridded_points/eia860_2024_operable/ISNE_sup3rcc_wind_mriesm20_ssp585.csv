@@ -1,0 +1,59 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+182798,148.0,46.04831,-68.13,265,0,United States,Maine,Aroostook,-5.0,1,23003
+197552,25.5,45.599716,-67.95,143,0,United States,Maine,Washington,-5.0,1,23029
+201976,57.0,45.465137,-67.995,164,0,United States,Maine,Penobscot,-5.0,1,23019
+204870,132.0,45.37542,-70.515,671,0,United States,Maine,Franklin,-5.0,1,23007
+206392,60.0,45.330563,-68.4,124,0,United States,Maine,Penobscot,-5.0,1,23019
+213737,186.0,45.106262,-69.75,374,0,United States,Maine,Somerset,-5.0,1,23025
+215246,42.9,45.0614,-68.22,112,0,United States,Maine,Hancock,-5.0,1,23009
+224089,29.1,44.792244,-68.535,57,0,United States,Maine,Penobscot,-5.0,1,23019
+225478,65.0,44.747387,-72.405,521,0,United States,Vermont,Orleans,-5.0,1,50019
+225573,51.0,44.747387,-68.13,78,0,United States,Maine,Hancock,-5.0,1,23009
+226978,99.0,44.702526,-71.28,509,0,United States,New Hampshire,Coos,-5.0,1,33007
+227046,34.5,44.702526,-68.22,88,0,United States,Maine,Hancock,-5.0,1,23009
+227047,72.6,44.702526,-68.175,118,0,United States,Maine,Hancock,-5.0,1,23009
+228413,10.0,44.657665,-73.08,127,0,United States,Vermont,Chittenden,-5.0,1,50007
+228435,40.0,44.657665,-72.09,592,0,United States,Vermont,Caledonia,-5.0,1,50005
+229942,50.6,44.61281,-70.65,326,0,United States,Maine,Oxford,-5.0,1,23017
+229943,15.3,44.61281,-70.605,429,0,United States,Maine,Oxford,-5.0,1,23017
+229948,34.2,44.61281,-70.38,477,0,United States,Maine,Franklin,-5.0,1,23007
+232900,22.8,44.523087,-70.29,299,0,United States,Maine,Franklin,-5.0,1,23007
+234354,14.3,44.47823,-71.235,478,0,United States,New Hampshire,Coos,-5.0,1,33007
+234396,4.5,44.47823,-69.345,201,0,United States,Maine,Waldo,-5.0,1,23027
+235844,20.0,44.43337,-70.56,372,0,United States,Maine,Oxford,-5.0,1,23017
+247682,4.5,44.074493,-68.85,22,0,United States,Maine,Knox,-5.0,1,23013
+257941,48.0,43.76048,-71.82,435,0,United States,New Hampshire,Grafton,-5.0,1,33009
+275634,24.0,43.222168,-72.135,490,0,United States,New Hampshire,Sullivan,-5.0,1,33019
+281537,28.8,43.042732,-72.0,411,0,United States,New Hampshire,Hillsborough,-5.0,1,33011
+287415,30.0,42.863293,-72.99,668,0,United States,Vermont,Bennington,-5.0,1,50003
+287416,6.0,42.863293,-72.945,607,0,United States,Vermont,Bennington,-5.0,1,50003
+291839,28.5,42.728714,-73.035,727,0,United States,Massachusetts,Berkshire,-5.0,1,25003
+291888,1.6,42.728714,-70.83,2,0,United States,Massachusetts,Essex,-5.0,1,25009
+294842,4.0,42.638996,-70.65,41,0,United States,Massachusetts,Essex,-5.0,1,25009
+296259,19.6,42.594135,-73.26,484,0,United States,Massachusetts,Berkshire,-5.0,1,25003
+296287,3.4,42.594135,-72.0,360,0,United States,Massachusetts,Worcester,-5.0,1,25027
+296288,3.4,42.594135,-71.955,305,0,United States,Massachusetts,Worcester,-5.0,1,25027
+297733,1.5,42.549274,-73.305,526,0,United States,Massachusetts,Berkshire,-5.0,1,25003
+300714,3.0,42.459557,-71.91,344,0,United States,Massachusetts,Worcester,-5.0,1,25027
+303683,1.5,42.36984,-71.055,9,0,United States,Massachusetts,Suffolk,-5.0,1,25025
+303685,1.2,42.36984,-70.965,4,1,United States,None,None,-5.0,1,
+306637,1.8,42.280117,-70.875,5,0,United States,Massachusetts,Plymouth,-5.0,1,25023
+308064,1.5,42.23526,-73.035,481,0,United States,Massachusetts,Berkshire,-5.0,1,25003
+309543,5.0,42.1904,-72.855,203,0,United States,Massachusetts,Hampden,-5.0,1,25013
+309590,1.5,42.1904,-70.74,24,0,United States,Massachusetts,Plymouth,-5.0,1,25023
+316912,5.0,41.966103,-73.125,401,0,United States,Connecticut,Litchfield,-5.0,1,09005
+318442,1.5,41.92124,-70.65,41,0,United States,Massachusetts,Plymouth,-5.0,1,25023
+322847,21.0,41.786663,-71.55,131,0,United States,Rhode Island,Providence,-5.0,1,44007
+322851,9.0,41.786663,-71.37,14,1,United States,None,None,-5.0,1,
+322868,8.0,41.786663,-70.605,19,0,United States,Massachusetts,Plymouth,-5.0,1,25023
+324332,2.0,41.741806,-71.1,53,0,United States,Massachusetts,Bristol,-5.0,1,25005
+324344,3.4,41.741806,-70.56,66,0,United States,Massachusetts,Barnstable,-5.0,1,25001
+325793,3.0,41.696945,-71.73,147,0,United States,Rhode Island,Kent,-5.0,1,44003
+325794,1.5,41.696945,-71.685,170,0,United States,Rhode Island,Kent,-5.0,1,44003
+327268,4.5,41.65209,-71.73,136,0,United States,Rhode Island,Kent,-5.0,1,44003
+327269,6.0,41.65209,-71.685,140,0,United States,Rhode Island,Kent,-5.0,1,44003
+327287,3.0,41.65209,-70.875,5,0,United States,Massachusetts,Bristol,-5.0,1,25005
+327293,4.5,41.65209,-70.605,24,0,United States,Massachusetts,Barnstable,-5.0,1,25001
+328754,1.5,41.607227,-71.235,4,0,United States,Rhode Island,Newport,-5.0,1,44005
+328768,1.7,41.607227,-70.605,27,0,United States,Massachusetts,Barnstable,-5.0,1,25001
+330223,1.5,41.56237,-71.505,50,0,United States,Rhode Island,Washington,-5.0,1,44009

@@ -1,0 +1,7 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code,ba_code,ba_number
+857098,102.0,40.771835,-86.87813,208,0,United States,Indiana,White,-5.0,1,18181,MISO_0006,0006
+861684,106.0,40.715694,-87.27187,241,0,United States,Indiana,Benton,-5.0,1,18007,MISO_0006,0006
+863976,130.5,40.687626,-87.49687,236,0,United States,Indiana,Benton,-5.0,1,18007,MISO_0006,0006
+863989,200.4,40.687626,-87.13125,231,0,United States,Indiana,Benton,-5.0,1,18007,MISO_0006,0006
+866298,302.4,40.659554,-86.87813,213,0,United States,Indiana,White,-5.0,1,18181,MISO_0006,0006
+889279,398.6,40.37885,-87.4125,228,0,United States,Indiana,Warren,-5.0,1,18171,MISO_0006,0006

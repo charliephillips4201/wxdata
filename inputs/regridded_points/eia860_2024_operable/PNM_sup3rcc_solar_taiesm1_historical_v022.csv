@@ -1,0 +1,60 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code
+512678,1.3,36.961258,-105.45,2549,0,United States,New Mexico,Taos,-7.0,1,35055
+513967,1.3,36.92356,-106.0,2540,0,United States,New Mexico,Rio Arriba,-7.0,1,35039
+516520,200.0,36.848167,-108.35,1661,0,United States,New Mexico,San Juan,-7.0,1,35045
+517875,1.6,36.81047,-105.6,2314,0,United States,New Mexico,Taos,-7.0,1,35055
+520475,1.0,36.735077,-105.6,2325,0,United States,New Mexico,Taos,-7.0,1,35055
+526981,1.0,36.546597,-105.3,2559,0,United States,New Mexico,Colfax,-7.0,1,35007
+530875,15.0,36.433506,-105.6,2124,0,United States,New Mexico,Taos,-7.0,1,35055
+530881,7.5,36.433506,-105.3,2545,0,United States,New Mexico,Colfax,-7.0,1,35007
+532195,1.0,36.395813,-104.6,1826,0,United States,New Mexico,Colfax,-7.0,1,35007
+533474,3.1,36.358116,-105.65,2096,0,United States,New Mexico,Taos,-7.0,1,35055
+534741,50.0,36.32042,-107.3,2027,0,United States,New Mexico,Rio Arriba,-7.0,1,35039
+534763,1.6,36.32042,-106.2,2084,0,United States,New Mexico,Rio Arriba,-7.0,1,35039
+541244,50.0,36.13194,-107.15,2160,0,United States,New Mexico,Sandoval,-7.0,1,35043
+542566,2.4,36.094242,-106.05,1735,0,United States,New Mexico,Rio Arriba,-7.0,1,35039
+545148,2.5,36.01885,-106.95,2111,0,United States,New Mexico,Sandoval,-7.0,1,35043
+546436,300.0,35.98115,-107.55,2008,0,United States,New Mexico,McKinley,-7.0,1,35031
+550361,1.0,35.86806,-106.3,2222,0,United States,New Mexico,Los Alamos,-7.0,1,35028
+558183,16.5,35.641884,-105.2,2003,0,United States,New Mexico,San Miguel,-7.0,1,35047
+558184,10.0,35.641884,-105.15,2048,0,United States,New Mexico,San Miguel,-7.0,1,35047
+559466,9.5,35.604187,-106.05,1931,0,United States,New Mexico,Santa Fe,-7.0,1,35049
+562011,8.0,35.528797,-108.8,1987,0,United States,New Mexico,McKinley,-7.0,1,35031
+565925,200.0,35.415707,-108.1,2147,0,United States,New Mexico,McKinley,-7.0,1,35031
+567250,50.0,35.37801,-106.85,1980,0,United States,New Mexico,Sandoval,-7.0,1,35043
+568550,55.0,35.340313,-106.85,1950,0,United States,New Mexico,Sandoval,-7.0,1,35043
+569854,1.0,35.302616,-106.65,1637,0,United States,New Mexico,Sandoval,-7.0,1,35043
+571151,6.1,35.264923,-106.8,1816,0,United States,New Mexico,Sandoval,-7.0,1,35043
+571154,1.0,35.264923,-106.65,1635,0,United States,New Mexico,Sandoval,-7.0,1,35043
+572428,2.4,35.227226,-107.95,2080,0,United States,New Mexico,Cibola,-7.0,1,35006
+573742,7.6,35.18953,-107.25,1866,0,United States,New Mexico,Cibola,-7.0,1,35006
+573750,300.0,35.18953,-106.85,1829,0,United States,New Mexico,Bernalillo,-7.0,1,35001
+573751,1.2,35.18953,-106.8,1765,0,United States,New Mexico,Bernalillo,-7.0,1,35001
+575031,4.5,35.151833,-107.8,2005,0,United States,New Mexico,Cibola,-7.0,1,35006
+575055,2.0,35.151833,-106.6,1571,0,United States,New Mexico,Bernalillo,-7.0,1,35001
+575056,1.0,35.151833,-106.55,1711,0,United States,New Mexico,Bernalillo,-7.0,1,35001
+576335,49.5,35.114136,-107.6,1910,0,United States,New Mexico,Cibola,-7.0,1,35006
+576357,10.0,35.114136,-106.5,1733,0,United States,New Mexico,Bernalillo,-7.0,1,35001
+577650,20.0,35.07644,-106.85,1808,0,United States,New Mexico,Bernalillo,-7.0,1,35001
+578950,10.5,35.038742,-106.85,1759,0,United States,New Mexico,Bernalillo,-7.0,1,35001
+578956,2.0,35.038742,-106.55,1660,0,United States,New Mexico,Bernalillo,-7.0,1,35001
+580252,10.0,35.001045,-106.75,1638,0,United States,New Mexico,Bernalillo,-7.0,1,35001
+580254,0.5,35.001045,-106.65,1575,0,United States,New Mexico,Bernalillo,-7.0,1,35001
+580265,50.0,35.001045,-106.1,1904,0,United States,New Mexico,Torrance,-7.0,1,35057
+585452,7.0,34.85026,-106.75,1523,0,United States,New Mexico,Valencia,-7.0,1,35061
+586752,10.0,34.812565,-106.75,1516,0,United States,New Mexico,Valencia,-7.0,1,35061
+586757,9.1,34.812565,-106.5,1724,0,United States,New Mexico,Valencia,-7.0,1,35061
+588051,190.0,34.774868,-106.8,1507,0,United States,New Mexico,Valencia,-7.0,1,35061
+588066,2.0,34.774868,-106.05,1865,0,United States,New Mexico,Torrance,-7.0,1,35057
+589354,18.4,34.73717,-106.65,1537,0,United States,New Mexico,Valencia,-7.0,1,35061
+590653,10.0,34.69948,-106.7,1504,0,United States,New Mexico,Valencia,-7.0,1,35061
+594553,10.0,34.586388,-106.7,1513,0,United States,New Mexico,Valencia,-7.0,1,35061
+628372,3.0,33.60628,-105.75,1824,0,United States,New Mexico,Lincoln,-7.0,1,35027
+643942,1.0,33.153927,-107.25,1333,0,United States,New Mexico,Sierra,-7.0,1,35051
+645241,1.9,33.11623,-107.3,1288,0,United States,New Mexico,Sierra,-7.0,1,35051
+650468,8.0,32.965446,-105.95,1428,0,United States,New Mexico,Otero,-7.0,1,35035
+654367,5.0,32.852356,-106.0,1272,0,United States,New Mexico,Otero,-7.0,1,35035
+659522,1.0,32.701572,-108.25,1681,0,United States,New Mexico,Grant,-7.0,1,35017
+663437,28.1,32.58848,-107.5,1449,0,United States,New Mexico,Luna,-7.0,1,35029
+677732,9.0,32.17382,-107.75,1304,0,United States,New Mexico,Luna,-7.0,1,35029
+688135,1.9,31.872252,-107.6,1232,0,United States,New Mexico,Luna,-7.0,1,35029

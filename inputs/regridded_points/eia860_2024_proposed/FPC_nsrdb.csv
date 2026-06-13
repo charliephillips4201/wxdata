@@ -1,0 +1,8 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+979716,74.9,30.41,-83.94,65,United States,Florida,Jefferson,-5,12065
+993625,74.9,30.25,-83.3,32,United States,Florida,Lafayette,-5,12067
+1007710,74.5,29.45,-82.62,24,United States,Florida,Levy,-5,12075
+1011804,75.0,29.49,-82.42,31,United States,Florida,Alachua,-5,12001
+1023330,74.9,27.77,-81.86,49,United States,Florida,Polk,-5,12105
+1032573,74.9,27.29,-81.42,32,United States,Florida,Highlands,-5,12055
+1032574,74.9,27.25,-81.42,37,United States,Florida,Highlands,-5,12055

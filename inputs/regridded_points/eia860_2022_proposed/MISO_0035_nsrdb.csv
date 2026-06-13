@@ -1,0 +1,6 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code,ba_code,ba_number
+788753,3.9,41.77,-92.74,304,United States,Iowa,Poweshiek,-6,19157,MISO_0035,0035
+801204,30.0,39.29,-92.14,257,United States,Missouri,Audrain,-6,29007,MISO_0035,0035
+807062,50.0,39.17,-91.86,236,United States,Missouri,Audrain,-6,29007,MISO_0035,0035
+822897,139.0,38.89,-91.14,223,United States,Missouri,Warren,-6,29219,MISO_0035,0035
+829200,162.8,39.01,-90.86,192,United States,Missouri,Lincoln,-6,29113,MISO_0035,0035

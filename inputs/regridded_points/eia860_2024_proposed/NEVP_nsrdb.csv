@@ -1,0 +1,12 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+184510,1.0,39.53,-119.42,1517,United States,Nevada,Storey,-8,32029
+191100,400.0,39.85,-119.02,1348,United States,Nevada,Churchill,-8,32001
+227376,14.0,39.61,-116.9,2105,United States,Nevada,Lander,-8,32015
+232375,5.8,40.57,-116.62,1517,United States,Nevada,Lander,-8,32015
+232381,149.0,40.33,-116.62,1494,United States,Nevada,Lander,-8,32015
+258837,300.0,39.29,-115.22,1925,United States,Nevada,White Pine,-8,32033
+263711,113.0,35.89,-114.98,584,United States,Nevada,Clark,-8,32003
+263712,127.9,35.85,-114.98,536,United States,Nevada,Clark,-8,32003
+274252,300.0,36.29,-114.46,448,United States,Nevada,Clark,-8,32003
+280632,3.0,36.77,-114.14,498,United States,Nevada,Clark,-8,32003
+281428,185.0,36.89,-114.1,720,United States,Nevada,Lincoln,-8,32017

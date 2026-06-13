@@ -1,0 +1,28 @@
+geography_type: ba
+dry_run: true
+
+local_data_root: "C:/wxdata_local/wxdata"
+
+batch:
+  label: ALL_BAS_2007_2023_EIA930_LOAD_ACTUALS
+  region_codes: county_mapping
+  include_miso_total: true
+  include_miso_subregions: true
+
+actuals:
+  fuels: [load]
+
+forecast_cases:
+  operational_actuals_archive:
+    - year_range: [2007, 2023]
+      scenario: historical
+      wind_source: wtk
+      solar_source: nsrdb
+      load_weather_source: eia930
+
+load:
+  mode: none
+  actuals_source: eia930
+  include_tell_training_inputs: false
+  clean_load_history: true
+  load_outlier_same_hour_deviation_fraction: 0.4

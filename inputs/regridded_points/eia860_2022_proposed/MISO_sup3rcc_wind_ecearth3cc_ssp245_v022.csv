@@ -1,0 +1,21 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code,miso_lrz
+309192,400.0,47.45251,-101.109375,618,0,United States,North Dakota,McLean,-6.0,1,38055,LRZ1
+410446,252.0,46.21743,-99.59062,671,0,United States,North Dakota,McIntosh,-6.0,1,38051,LRZ1
+580796,400.0,44.14024,-95.37187,396,0,United States,Minnesota,Cottonwood,-6.0,1,27033,LRZ1
+592272,100.0,43.99989,-96.046875,559,0,United States,Minnesota,Murray,-6.0,1,27101,LRZ1
+592382,260.0,43.99989,-92.953125,395,0,United States,Minnesota,Dodge,-6.0,1,27039,LRZ1
+599640,112.1,43.91568,-82.88438,218,0,United States,Michigan,Huron,-5.0,1,26063,LRZ7
+636388,225.0,43.46656,-84.34688,204,0,United States,Michigan,Saginaw,-5.0,1,26145,LRZ7
+657078,200.0,43.21393,-84.62813,230,0,United States,Michigan,Gratiot,-5.0,1,26057,LRZ7
+663704,202.4,43.12972,-92.33437,360,0,United States,Iowa,Chickasaw,-6.0,1,19037,LRZ3
+677571,91.6,42.9613,-90.45,349,0,United States,Wisconsin,Grant,-6.0,1,55043,LRZ2
+739549,224.4,42.20341,-93.88125,344,0,United States,Iowa,Boone,-6.0,1,19015,LRZ3
+744203,212.0,42.14727,-92.3625,288,0,United States,Iowa,Tama,-6.0,1,19171,LRZ3
+857092,201.6,40.771835,-87.046875,218,0,United States,Indiana,White,-5.0,1,18181,LRZ6
+868535,205.2,40.631485,-88.65,226,0,United States,Illinois,McLean,-6.0,1,17113,LRZ4
+896137,259.8,40.29464,-88.59375,223,0,United States,Illinois,McLean,-6.0,1,17113,LRZ4
+905291,171.0,40.18236,-89.8875,159,0,United States,Illinois,Mason,-6.0,1,17125,LRZ4
+914503,202.5,40.07008,-89.55,179,0,United States,Illinois,Logan,-6.0,1,17107,LRZ4
+925982,400.0,39.92973,-90.140625,192,0,United States,Illinois,Cass,-6.0,1,17017,LRZ4
+951256,54.4,39.62096,-90.87187,249,0,United States,Illinois,Pike,-6.0,1,17149,LRZ4
+1374473,184.5,34.45607,-90.39375,52,0,United States,Mississippi,Tunica,-6.0,1,28143,LRZ10

@@ -1,0 +1,10 @@
+wtk_gid,wtk_nameplate,wtk_lat,wtk_lon,wtk_elevation,wtk_offshore,wtk_country,wtk_state,wtk_county,wtk_timezone,wtk_county_FIPS_Code
+1593020,105.5,40.999588,-90.00348,222,0,United States,Illinois,Knox,-6,17095
+1631143,135.0,41.046307,-89.23312,215,0,United States,Illinois,Marshall,-6,17123
+1636053,400.0,40.707035,-89.17273,208,0,United States,Illinois,Woodford,-6,17203
+1636105,108.3,41.669266,-89.06256,282,0,United States,Illinois,Lee,-6,17103
+1644627,200.5,40.196785,-89.059204,234,0,United States,Illinois,De Witt,-6,17039
+1855672,150.0,41.04845,-84.49838,221,0,United States,Ohio,Paulding,-5,39125
+1901338,4.5,41.46389,-83.36481,191,0,United States,Ohio,Sandusky,-5,39143
+2048845,72.0,36.840664,-80.87073,778,0,United States,Virginia,Carroll,-5,51035
+2121937,87.6,40.738686,-78.228485,456,0,United States,Pennsylvania,Blair,-5,42013

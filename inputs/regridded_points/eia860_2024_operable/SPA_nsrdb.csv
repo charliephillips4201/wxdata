@@ -1,0 +1,5 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+766696,1.0,35.53,-93.82,208,United States,Arkansas,Franklin,-6,05047
+773221,5.0,35.45,-93.5,118,United States,Arkansas,Johnson,-6,05071
+789787,12.0,33.65,-92.7,50,United States,Arkansas,Calhoun,-6,05013
+837706,1.5,36.01,-90.5,82,United States,Arkansas,Greene,-6,05055

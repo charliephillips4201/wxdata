@@ -1,0 +1,4 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+163261,5.0,47.09,-120.7,555,United States,Washington,Kittitas,-8,53037
+166512,10.0,46.97,-120.5,459,United States,Washington,Kittitas,-8,53037
+171101,0.5,47.05,-120.22,1030,United States,Washington,Kittitas,-8,53037

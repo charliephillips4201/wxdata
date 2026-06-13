@@ -1,0 +1,27 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+1272902,460.0,35.69115,-100.828125,954,0,United States,Texas,Roberts,-6.0,1,48393
+1307358,167.8,35.2701,-102.06563,1110,0,United States,Texas,Potter,-6.0,1,48375
+1330339,575.0,34.9894,-102.6,1255,0,United States,Texas,Deaf Smith,-6.0,1,48117
+1355648,150.0,34.68063,-102.34688,1167,0,United States,Texas,Castro,-6.0,1,48069
+1369458,288.0,34.51221,-102.06563,1128,0,United States,Texas,Castro,-6.0,1,48069
+1380958,166.4,34.37186,-102.06563,1108,0,United States,Texas,Castro,-6.0,1,48069
+1424744,202.5,33.838528,-99.64687,425,0,United States,Texas,Foard,-6.0,1,48155
+1426984,150.0,33.810455,-101.33437,950,0,United States,Texas,Crosby,-6.0,1,48107
+1433880,150.0,33.726246,-101.44688,953,0,United States,Texas,Crosby,-6.0,1,48107
+1475350,225.0,33.22098,-99.47813,455,0,United States,Texas,Haskell,-6.0,1,48207
+1523678,150.0,32.63151,-98.69063,440,0,United States,Texas,Stephens,-6.0,1,48429
+1562863,170.0,32.15432,-96.3,122,0,United States,Texas,Navarro,-6.0,1,48349
+1576641,304.5,31.9859,-96.91875,157,0,United States,Texas,Hill,-6.0,1,48217
+1585688,175.0,31.87362,-101.22188,814,0,United States,Texas,Sterling,-6.0,1,48431
+1594872,162.1,31.761337,-101.671875,824,0,United States,Texas,Glasscock,-6.0,1,48173
+1606403,180.0,31.620985,-100.8,695,0,United States,Texas,Tom Green,-6.0,1,48451
+1640924,136.2,31.19993,-100.20937,720,0,United States,Texas,Tom Green,-6.0,1,48451
+1659266,265.0,30.97537,-101.84062,862,0,United States,Texas,Crockett,-6.0,1,48105
+1673054,110.4,30.80695,-102.17812,862,0,United States,Texas,Pecos,-6.0,1,48371
+1719083,276.0,30.24555,-101.3625,651,0,United States,Texas,Val Verde,-6.0,1,48465
+1799804,200.0,29.2631,-95.14687,4,0,United States,Texas,Brazoria,-6.0,1,48039
+1804373,202.5,29.20696,-96.01875,27,0,United States,Texas,Wharton,-6.0,1,48481
+1813570,163.2,29.094679,-96.10313,23,0,United States,Texas,Wharton,-6.0,1,48481
+1829678,243.0,28.898188,-95.87813,10,0,United States,Texas,Matagorda,-6.0,1,48321
+2025117,301.0,26.512222,-97.59375,6,0,United States,Texas,Willacy,-6.0,1,48489
+2029692,238.5,26.456081,-98.296875,60,0,United States,Texas,Hidalgo,-6.0,1,48215

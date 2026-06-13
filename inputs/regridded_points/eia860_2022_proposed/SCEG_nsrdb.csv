@@ -1,0 +1,11 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+1023189,6.4,33.41,-81.86,121,United States,South Carolina,Aiken,-5,45003
+1032412,62.0,33.73,-81.42,112,United States,South Carolina,Aiken,-5,45003
+1033286,50.0,33.37,-81.38,103,United States,South Carolina,Barnwell,-5,45011
+1036876,17.3,33.61,-81.22,112,United States,South Carolina,Orangeburg,-5,45075
+1036888,74.9,33.13,-81.22,50,United States,South Carolina,Barnwell,-5,45011
+1036892,40.0,32.97,-81.22,43,United States,South Carolina,Allendale,-5,45005
+1037791,5.4,33.21,-81.18,74,United States,South Carolina,Bamberg,-5,45009
+1045040,74.9,33.13,-80.86,45,United States,South Carolina,Colleton,-5,45029
+1049542,6.0,32.97,-80.66,33,United States,South Carolina,Colleton,-5,45029
+1050440,66.0,33.65,-80.62,60,United States,South Carolina,Calhoun,-5,45017

@@ -1,0 +1,22 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+874368,150.0,32.05,-88.94,102,United States,Mississippi,Jasper,-6,28061
+888860,8.3,30.93,-88.3,85,United States,Alabama,Mobile,-6,01097
+901130,80.0,30.37,-87.74,19,United States,Alabama,Baldwin,-6,01003
+901901,4.5,34.29,-87.7,254,United States,Alabama,Marion,-6,01093
+901972,160.0,31.45,-87.7,71,United States,Alabama,Clarke,-6,01025
+909612,80.0,31.01,-87.34,84,United States,Alabama,Escambia,-6,01053
+912107,80.0,32.33,-87.22,59,United States,Alabama,Dallas,-6,01047
+928335,80.0,32.33,-86.42,61,United States,Alabama,Montgomery,-6,01101
+930677,80.0,32.25,-86.3,79,United States,Alabama,Montgomery,-6,01101
+934572,200.0,33.53,-86.1,173,United States,Alabama,Talladega,-6,01121
+988416,80.0,32.01,-83.54,129,United States,Georgia,Wilcox,-5,13315
+990156,90.0,31.93,-83.46,118,United States,Georgia,Wilcox,-5,13315
+997705,150.0,32.57,-83.1,103,United States,Georgia,Laurens,-5,13175
+998513,80.0,33.21,-83.06,168,United States,Georgia,Hancock,-5,13141
+1005153,50.0,32.97,-82.74,126,United States,Georgia,Washington,-5,13303
+1011705,250.0,33.45,-82.42,157,United States,Georgia,McDuffie,-5,13189
+1011721,260.0,32.81,-82.42,85,United States,Georgia,Jefferson,-5,13163
+1012549,150.0,32.45,-82.38,68,United States,Georgia,Emanuel,-5,13107
+1013385,300.0,31.53,-82.34,60,United States,Georgia,Bacon,-5,13005
+1025710,2100.0,31.33,-81.74,16,United States,Georgia,Brantley,-5,13025
+1027357,150.0,31.69,-81.66,27,United States,Georgia,Long,-5,13183

@@ -1,0 +1,10 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+661907,126.0,43.15779,-78.1875,204,0,United States,New York,Orleans,-5.0,1,36073
+678093,12.0,42.9613,-75.76875,483,0,United States,New York,Madison,-5.0,1,36053
+678094,103.5,42.9613,-75.74062,500,0,United States,New York,Madison,-5.0,1,36053
+694166,99.0,42.76481,-76.52812,409,0,United States,New York,Cayuga,-5.0,1,36011
+714910,71.4,42.51218,-75.29063,371,0,United States,New York,Otsego,-5.0,1,36077
+721730,113.2,42.42797,-77.54063,498,0,United States,New York,Steuben,-5.0,1,36101
+721803,103.2,42.42797,-75.4875,483,0,United States,New York,Chenango,-5.0,1,36017
+735507,340.0,42.25955,-78.1875,669,0,United States,New York,Allegany,-5.0,1,36003
+744728,290.7,42.14727,-77.59688,642,0,United States,New York,Steuben,-5.0,1,36101

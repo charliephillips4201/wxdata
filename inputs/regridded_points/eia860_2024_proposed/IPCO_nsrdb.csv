@@ -1,0 +1,4 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+244077,125.0,43.33,-115.98,990,United States,Idaho,Ada,-7,16001
+244078,200.0,43.29,-115.98,970,United States,Idaho,Ada,-7,16001
+248637,100.0,43.17,-115.74,976,United States,Idaho,Elmore,-7,16039

@@ -1,0 +1,5 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+125424,2.5,42.97,-123.26,463,United States,Oregon,Douglas,-8,41019
+146073,2.8,42.21,-121.82,1329,United States,Oregon,Klamath,-8,41035
+174399,100.0,46.53,-120.02,644,United States,Washington,Yakima,-8,53077
+175713,80.0,46.53,-119.94,511,United States,Washington,Yakima,-8,53077

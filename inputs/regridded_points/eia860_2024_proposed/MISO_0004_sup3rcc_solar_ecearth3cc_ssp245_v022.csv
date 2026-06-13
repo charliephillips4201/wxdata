@@ -1,0 +1,52 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code,ba_code,ba_number
+716687,4.0,42.48411,-90.0,300,0,United States,Illinois,Jo Daviess,-6.0,1,17085,MISO_0004,0004
+730511,5.0,42.31569,-89.325,226,0,United States,Illinois,Winnebago,-6.0,1,17201,MISO_0004,0004
+737418,4.6,42.23148,-89.12813,226,0,United States,Illinois,Winnebago,-6.0,1,17201,MISO_0004,0004
+737425,12.5,42.23148,-88.93125,231,0,United States,Illinois,Boone,-6.0,1,17007,MISO_0004,0004
+767283,2.3,41.86657,-90.1125,179,0,United States,Illinois,Whiteside,-6.0,1,17195,MISO_0004,0004
+769582,4.3,41.8385,-90.140625,187,0,United States,Illinois,Whiteside,-6.0,1,17195,MISO_0004,0004
+792605,5.0,41.5578,-89.49375,264,0,United States,Illinois,Bureau,-6.0,1,17011,MISO_0004,0004
+801805,5.0,41.44552,-89.49375,211,0,United States,Illinois,Bureau,-6.0,1,17011,MISO_0004,0004
+804128,3.6,41.41745,-88.84688,190,0,United States,Illinois,La Salle,-6.0,1,17099,MISO_0004,0004
+811027,3.9,41.33324,-88.875,150,0,United States,Illinois,La Salle,-6.0,1,17099,MISO_0004,0004
+820166,5.0,41.22096,-90.59062,235,0,United States,Illinois,Mercer,-6.0,1,17131,MISO_0004,0004
+824836,2.0,41.16482,-88.62187,203,0,United States,Illinois,La Salle,-6.0,1,17099,MISO_0004,0004
+843212,35.0,40.940258,-89.296875,216,0,United States,Illinois,Marshall,-6.0,1,17123,MISO_0004,0004
+843213,10.8,40.940258,-89.26875,216,0,United States,Illinois,Marshall,-6.0,1,17123,MISO_0004,0004
+854698,4.9,40.799908,-89.69063,216,0,United States,Illinois,Peoria,-6.0,1,17143,MISO_0004,0004
+857058,4.5,40.771835,-88.00313,200,0,United States,Illinois,Iroquois,-6.0,1,17075,MISO_0004,0004
+863902,1.0,40.687626,-89.578125,135,0,United States,Illinois,Tazewell,-6.0,1,17179,MISO_0004,0004
+868498,2.0,40.631485,-89.69063,188,0,United States,Illinois,Peoria,-6.0,1,17143,MISO_0004,0004
+880021,5.0,40.49113,-89.04375,251,0,United States,Illinois,McLean,-6.0,1,17113,MISO_0004,0004
+884620,5.0,40.43499,-89.07188,217,0,United States,Illinois,McLean,-6.0,1,17113,MISO_0004,0004
+889204,2.0,40.37885,-89.52187,201,0,United States,Illinois,Tazewell,-6.0,1,17179,MISO_0004,0004
+891475,150.0,40.35078,-90.3375,197,0,United States,Illinois,Fulton,-6.0,1,17057,MISO_0004,0004
+905297,50.0,40.18236,-89.71875,169,0,United States,Illinois,Mason,-6.0,1,17125,MISO_0004,0004
+919156,150.0,40.01394,-88.05937,208,0,United States,Illinois,Champaign,-6.0,1,17019,MISO_0004,0004
+921374,3.5,39.98587,-90.36562,145,0,United States,Illinois,Cass,-6.0,1,17017,MISO_0004,0004
+926026,2.0,39.92973,-88.90312,209,0,United States,Illinois,Macon,-6.0,1,17115,MISO_0004,0004
+928370,4.0,39.90166,-87.66563,209,0,United States,Illinois,Vermilion,-6.0,1,17183,MISO_0004,0004
+932912,2.0,39.84552,-89.296875,184,0,United States,Illinois,Sangamon,-6.0,1,17167,MISO_0004,0004
+937440,140.0,39.78938,-91.32188,144,0,United States,Illinois,Adams,-6.0,1,17001,MISO_0004,0004
+953668,2.0,39.59289,-87.72188,222,0,United States,Illinois,Edgar,-6.0,1,17045,MISO_0004,0004
+955969,4.0,39.56482,-87.69375,228,0,United States,Illinois,Edgar,-6.0,1,17045,MISO_0004,0004
+958211,1.1,39.53675,-89.325,188,0,United States,Illinois,Christian,-6.0,1,17021,MISO_0004,0004
+958221,250.0,39.53675,-89.04375,188,0,United States,Illinois,Christian,-6.0,1,17021,MISO_0004,0004
+958259,2.0,39.53675,-87.975,214,0,United States,Illinois,Coles,-6.0,1,17029,MISO_0004,0004
+960543,99.0,39.50868,-88.425,210,0,United States,Illinois,Coles,-6.0,1,17029,MISO_0004,0004
+990407,5.0,39.14377,-89.4375,195,0,United States,Illinois,Montgomery,-6.0,1,17135,MISO_0004,0004
+997282,5.0,39.05956,-90.140625,197,0,United States,Illinois,Macoupin,-6.0,1,17117,MISO_0004,0004
+1006548,52.0,38.94728,-88.28438,167,0,United States,Illinois,Jasper,-6.0,1,17079,MISO_0004,0004
+1015686,2.5,38.835,-90.02812,147,0,United States,Illinois,Madison,-6.0,1,17119,MISO_0004,0004
+1031819,1.0,38.63851,-89.1,159,0,United States,Illinois,Marion,-6.0,1,17121,MISO_0004,0004
+1031823,99.0,38.63851,-88.9875,168,0,United States,Illinois,Marion,-6.0,1,17121,MISO_0004,0004
+1034084,5.0,38.61044,-90.08437,126,0,United States,Illinois,Saint Clair,-6.0,1,17163,MISO_0004,0004
+1036394,5.0,38.58237,-89.80312,134,0,United States,Illinois,Saint Clair,-6.0,1,17163,MISO_0004,0004
+1036413,2.0,38.58237,-89.26875,139,0,United States,Illinois,Clinton,-6.0,1,17027,MISO_0004,0004
+1036417,50.0,38.58237,-89.15625,148,0,United States,Illinois,Clinton,-6.0,1,17027,MISO_0004,0004
+1043317,2.0,38.49816,-89.15625,149,0,United States,Illinois,Washington,-6.0,1,17189,MISO_0004,0004
+1057115,5.0,38.32974,-89.2125,167,0,United States,Illinois,Washington,-6.0,1,17189,MISO_0004,0004
+1082448,150.0,38.02097,-88.28438,136,0,United States,Illinois,White,-6.0,1,17193,MISO_0004,0004
+1096242,150.0,37.85255,-88.453125,113,0,United States,Illinois,Saline,-6.0,1,17165,MISO_0004,0004
+1100821,2.0,37.79641,-89.04375,123,0,United States,Illinois,Williamson,-6.0,1,17199,MISO_0004,0004
+1103121,2.0,37.76834,-89.04375,131,0,United States,Illinois,Williamson,-6.0,1,17199,MISO_0004,0004

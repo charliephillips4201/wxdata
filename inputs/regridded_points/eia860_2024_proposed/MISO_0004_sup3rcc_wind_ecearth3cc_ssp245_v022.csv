@@ -1,0 +1,7 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code,ba_code,ba_number
+838616,178.0,40.9964,-89.18437,207,0,United States,Illinois,Marshall,-6.0,1,17123,MISO_0004,0004
+905337,300.0,40.18236,-88.59375,221,0,United States,Illinois,Piatt,-6.0,1,17147,MISO_0004,0004
+914503,202.5,40.07008,-89.55,179,0,United States,Illinois,Logan,-6.0,1,17107,MISO_0004,0004
+951256,54.4,39.62096,-90.87187,249,0,United States,Illinois,Pike,-6.0,1,17149,MISO_0004,0004
+953652,300.0,39.59289,-88.171875,205,0,United States,Illinois,Coles,-6.0,1,17029,MISO_0004,0004
+960489,200.0,39.50868,-89.94375,209,0,United States,Illinois,Macoupin,-6.0,1,17117,MISO_0004,0004

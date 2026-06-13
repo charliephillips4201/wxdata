@@ -1,0 +1,6 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+333794,4.3,47.14374,-120.74062,577,0,United States,Washington,Kittitas,-8.0,1,53037
+343013,272.6,47.031464,-120.20625,1002,0,United States,Washington,Kittitas,-8.0,1,53037
+349914,90.0,46.94725,-120.17812,765,0,United States,Washington,Kittitas,-8.0,1,53037
+356726,136.0,46.86304,-122.65312,144,0,United States,Washington,Thurston,-8.0,1,53067
+361905,365.5,46.8069,-106.36875,904,0,United States,Montana,Rosebud,-7.0,1,30087

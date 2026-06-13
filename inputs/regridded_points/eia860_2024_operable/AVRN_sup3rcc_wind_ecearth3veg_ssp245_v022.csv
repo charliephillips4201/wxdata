@@ -1,0 +1,13 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+435010,50.0,45.90866,-120.29063,775,0,United States,Washington,Klickitat,-8.0,1,53039
+435012,151.2,45.90866,-120.234375,753,0,United States,Washington,Klickitat,-8.0,1,53039
+437310,199.0,45.88059,-120.29063,728,0,United States,Washington,Klickitat,-8.0,1,53039
+451116,98.7,45.71217,-120.12187,276,0,United States,Oregon,Gilliam,-8.0,1,41021
+455711,199.2,45.65603,-120.2625,344,0,United States,Oregon,Gilliam,-8.0,1,41021
+462595,201.3,45.57182,-120.7125,451,0,United States,Oregon,Sherman,-8.0,1,41055
+462599,75.0,45.57182,-120.6,465,0,United States,Oregon,Sherman,-8.0,1,41055
+462602,297.5,45.57182,-120.515625,398,0,United States,Oregon,Sherman,-8.0,1,41055
+462617,200.0,45.57182,-120.09375,258,0,United States,Oregon,Gilliam,-8.0,1,41021
+464901,24.5,45.543747,-120.54375,464,0,United States,Oregon,Sherman,-8.0,1,41055
+467200,100.8,45.51568,-120.57188,530,0,United States,Oregon,Sherman,-8.0,1,41055
+467203,98.7,45.51568,-120.4875,512,0,United States,Oregon,Sherman,-8.0,1,41055

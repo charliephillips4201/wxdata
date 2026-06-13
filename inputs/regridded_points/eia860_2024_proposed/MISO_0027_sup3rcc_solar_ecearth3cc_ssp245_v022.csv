@@ -1,0 +1,38 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code,ba_code,ba_number
+482309,150.0,45.34726,-83.75625,236,0,United States,Michigan,Presque Isle,-5.0,1,26141,MISO_0027,0027
+500405,101.0,45.1227,-92.30625,332,0,United States,Wisconsin,Saint Croix,-6.0,1,55109,MISO_0027,0027
+555702,1182.0,44.44901,-89.578125,327,0,United States,Wisconsin,Portage,-6.0,1,55097,MISO_0027,0027
+604174,2.0,43.85954,-84.74062,257,0,United States,Michigan,Clare,-5.0,1,26035,MISO_0027,0027
+613227,1.6,43.74726,-88.875,294,0,United States,Wisconsin,Fond du Lac,-6.0,1,55039,MISO_0027,0027
+617918,120.0,43.69112,-86.31563,207,0,United States,Michigan,Oceana,-5.0,1,26127,MISO_0027,0027
+617972,172.0,43.69112,-84.796875,241,0,United States,Michigan,Isabella,-5.0,1,26073,MISO_0027,0027
+622606,80.0,43.63498,-83.84062,178,0,United States,Michigan,Bay,-5.0,1,26017,MISO_0027,0027
+633919,200.0,43.49463,-89.1,299,0,United States,Wisconsin,Columbia,-6.0,1,55021,MISO_0027,0027
+638676,80.0,43.43849,-84.68437,240,0,United States,Michigan,Gratiot,-5.0,1,26057,MISO_0027,0027
+638683,50.0,43.43849,-84.4875,218,0,United States,Michigan,Gratiot,-5.0,1,26057,MISO_0027,0027
+650193,120.0,43.29814,-84.20625,186,0,United States,Michigan,Saginaw,-5.0,1,26145,MISO_0027,0027
+654729,250.0,43.242,-86.00625,215,0,United States,Michigan,Muskegon,-5.0,1,26121,MISO_0027,0027
+656908,1.4,43.21393,-89.40938,313,0,United States,Wisconsin,Dane,-6.0,1,55025,MISO_0027,0027
+657082,100.0,43.21393,-84.515625,209,0,United States,Michigan,Gratiot,-5.0,1,26057,MISO_0027,0027
+663964,146.2,43.12972,-85.02187,250,0,United States,Michigan,Montcalm,-5.0,1,26117,MISO_0027,0027
+668612,40.8,43.07358,-83.671875,231,0,United States,Michigan,Genesee,-5.0,1,26049,MISO_0027,0027
+668647,96.5,43.07358,-82.6875,230,0,United States,Michigan,Saint Clair,-5.0,1,26147,MISO_0027,0027
+673013,1.4,43.01744,-89.26875,266,0,United States,Wisconsin,Dane,-6.0,1,55025,MISO_0027,0027
+673027,149.0,43.01744,-88.875,254,0,United States,Wisconsin,Jefferson,-6.0,1,55055,MISO_0027,0027
+675307,20.0,42.98937,-89.4375,312,0,United States,Wisconsin,Dane,-6.0,1,55025,MISO_0027,0027
+677609,6.0,42.9613,-89.38125,320,0,United States,Wisconsin,Dane,-6.0,1,55025,MISO_0027,0027
+677612,2.3,42.9613,-89.296875,280,0,United States,Wisconsin,Dane,-6.0,1,55025,MISO_0027,0027
+691459,6.0,42.79288,-87.975,220,0,United States,Wisconsin,Racine,-6.0,1,55101,MISO_0027,0027
+693756,6.0,42.76481,-88.05937,246,0,United States,Wisconsin,Racine,-6.0,1,55101,MISO_0027,0027
+696022,3.6999999999999997,42.73674,-89.015625,271,0,United States,Wisconsin,Rock,-6.0,1,55105,MISO_0027,0027
+705232,250.0,42.62446,-88.734375,263,0,United States,Wisconsin,Walworth,-6.0,1,55127,MISO_0027,0027
+726048,220.0,42.37183,-85.47188,280,0,United States,Michigan,Kalamazoo,-5.0,1,26077,MISO_0027,0027
+735265,360.0,42.25955,-84.99375,265,0,United States,Michigan,Calhoun,-5.0,1,26025,MISO_0027,0027
+735271,125.0,42.25955,-84.825,303,0,United States,Michigan,Calhoun,-5.0,1,26025,MISO_0027,0027
+739856,140.0,42.20341,-85.24687,295,0,United States,Michigan,Calhoun,-5.0,1,26025,MISO_0027,0027
+746813,140.0,42.1192,-83.64375,209,0,United States,Michigan,Washtenaw,-5.0,1,26161,MISO_0027,0027
+751361,150.0,42.06306,-85.10625,280,0,United States,Michigan,Branch,-5.0,1,26023,MISO_0027,0027
+762874,150.0,41.92271,-84.74062,343,0,United States,Michigan,Hillsdale,-5.0,1,26059,MISO_0027,0027
+762900,20.0,41.92271,-84.00938,232,0,United States,Michigan,Lenawee,-5.0,1,26091,MISO_0027,0027
+765162,200.0,41.89464,-85.078125,305,0,United States,Michigan,Branch,-5.0,1,26023,MISO_0027,0027
+765164,150.0,41.89464,-85.02187,302,0,United States,Michigan,Branch,-5.0,1,26023,MISO_0027,0027

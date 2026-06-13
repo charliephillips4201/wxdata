@@ -1,0 +1,36 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+325255,1.3,41.09,-111.98,1437,United States,Utah,Davis,-7,49011
+401261,2.2,37.37,-108.54,1884,United States,Colorado,Montezuma,-7,08083
+402951,4.0,39.93,-108.46,2013,United States,Colorado,Rio Blanco,-7,08103
+410921,3.0,39.41,-108.1,1596,United States,Colorado,Garfield,-7,08045
+417167,2.0,39.53,-107.82,1669,United States,Colorado,Garfield,-7,08045
+438873,5.0,39.25,-106.86,2513,United States,Colorado,Pitkin,-7,08097
+452041,1.0,40.81,-106.3,2434,United States,Colorado,Jackson,-7,08057
+461608,1.6,37.41,-105.9,2301,United States,Colorado,Alamosa,-7,08003
+462488,1.0,39.97,-105.86,2617,United States,Colorado,Grand,-7,08049
+480497,1.5,40.49,-105.14,1653,United States,Colorado,Larimer,-7,08069
+483571,7.8,40.25,-105.02,1557,United States,Colorado,Weld,-7,08123
+485625,1.8,39.97,-104.94,1597,United States,Colorado,Adams,-7,08001
+486634,7.1,40.57,-104.9,1538,United States,Colorado,Weld,-7,08123
+486638,4.0,40.41,-104.9,1484,United States,Colorado,Weld,-7,08123
+488693,4.0,40.25,-104.82,1463,United States,Colorado,Weld,-7,08123
+488725,5.5,38.97,-104.82,1987,United States,Colorado,El Paso,-7,08041
+489718,1.5,40.29,-104.78,1451,United States,Colorado,Weld,-7,08123
+489719,2.0,40.25,-104.78,1471,United States,Colorado,Weld,-7,08123
+489720,2.0,40.21,-104.78,1502,United States,Colorado,Weld,-7,08123
+489757,2.0,38.73,-104.78,1781,United States,Colorado,El Paso,-7,08041
+490782,2.0,38.77,-104.74,1764,United States,Colorado,El Paso,-7,08041
+491812,10.0,38.61,-104.7,1676,United States,Colorado,El Paso,-7,08041
+492839,60.0,38.61,-104.66,1650,United States,Colorado,El Paso,-7,08041
+493920,30.6,36.45,-104.62,1819,United States,New Mexico,Colfax,-7,35007
+494867,1.5,39.65,-104.58,1795,United States,Colorado,Arapahoe,-7,08005
+494901,1.0,38.29,-104.58,1462,United States,Colorado,Pueblo,-7,08101
+495877,4.5,40.37,-104.54,1417,United States,Colorado,Weld,-7,08123
+498972,6.0,40.09,-104.42,1465,United States,Colorado,Weld,-7,08123
+503124,35.0,38.97,-104.26,2062,United States,Colorado,El Paso,-7,08041
+516619,2.0,38.21,-103.74,1319,United States,Colorado,Crowley,-7,08025
+518658,5.0,40.25,-103.66,1295,United States,Colorado,Morgan,-7,08087
+530183,5.0,40.61,-103.22,1205,United States,Colorado,Logan,-7,08075
+532282,1.5,40.65,-103.14,1213,United States,Colorado,Logan,-7,08075
+532283,2.0,40.61,-103.14,1255,United States,Colorado,Logan,-7,08075
+684460,8.5,42.05,-97.5,518,United States,Nebraska,Madison,-6,31119

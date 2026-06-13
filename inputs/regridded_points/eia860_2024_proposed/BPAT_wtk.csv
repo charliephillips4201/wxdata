@@ -1,0 +1,4 @@
+wtk_gid,wtk_nameplate,wtk_lat,wtk_lon,wtk_elevation,wtk_offshore,wtk_country,wtk_state,wtk_county,wtk_timezone,wtk_county_FIPS_Code
+378343,200.0,46.315556,-119.82788,324,0,United States,Washington,Benton,-8,53005
+381956,200.0,45.53505,-119.37526,824,0,United States,Oregon,Morrow,-8,41049
+391186,300.0,45.55267,-119.10516,783,0,United States,Oregon,Umatilla,-8,41059

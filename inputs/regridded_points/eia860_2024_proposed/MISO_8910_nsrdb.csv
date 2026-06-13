@@ -1,0 +1,42 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code,ba_code,ba_number
+728260,150.0,30.73,-95.66,102,United States,Texas,Walker,-6,48471,MISO_8910,8910
+753064,140.0,30.85,-94.5,100,United States,Texas,Tyler,-6,48457,MISO_8910,8910
+756314,115.0,30.41,-94.34,34,United States,Texas,Hardin,-6,48199,MISO_8910,8910
+757931,200.0,30.29,-94.26,24,United States,Texas,Hardin,-6,48199,MISO_8910,8910
+770859,240.0,31.97,-93.62,105,United States,Louisiana,De Soto,-6,22031,MISO_8910,8910
+784830,4.5,32.57,-92.94,119,United States,Louisiana,Bienville,-6,22013,MISO_8910,8910
+794022,65.0,30.05,-92.5,4,United States,Louisiana,Vermilion,-6,22113,MISO_8910,8910
+795665,150.0,30.41,-92.42,15,United States,Louisiana,Acadia,-6,22001,MISO_8910,8910
+799675,4.9,34.69,-92.22,86,United States,Arkansas,Pulaski,-6,05119,MISO_8910,8910
+803029,49.0,32.69,-92.06,29,United States,Louisiana,Ouachita,-6,22073,MISO_8910,8910
+803086,4.3,30.41,-92.06,19,United States,Louisiana,Saint Landry,-6,22097,MISO_8910,8910
+806363,75.0,33.33,-91.9,48,United States,Arkansas,Ashley,-6,05003,MISO_8910,8910
+806376,4.8,32.81,-91.9,39,United States,Louisiana,Morehouse,-6,22067,MISO_8910,8910
+806378,4.8,32.73,-91.9,51,United States,Louisiana,Morehouse,-6,22067,MISO_8910,8910
+807183,4.8,34.33,-91.86,64,United States,Arkansas,Jefferson,-6,05069,MISO_8910,8910
+811554,4.8,32.17,-91.66,29,United States,Louisiana,Franklin,-6,22041,MISO_8910,8910
+813313,3.0,32.45,-91.58,29,United States,Louisiana,Richland,-6,22083,MISO_8910,8910
+813361,150.0,30.53,-91.58,10,United States,Louisiana,Pointe Coupee,-6,22077,MISO_8910,8910
+814124,4.8,34.97,-91.54,61,United States,Arkansas,Prairie,-6,05117,MISO_8910,8910
+815064,4.8,32.45,-91.5,31,United States,Louisiana,Richland,-6,22083,MISO_8910,8910
+815894,4.8,34.57,-91.46,63,United States,Arkansas,Prairie,-6,05117,MISO_8910,8910
+815911,4.8,33.89,-91.46,49,United States,Arkansas,Desha,-6,05041,MISO_8910,8910
+823890,200.0,34.89,-91.1,60,United States,Arkansas,Saint Francis,-6,05123,MISO_8910,8910
+826562,4.8,35.49,-90.98,69,United States,Arkansas,Poinsett,-6,05111,MISO_8910,8910
+830263,200.0,33.13,-90.82,33,United States,Mississippi,Washington,-6,28151,MISO_8910,8910
+831123,4.8,35.37,-90.78,79,United States,Arkansas,Cross,-6,05037,MISO_8910,8910
+831127,139.8,35.21,-90.78,94,United States,Arkansas,Cross,-6,05037,MISO_8910,8910
+831133,4.8,34.97,-90.78,99,United States,Arkansas,Saint Francis,-6,05123,MISO_8910,8910
+832039,135.0,35.37,-90.74,104,United States,Arkansas,Cross,-6,05037,MISO_8910,8910
+832174,150.0,29.97,-90.74,6,United States,Louisiana,Saint James,-6,22093,MISO_8910,8910
+832979,4.8,34.57,-90.7,65,United States,Arkansas,Phillips,-6,05107,MISO_8910,8910
+832998,80.0,33.81,-90.7,43,United States,Mississippi,Bolivar,-6,28011,MISO_8910,8910
+833937,100.0,33.69,-90.66,41,United States,Mississippi,Bolivar,-6,28011,MISO_8910,8910
+834871,200.0,34.45,-90.62,53,United States,Arkansas,Phillips,-6,05107,MISO_8910,8910
+836877,100.0,30.81,-90.54,67,United States,Louisiana,Tangipahoa,-6,22105,MISO_8910,8910
+839643,450.0,35.05,-90.42,61,United States,Arkansas,Saint Francis,-6,05123,MISO_8910,8910
+840667,150.0,32.41,-90.38,84,United States,Mississippi,Hinds,-6,28049,MISO_8910,8910
+841585,100.0,33.93,-90.34,44,United States,Mississippi,Tallahatchie,-6,28135,MISO_8910,8910
+843466,190.0,34.85,-90.26,62,United States,Mississippi,Tunica,-6,28143,MISO_8910,8910
+852753,200.0,35.93,-89.86,77,United States,Arkansas,Mississippi,-6,05093,MISO_8910,8910
+861290,96.0,31.45,-89.5,80,United States,Mississippi,Covington,-6,28031,MISO_8910,8910

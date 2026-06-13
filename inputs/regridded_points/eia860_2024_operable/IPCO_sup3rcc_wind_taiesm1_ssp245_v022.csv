@@ -1,0 +1,27 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+231631,100.7,45.103664,-117.8,1217,0,United States,Oregon,Union,-8.0,1,41061
+255042,20.0,44.425133,-117.25,1315,0,United States,Oregon,Baker,-8.0,1,41001
+256342,13.0,44.387436,-117.25,888,0,United States,Oregon,Baker,-8.0,1,41001
+257640,10.0,44.34974,-117.35,1078,0,United States,Oregon,Baker,-8.0,1,41001
+257641,10.0,44.34974,-117.3,890,0,United States,Oregon,Baker,-8.0,1,41001
+301877,21.0,43.06806,-115.5,990,0,United States,Idaho,Elmore,-7.0,1,16039
+301878,23.0,43.06806,-115.45,999,0,United States,Idaho,Elmore,-7.0,1,16039
+303177,23.0,43.030365,-115.5,944,0,United States,Idaho,Elmore,-7.0,1,16039
+303178,44.0,43.030365,-115.45,954,0,United States,Idaho,Elmore,-7.0,1,16039
+303179,46.0,43.030365,-115.4,957,0,United States,Idaho,Elmore,-7.0,1,16039
+304478,23.0,42.992672,-115.45,945,0,United States,Idaho,Elmore,-7.0,1,16039
+304479,22.4,42.992672,-115.4,948,0,United States,Idaho,Elmore,-7.0,1,16039
+308386,40.0,42.87958,-115.05,984,0,United States,Idaho,Elmore,-7.0,1,16039
+308387,35.7,42.87958,-115.0,962,0,United States,Idaho,Twin Falls,-7.0,1,16083
+308388,12.0,42.87958,-114.95,962,0,United States,Idaho,Twin Falls,-7.0,1,16083
+309686,8.4,42.841885,-115.05,1013,0,United States,Idaho,Elmore,-7.0,1,16039
+309687,34.5,42.841885,-115.0,1023,0,United States,Idaho,Twin Falls,-7.0,1,16083
+309688,21.0,42.841885,-114.95,1040,0,United States,Idaho,Twin Falls,-7.0,1,16083
+310986,22.5,42.804188,-115.05,1036,0,United States,Idaho,Elmore,-7.0,1,16039
+310987,10.5,42.804188,-115.0,1046,0,United States,Idaho,Twin Falls,-7.0,1,16083
+312287,21.0,42.76649,-115.0,1054,0,United States,Idaho,Twin Falls,-7.0,1,16083
+314887,21.0,42.6911,-115.0,1135,0,United States,Idaho,Twin Falls,-7.0,1,16083
+314929,79.2,42.6911,-112.9,1443,0,United States,Idaho,Power,-7.0,1,16077
+321408,21.3,42.502617,-113.95,1297,0,United States,Idaho,Cassia,-7.0,1,16031
+322707,19.5,42.46492,-114.0,1330,0,United States,Idaho,Cassia,-7.0,1,16031
+324008,12.0,42.427227,-113.95,1332,0,United States,Idaho,Cassia,-7.0,1,16031

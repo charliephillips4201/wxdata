@@ -1,0 +1,44 @@
+geography_type: ba
+dry_run: true
+
+local_data_root: "C:/wxdata_local/wxdata"
+
+batch:
+  label: ALL_BAS_2000_2099_TAIESM1_SOLAR
+  region_codes:
+    source: regridded_points
+    generator_set: eia860_2024_operable
+    patterns:
+      - "*_sup3rcc_solar_taiesm1_*.csv"
+  include_miso_total: true
+  include_miso_subregions: false
+
+forecast_cases:
+  taiesm1:
+    - year_range: [2000, 2014]
+      scenario: historical
+      wind_source: sup3rcc_wind
+      solar_source: sup3rcc_solar
+      load_weather_source: sup3rcc
+      climate_model: conus_taiesm1_historical_r1i1p1f1/v0.2.2
+      source_label: taiesm1_historical_v022
+
+    - year_range: [2015, 2099]
+      scenario: ssp245
+      wind_source: sup3rcc_wind
+      solar_source: sup3rcc_solar
+      load_weather_source: sup3rcc
+      climate_model: conus_taiesm1_ssp245_r1i1p1f1/v0.2.2
+      source_label: taiesm1_ssp245_v022
+
+weather:
+  site_hsds_profile: public
+
+renewables:
+  generator_source: eia860_2024
+  generator_status: operable
+  miso_subregions: true
+  miso_site_map: "{inputs_root}/miso_subregions/eia860_2024_operable_miso_subregions.xlsx"
+
+load:
+  mode: none

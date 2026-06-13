@@ -1,0 +1,24 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+527246,220.0,32.13,-103.34,972,United States,New Mexico,Lea,-7,35025
+529330,305.0,32.73,-103.26,1135,United States,New Mexico,Lea,-7,35025
+533523,250.0,33.05,-103.1,1153,United States,New Mexico,Lea,-7,35025
+544054,300.0,33.01,-102.7,1058,United States,Texas,Yoakum,-6,48501
+616635,150.0,37.69,-99.98,781,United States,Kansas,Ford,-6,20057
+649292,20.4,38.89,-98.78,546,United States,Kansas,Russell,-6,20167
+657015,189.0,37.25,-98.5,467,United States,Kansas,Barber,-6,20007
+670244,250.0,36.53,-98.02,419,United States,Oklahoma,Garfield,-6,40047
+685528,2.0,41.85,-97.46,490,United States,Nebraska,Madison,-6,31119
+701703,2.1,39.09,-96.82,359,United States,Kansas,Riley,-6,20161
+702642,1.0,39.09,-96.78,361,United States,Kansas,Riley,-6,20161
+703448,4.9,44.33,-96.74,501,United States,South Dakota,Brookings,-6,46011
+713702,100.0,41.49,-96.3,379,United States,Nebraska,Washington,-6,31177
+732442,6.0,37.65,-95.46,296,United States,Kansas,Neosho,-6,20133
+733343,101.5,36.29,-95.42,230,United States,Oklahoma,Mayes,-6,40097
+734210,124.7,36.25,-95.38,212,United States,Oklahoma,Mayes,-6,40097
+735129,85.0,34.05,-95.34,169,United States,Oklahoma,Choctaw,-6,40023
+737662,498.0,36.33,-95.22,203,United States,Oklahoma,Mayes,-6,40097
+756974,3.0,36.25,-94.3,380,United States,Arkansas,Benton,-6,05007
+765057,5.0,36.17,-93.9,417,United States,Arkansas,Madison,-6,05087
+765139,72.5,32.89,-93.9,70,United States,Louisiana,Caddo,-6,22017
+773221,10.0,35.45,-93.5,118,United States,Arkansas,Johnson,-6,05071
+848127,4.9,36.21,-90.06,78,United States,Missouri,Dunklin,-6,29069

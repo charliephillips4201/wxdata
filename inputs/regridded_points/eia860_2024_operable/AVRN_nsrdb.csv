@@ -1,0 +1,4 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+165239,10.0,45.57,-120.58,443,United States,Oregon,Sherman,-8,41055
+169159,150.0,45.89,-120.34,775,United States,Washington,Klickitat,-8,53039
+171796,162.0,45.53,-120.18,364,United States,Oregon,Gilliam,-8,41021

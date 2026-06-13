@@ -1,0 +1,4 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+769009,6.2,41.8385,-106.25625,2053,0,United States,Wyoming,Carbon,-7.0,1,56007
+826553,42.0,41.13675,-105.01875,2015,0,United States,Wyoming,Laramie,-7.0,1,56021
+826554,29.4,41.13675,-104.99062,1994,0,United States,Wyoming,Laramie,-7.0,1,56021

@@ -1,0 +1,6 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+287895,300.0,33.93,-113.78,468,United States,Arizona,La Paz,-7,04012
+300855,150.0,33.45,-113.14,340,United States,Arizona,Maricopa,-7,04013
+303326,300.0,33.49,-113.02,383,United States,Arizona,Maricopa,-7,04013
+305821,187.0,33.33,-112.9,261,United States,Arizona,Maricopa,-7,04013
+341091,400.0,36.69,-111.26,1773,United States,Arizona,Coconino,-7,04005

@@ -1,0 +1,23 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+223843,100.7,45.1,-117.825,1045,0,United States,Oregon,Union,-8.0,1,41061
+245954,20.0,44.42,-117.275,1137,0,United States,Oregon,Baker,-8.0,1,41001
+247253,10.0,44.38,-117.325,1031,0,United States,Oregon,Baker,-8.0,1,41001
+247254,13.0,44.38,-117.275,1140,0,United States,Oregon,Baker,-8.0,1,41001
+248553,10.0,44.34,-117.325,1078,0,United States,Oregon,Baker,-8.0,1,41001
+290190,44.0,43.06,-115.475,992,0,United States,Idaho,Elmore,-7.0,1,16039
+290191,23.0,43.06,-115.425,1006,0,United States,Idaho,Elmore,-7.0,1,16039
+291490,67.0,43.02,-115.475,946,0,United States,Idaho,Elmore,-7.0,1,16039
+291491,46.0,43.02,-115.425,957,0,United States,Idaho,Elmore,-7.0,1,16039
+292792,22.4,42.98,-115.375,949,0,United States,Idaho,Elmore,-7.0,1,16039
+295399,16.8,42.9,-115.025,876,0,United States,Idaho,Twin Falls,-7.0,1,16083
+296699,67.3,42.86,-115.025,1047,0,United States,Idaho,Twin Falls,-7.0,1,16083
+296700,25.5,42.86,-114.975,1033,0,United States,Idaho,Twin Falls,-7.0,1,16083
+296701,10.5,42.86,-114.925,1039,0,United States,Idaho,Twin Falls,-7.0,1,16083
+297999,43.5,42.82,-115.025,1017,0,United States,Idaho,Twin Falls,-7.0,1,16083
+298000,10.5,42.82,-114.975,1025,0,United States,Idaho,Twin Falls,-7.0,1,16083
+299300,31.5,42.78,-114.975,1055,0,United States,Idaho,Twin Falls,-7.0,1,16083
+301900,21.0,42.7,-114.975,1078,0,United States,Idaho,Twin Falls,-7.0,1,16083
+303241,79.2,42.66,-112.925,1449,0,United States,Idaho,Power,-7.0,1,16077
+308421,21.3,42.5,-113.925,1312,0,United States,Idaho,Cassia,-7.0,1,16031
+309719,19.5,42.46,-114.025,1399,0,United States,Idaho,Cassia,-7.0,1,16031
+311021,12.0,42.42,-113.925,1330,0,United States,Idaho,Cassia,-7.0,1,16031

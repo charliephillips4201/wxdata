@@ -1,0 +1,41 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code,ba_code,ba_number
+1252592,200.0,35.94378,-89.859375,78,0,United States,Arkansas,Mississippi,-6.0,1,05093,MISO_8910,8910
+1289353,4.8,35.49466,-90.95625,72,0,United States,Arkansas,Poinsett,-6.0,1,05111,MISO_8910,8910
+1298560,139.8,35.38238,-90.75938,83,0,United States,Arkansas,Cross,-6.0,1,05037,MISO_8910,8910
+1312359,139.8,35.21396,-90.7875,80,0,United States,Arkansas,Cross,-6.0,1,05037,MISO_8910,8910
+1326172,450.0,35.04554,-90.421875,62,0,United States,Arkansas,Saint Francis,-6.0,1,05123,MISO_8910,8910
+1330733,4.8,34.9894,-91.51875,63,0,United States,Arkansas,Prairie,-6.0,1,05117,MISO_8910,8910
+1330759,4.8,34.9894,-90.7875,79,0,United States,Arkansas,Saint Francis,-6.0,1,05123,MISO_8910,8910
+1339948,200.0,34.87712,-91.09688,63,0,United States,Arkansas,Lee,-6.0,1,05077,MISO_8910,8910
+1342278,190.0,34.84905,-90.25313,62,0,United States,Mississippi,Tunica,-6.0,1,28143,MISO_8910,8910
+1353708,4.9,34.7087,-92.22188,101,0,United States,Arkansas,Pulaski,-6.0,1,05119,MISO_8910,8910
+1365235,4.8,34.56835,-91.4625,64,0,United States,Arkansas,Prairie,-6.0,1,05117,MISO_8910,8910
+1367563,4.8,34.54028,-90.675,57,0,United States,Arkansas,Phillips,-6.0,1,05107,MISO_8910,8910
+1374465,200.0,34.45607,-90.61875,54,0,United States,Arkansas,Phillips,-6.0,1,05107,MISO_8910,8910
+1385921,4.8,34.31572,-91.85625,63,0,United States,Arkansas,Jefferson,-6.0,1,05069,MISO_8910,8910
+1418175,100.0,33.922737,-90.3375,46,0,United States,Mississippi,Tallahatchie,-6.0,1,28135,MISO_8910,8910
+1420435,4.8,33.89467,-91.4625,49,0,United States,Arkansas,Desha,-6.0,1,05041,MISO_8910,8910
+1429662,80.0,33.782387,-90.703125,44,0,United States,Mississippi,Bolivar,-6.0,1,28011,MISO_8910,8910
+1438864,100.0,33.670105,-90.64687,41,0,United States,Mississippi,Sunflower,-6.0,1,28133,MISO_8910,8910
+1466420,75.0,33.33326,-91.88438,48,0,United States,Arkansas,Ashley,-6.0,1,05003,MISO_8910,8910
+1484857,200.0,33.1087,-90.84375,33,0,United States,Mississippi,Washington,-6.0,1,28151,MISO_8910,8910
+1510120,4.8,32.79993,-91.88438,38,0,United States,Louisiana,Morehouse,-6.0,1,22067,MISO_8910,8910
+1514719,4.8,32.74379,-91.9125,43,0,United States,Louisiana,Morehouse,-6.0,1,22067,MISO_8910,8910
+1519314,49.0,32.68765,-92.05312,26,0,United States,Louisiana,Ouachita,-6.0,1,22073,MISO_8910,8910
+1528483,4.5,32.57537,-92.925,119,0,United States,Louisiana,Bienville,-6.0,1,22013,MISO_8910,8910
+1537731,3.0,32.46309,-91.575,28,0,United States,Louisiana,Richland,-6.0,1,22083,MISO_8910,8910
+1537733,4.8,32.46309,-91.51875,29,0,United States,Louisiana,Richland,-6.0,1,22083,MISO_8910,8910
+1542373,150.0,32.40695,-90.39375,89,0,United States,Mississippi,Hinds,-6.0,1,28049,MISO_8910,8910
+1563027,4.8,32.15432,-91.6875,22,0,United States,Louisiana,Franklin,-6.0,1,22041,MISO_8910,8910
+1579058,240.0,31.95783,-93.62813,88,0,United States,Louisiana,De Soto,-6.0,1,22031,MISO_8910,8910
+1620605,96.0,31.452562,-89.49375,86,0,United States,Mississippi,Covington,-6.0,1,28031,MISO_8910,8910
+1671027,140.0,30.83502,-94.5,100,0,United States,Texas,Tyler,-6.0,1,48457,MISO_8910,8910
+1673468,100.0,30.80695,-90.53438,68,0,United States,Louisiana,Tangipahoa,-6.0,1,22105,MISO_8910,8910
+1680185,150.0,30.72274,-95.68125,91,0,United States,Texas,Walker,-6.0,1,48471,MISO_8910,8910
+1694131,150.0,30.55432,-91.575,9,0,United States,Louisiana,Pointe Coupee,-6.0,1,22077,MISO_8910,8910
+1705532,115.0,30.41397,-94.359375,31,0,United States,Texas,Hardin,-6.0,1,48199,MISO_8910,8910
+1705613,4.3,30.41397,-92.08125,17,0,United States,Louisiana,Saint Landry,-6.0,1,22097,MISO_8910,8910
+1707902,150.0,30.3859,-92.390625,13,0,United States,Louisiana,Acadia,-6.0,1,22001,MISO_8910,8910
+1714735,200.0,30.30169,-94.275,17,0,United States,Texas,Hardin,-6.0,1,48199,MISO_8910,8910
+1735498,65.0,30.04906,-92.50313,2,0,United States,Louisiana,Vermilion,-6.0,1,22113,MISO_8910,8910
+1742461,150.0,29.96485,-90.73125,2,0,United States,Louisiana,Saint James,-6.0,1,22093,MISO_8910,8910

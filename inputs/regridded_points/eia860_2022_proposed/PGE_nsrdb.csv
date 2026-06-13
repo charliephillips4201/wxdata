@@ -1,0 +1,4 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+123198,3.0,45.09,-123.42,78,United States,Oregon,Yamhill,-8,41071
+127577,3.0,45.01,-123.1,53,United States,Oregon,Polk,-8,41053
+138305,2.9,45.41,-122.34,197,United States,Oregon,Clackamas,-8,41005

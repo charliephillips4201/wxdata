@@ -1,0 +1,27 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+358019,171.7,40.98,-104.025,1657,0,United States,Colorado,Weld,-7.0,1,08123
+358031,199.5,40.98,-103.425,1363,0,United States,Colorado,Logan,-7.0,1,08075
+358038,62.6,40.98,-103.075,1347,0,United States,Colorado,Logan,-7.0,1,08075
+358040,60.0,40.98,-102.975,1310,0,United States,Colorado,Logan,-7.0,1,08075
+358042,174.3,40.98,-102.875,1291,0,United States,Colorado,Logan,-7.0,1,08075
+359324,248.3,40.94,-103.775,1580,0,United States,Colorado,Weld,-7.0,1,08123
+359334,201.0,40.94,-103.275,1405,0,United States,Colorado,Logan,-7.0,1,08075
+359336,29.7,40.94,-103.175,1372,0,United States,Colorado,Logan,-7.0,1,08075
+360619,300.5,40.9,-104.025,1649,0,United States,Colorado,Weld,-7.0,1,08123
+408726,252.0,39.42,-103.675,1737,0,United States,Colorado,Lincoln,-7.0,1,08073
+410028,200.0,39.38,-103.575,1711,0,United States,Colorado,Lincoln,-7.0,1,08073
+411328,200.0,39.34,-103.575,1729,0,United States,Colorado,Lincoln,-7.0,1,08073
+411330,200.6,39.34,-103.475,1657,0,United States,Colorado,Lincoln,-7.0,1,08073
+411356,150.0,39.34,-102.175,1236,0,United States,Colorado,Kit Carson,-7.0,1,08063
+416523,600.0,39.18,-103.825,1782,0,United States,Colorado,Elbert,-7.0,1,08039
+416540,200.0,39.18,-102.975,1499,0,United States,Colorado,Kit Carson,-7.0,1,08063
+419139,300.0,39.1,-103.025,1536,0,United States,Colorado,Kit Carson,-7.0,1,08063
+421755,498.4,39.02,-102.225,1294,0,United States,Colorado,Cheyenne,-7.0,1,08017
+424315,250.0,38.94,-104.225,2030,0,United States,Colorado,El Paso,-7.0,1,08041
+454249,6.0,38.02,-102.525,1140,0,United States,Colorado,Prowers,-7.0,1,08099
+460710,29.0,37.82,-104.475,1825,0,United States,Colorado,Huerfano,-7.0,1,08055
+462011,59.4,37.78,-104.425,1864,0,United States,Colorado,Huerfano,-7.0,1,08055
+464609,60.8,37.7,-104.525,1882,0,United States,Colorado,Huerfano,-7.0,1,08055
+464647,162.0,37.7,-102.625,1341,0,United States,Colorado,Prowers,-7.0,1,08099
+465942,75.0,37.66,-102.875,1440,0,United States,Colorado,Bent,-7.0,1,08011
+480252,1.5,37.22,-102.375,1241,0,United States,Colorado,Baca,-7.0,1,08009

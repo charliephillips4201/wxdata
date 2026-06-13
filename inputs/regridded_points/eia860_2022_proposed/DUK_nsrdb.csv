@@ -1,0 +1,31 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+971129,200.0,32.57,-84.34,170,United States,Georgia,Taylor,-5,13269
+1021514,2.0,35.01,-81.94,258,United States,South Carolina,Spartanburg,-5,45083
+1022313,75.0,35.45,-81.9,293,United States,North Carolina,Rutherford,-5,37161
+1022314,50.0,35.41,-81.9,290,United States,North Carolina,Rutherford,-5,37161
+1040418,75.0,36.17,-81.06,346,United States,North Carolina,Wilkes,-5,37193
+1041342,75.0,35.37,-81.02,217,United States,North Carolina,Gaston,-5,37071
+1045847,50.0,36.25,-80.82,311,United States,North Carolina,Surry,-5,37171
+1045855,35.0,35.93,-80.82,268,United States,North Carolina,Iredell,-5,37097
+1051295,25.0,35.85,-80.58,231,United States,North Carolina,Davie,-5,37059
+1052202,7.5,35.97,-80.54,223,United States,North Carolina,Davie,-5,37059
+1057607,74.4,35.49,-80.3,206,United States,North Carolina,Stanly,-5,37167
+1057613,40.0,35.25,-80.3,130,United States,North Carolina,Stanly,-5,37167
+1058519,5.0,35.57,-80.26,196,United States,North Carolina,Rowan,-5,37159
+1059485,100.0,33.77,-80.22,42,United States,South Carolina,Clarendon,-5,45027
+1061279,35.0,36.33,-80.14,235,United States,North Carolina,Stokes,-5,37169
+1061297,55.0,35.61,-80.14,203,United States,North Carolina,Davidson,-5,37057
+1069865,5.0,36.29,-79.78,247,United States,North Carolina,Rockingham,-5,37157
+1072709,40.0,36.05,-79.66,209,United States,North Carolina,Guilford,-5,37081
+1075545,8.9,34.69,-79.54,62,United States,South Carolina,Marlboro,-5,45069
+1076464,4.9,34.77,-79.5,72,United States,North Carolina,Scotland,-5,37165
+1080108,5.0,34.69,-79.34,59,United States,North Carolina,Robeson,-5,37155
+1081933,5.0,34.97,-79.26,86,United States,North Carolina,Hoke,-5,37093
+1084731,80.0,36.49,-79.14,154,United States,North Carolina,Person,-5,37145
+1084772,5.0,34.85,-79.14,62,United States,North Carolina,Robeson,-5,37155
+1094660,5.0,34.33,-78.74,26,United States,North Carolina,Columbus,-5,37047
+1096658,20.0,35.37,-78.66,74,United States,North Carolina,Harnett,-5,37085
+1108424,5.0,35.17,-78.22,52,United States,North Carolina,Sampson,-5,37163
+1110667,80.0,35.13,-78.14,46,United States,North Carolina,Duplin,-5,37061
+1121260,73.9,35.25,-77.78,17,United States,North Carolina,Lenoir,-5,37107
+1141674,80.0,35.05,-77.14,9,United States,North Carolina,Jones,-5,37103

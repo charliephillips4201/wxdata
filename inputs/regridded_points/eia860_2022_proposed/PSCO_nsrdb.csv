@@ -1,0 +1,11 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+418938,145.0,40.33,-107.74,1944,United States,Colorado,Moffat,-7,08081
+430670,4.5,39.45,-107.22,2055,United States,Colorado,Garfield,-7,08045
+492807,4.5,39.89,-104.66,1625,United States,Colorado,Denver,-7,08031
+494893,175.0,38.61,-104.58,1689,United States,Colorado,El Paso,-7,08041
+497954,75.0,39.61,-104.46,1777,United States,Colorado,Arapahoe,-7,08005
+498010,140.0,37.37,-104.46,1798,United States,Colorado,Las Animas,-7,08071
+499016,325.0,38.33,-104.42,1457,United States,Colorado,Pueblo,-7,08101
+499997,2.4,40.29,-104.38,1428,United States,Colorado,Weld,-7,08123
+500050,248.0,38.17,-104.38,1449,United States,Colorado,Pueblo,-7,08101
+503145,2.0,38.13,-104.26,1415,United States,Colorado,Pueblo,-7,08101

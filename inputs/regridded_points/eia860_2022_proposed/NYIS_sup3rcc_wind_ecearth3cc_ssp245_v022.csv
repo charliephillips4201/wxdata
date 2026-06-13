@@ -1,0 +1,13 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+519458,50.0,44.898136,-73.94063,393,0,United States,New York,Clinton,-5.0,1,36019
+606800,106.0,43.83147,-75.57188,375,0,United States,New York,Lewis,-5.0,1,36049
+678093,12.0,42.9613,-75.76875,483,0,United States,New York,Madison,-5.0,1,36053
+714910,71.4,42.51218,-75.29063,371,0,United States,New York,Otsego,-5.0,1,36077
+721730,113.2,42.42797,-77.54063,498,0,United States,New York,Steuben,-5.0,1,36101
+721803,103.2,42.42797,-75.4875,483,0,United States,New York,Chenango,-5.0,1,36017
+726328,126.0,42.37183,-77.59688,507,0,United States,New York,Steuben,-5.0,1,36101
+735476,107.5,42.25955,-79.05937,389,0,United States,New York,Cattaraugus,-5.0,1,36009
+735507,340.0,42.25955,-78.1875,669,0,United States,New York,Allegany,-5.0,1,36003
+744728,290.7,42.14727,-77.59688,642,0,United States,New York,Steuben,-5.0,1,36101
+747104,111.8,42.1192,-75.45937,506,0,United States,New York,Broome,-5.0,1,36007
+749324,101.2,42.09113,-77.70937,604,0,United States,New York,Steuben,-5.0,1,36101

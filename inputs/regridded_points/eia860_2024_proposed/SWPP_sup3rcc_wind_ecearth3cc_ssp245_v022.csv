@@ -1,0 +1,11 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+417203,200.0,46.13322,-103.6125,957,0,United States,North Dakota,Bowman,-7.0,1,38011
+755605,252.0,42.00692,-95.11875,430,0,United States,Iowa,Crawford,-6.0,1,19047
+764713,322.0,41.89464,-97.70625,528,0,United States,Nebraska,Madison,-6.0,1,31119
+764761,75.0,41.89464,-96.35625,413,0,United States,Nebraska,Burt,-6.0,1,31021
+872831,126.0,40.575344,-97.2,460,0,United States,Nebraska,Saline,-6.0,1,31151
+971718,201.6,39.36833,-97.56563,462,0,United States,Kansas,Cloud,-6.0,1,20029
+1137302,134.0,37.347286,-98.015625,458,0,United States,Kansas,Harper,-6.0,1,20077
+1141930,307.2,37.291145,-97.22813,380,0,United States,Kansas,Sumner,-6.0,1,20191
+1148801,153.0,37.206936,-98.04375,418,0,United States,Kansas,Harper,-6.0,1,20077
+1227035,220.0,36.25255,-97.0875,300,0,United States,Oklahoma,Noble,-6.0,1,40103

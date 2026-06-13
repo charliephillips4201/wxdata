@@ -1,0 +1,22 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code,ba_code,ba_number
+1213464,1.0,36.42097,-90.64687,89,0,United States,Arkansas,Clay,-6.0,1,05021,MISO_8910,8910
+1217959,1.0,36.36483,-93.6,361,0,United States,Arkansas,Carroll,-6.0,1,05015,MISO_8910,8910
+1254867,1.0,35.91571,-90.5625,81,0,United States,Arkansas,Craighead,-6.0,1,05031,MISO_8910,8910
+1277843,1.0,35.63501,-91.2375,73,0,United States,Arkansas,Jackson,-6.0,1,05067,MISO_8910,8910
+1310027,100.0,35.24203,-91.6875,72,0,United States,Arkansas,White,-6.0,1,05145,MISO_8910,8910
+1326158,1.0,35.04554,-90.81563,72,0,United States,Arkansas,Saint Francis,-6.0,1,05123,MISO_8910,8910
+1330758,1.0,34.9894,-90.81563,68,0,United States,Arkansas,Saint Francis,-6.0,1,05123,MISO_8910,8910
+1360595,1.0,34.62449,-92.5875,146,0,United States,Arkansas,Saline,-6.0,1,05125,MISO_8910,8910
+1376736,81.0,34.428,-91.43437,63,0,United States,Arkansas,Arkansas,-6.0,1,05001,MISO_8910,8910
+1406622,1.0,34.06309,-91.828125,59,0,United States,Arkansas,Lincoln,-6.0,1,05079,MISO_8910,8910
+1431968,100.0,33.754314,-90.53438,42,0,United States,Mississippi,Sunflower,-6.0,1,28133,MISO_8910,8910
+1443397,2.0,33.613964,-92.53125,66,0,United States,Arkansas,Calhoun,-6.0,1,05013,MISO_8910,8910
+1454939,100.0,33.473614,-91.35,40,0,United States,Arkansas,Chicot,-6.0,1,05017,MISO_8910,8910
+1473319,1.0,33.24905,-91.9125,52,0,United States,Arkansas,Ashley,-6.0,1,05003,MISO_8910,8910
+1553881,1.2,32.2666,-90.16875,81,0,United States,Mississippi,Rankin,-6.0,1,28121,MISO_8910,8910
+1625205,52.0,31.396423,-89.49375,94,0,United States,Mississippi,Lamar,-6.0,1,28073,MISO_8910,8910
+1675780,50.0,30.77888,-90.19688,60,0,United States,Louisiana,Washington,-6.0,1,22117,MISO_8910,8910
+1701040,50.0,30.47011,-91.32188,7,0,United States,Louisiana,West Baton Rouge,-6.0,1,22121,MISO_8910,8910
+1737886,1.1,30.02099,-90.02812,4,0,United States,Louisiana,Orleans,-6.0,1,22071,MISO_8910,8910
+1737890,20.0,30.02099,-89.91563,2,0,United States,Louisiana,Orleans,-6.0,1,22071,MISO_8910,8910
+1740186,3.4,29.99292,-90.02812,-2,0,United States,Louisiana,Orleans,-6.0,1,22071,MISO_8910,8910

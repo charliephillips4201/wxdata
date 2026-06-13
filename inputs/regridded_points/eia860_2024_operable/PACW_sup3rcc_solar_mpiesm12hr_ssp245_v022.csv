@@ -1,0 +1,33 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code
+257530,6.0,45.911488,-119.325,103,0,United States,Oregon,Umatilla,-8.0,1,41059
+274941,1.4,45.537464,-122.6625,55,0,United States,Oregon,Multnomah,-8.0,1,41051
+315232,10.0,44.67721,-121.125,756,0,United States,Oregon,Jefferson,-8.0,1,41031
+318730,10.0,44.602406,-121.2,761,0,United States,Oregon,Jefferson,-8.0,1,41031
+320424,1.2,44.565006,-123.3,86,0,United States,Oregon,Benton,-8.0,1,41003
+337979,9.9,44.190983,-121.2375,964,0,United States,Oregon,Deschutes,-8.0,1,41017
+337988,56.3,44.190983,-120.9,1054,0,United States,Oregon,Crook,-8.0,1,41013
+339748,110.0,44.15358,-120.525,1279,0,United States,Oregon,Crook,-8.0,1,41013
+343229,29.8,44.078773,-121.2375,1065,0,United States,Oregon,Deschutes,-8.0,1,41017
+407969,5.6,42.694885,-121.6125,1471,0,United States,Oregon,Klamath,-8.0,1,41035
+411462,9.9,42.620083,-121.875,1281,0,United States,Oregon,Klamath,-8.0,1,41035
+414938,10.0,42.545277,-122.775,455,0,United States,Oregon,Jackson,-8.0,1,41029
+418436,2.3,42.470474,-122.85,400,0,United States,Oregon,Jackson,-8.0,1,41029
+421932,1.4,42.395668,-123.0,498,0,United States,Oregon,Jackson,-8.0,1,41029
+421937,9.9,42.395668,-122.8125,417,0,United States,Oregon,Jackson,-8.0,1,41029
+421985,8.0,42.395668,-121.0125,1323,0,United States,Oregon,Klamath,-8.0,1,41035
+428964,1.7,42.24606,-121.8,1264,0,United States,Oregon,Klamath,-8.0,1,41035
+428970,18.0,42.24606,-121.575,1503,0,United States,Oregon,Klamath,-8.0,1,41035
+430714,2.8,42.208656,-121.8,1348,0,United States,Oregon,Klamath,-8.0,1,41035
+430734,5.0,42.208656,-121.05,1589,0,United States,Oregon,Klamath,-8.0,1,41035
+430752,10.0,42.208656,-120.375,1446,0,United States,Oregon,Lake,-8.0,1,41037
+432465,2.9,42.171253,-121.7625,1246,0,United States,Oregon,Klamath,-8.0,1,41035
+432501,57.3,42.171253,-120.4125,1442,0,United States,Oregon,Lake,-8.0,1,41037
+432502,10.0,42.171253,-120.375,1441,0,United States,Oregon,Lake,-8.0,1,41037
+434211,1.0,42.13385,-121.9125,1383,0,United States,Oregon,Klamath,-8.0,1,41035
+437722,61.2,42.059048,-121.5,1536,0,United States,Oregon,Klamath,-8.0,1,41035
+439469,8.0,42.021645,-121.6125,1242,0,United States,Oregon,Klamath,-8.0,1,41035
+439474,10.0,42.021645,-121.425,1311,0,United States,Oregon,Klamath,-8.0,1,41035
+547954,1.5,39.702698,-122.175,68,0,United States,California,Glenn,-8.0,1,06021
+624987,3.6,38.05699,-120.9375,89,0,United States,California,San Joaquin,-8.0,1,06077
+752789,1.4,35.326614,-118.9875,117,0,United States,California,Kern,-8.0,1,06029
+768541,1.0,34.989994,-118.9125,315,0,United States,California,Kern,-8.0,1,06029

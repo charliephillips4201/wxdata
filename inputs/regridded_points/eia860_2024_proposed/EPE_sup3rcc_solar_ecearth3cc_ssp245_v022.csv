@@ -1,0 +1,6 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code
+1548658,130.0,32.32274,-107.69063,1336,0,United States,New Mexico,Luna,-7.0,1,35029
+1590093,150.0,31.817478,-106.70625,1253,0,United States,New Mexico,Dona Ana,-7.0,1,35013
+1592395,150.0,31.789408,-106.65,1255,0,United States,New Mexico,Dona Ana,-7.0,1,35013
+1610809,10.0,31.564844,-106.25625,1108,0,United States,Texas,El Paso,-7.0,1,48141
+1613117,153.0,31.536774,-106.03125,1222,0,United States,Texas,El Paso,-7.0,1,48141

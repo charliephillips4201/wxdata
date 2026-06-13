@@ -1,0 +1,4 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+1295495,99.2,35.41045,-112.275,1908,0,United States,Arizona,Coconino,-7.0,1,04005
+1316131,10.0,35.15782,-114.075,938,0,United States,Arizona,Mohave,-7.0,1,04015
+1362270,65.1,34.59642,-110.16563,1765,0,United States,Arizona,Navajo,-7.0,1,04017

@@ -1,0 +1,25 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code,ba_code,ba_number
+880650,200.0,36.89,-88.66,125,United States,Kentucky,Graves,-6,21083,MISO_0006,0006
+900067,250.0,38.13,-87.78,135,United States,Indiana,Posey,-6,18129,MISO_0006,0006
+900941,191.0,37.93,-87.74,126,United States,Indiana,Posey,-6,18129,MISO_0006,0006
+905209,250.0,39.21,-87.54,167,United States,Indiana,Sullivan,-5,18153,MISO_0006,0006
+905231,200.0,38.33,-87.54,149,United States,Indiana,Gibson,-6,18051,MISO_0006,0006
+905247,395.0,37.69,-87.54,136,United States,Kentucky,Henderson,-6,21101,MISO_0006,0006
+905248,160.0,37.65,-87.54,126,United States,Kentucky,Henderson,-6,21101,MISO_0006,0006
+907712,185.0,39.85,-87.42,195,United States,Indiana,Vermillion,-5,18165,MISO_0006,0006
+907750,200.0,38.33,-87.42,143,United States,Indiana,Gibson,-6,18051,MISO_0006,0006
+909438,100.0,37.97,-87.34,119,United States,Indiana,Warrick,-6,18173,MISO_0006,0006
+910223,200.0,40.13,-87.3,210,United States,Indiana,Fountain,-5,18045,MISO_0006,0006
+910259,150.0,38.69,-87.3,148,United States,Indiana,Knox,-5,18083,MISO_0006,0006
+910277,100.0,37.97,-87.3,128,United States,Indiana,Warrick,-6,18173,MISO_0006,0006
+911036,100.0,41.45,-87.26,212,United States,Indiana,Lake,-6,18089,MISO_0006,0006
+911070,1.4,40.09,-87.26,193,United States,Indiana,Fountain,-5,18045,MISO_0006,0006
+912786,210.0,38.53,-87.18,138,United States,Indiana,Pike,-6,18125,MISO_0006,0006
+916098,100.0,38.25,-87.02,161,United States,Indiana,Dubois,-5,18037,MISO_0006,0006
+917651,435.0,41.21,-86.94,208,United States,Indiana,Jasper,-6,18073,MISO_0006,0006
+924961,3.3,41.05,-86.58,218,United States,Indiana,Pulaski,-5,18131,MISO_0006,0006
+926640,100.0,37.81,-86.5,181,United States,Kentucky,Breckinridge,-6,21027,MISO_0006,0006
+931247,200.0,40.69,-86.26,230,United States,Indiana,Cass,-5,18017,MISO_0006,0006
+931317,200.0,37.89,-86.26,209,United States,Kentucky,Meade,-5,21163,MISO_0006,0006
+935201,2.7,40.29,-86.06,266,United States,Indiana,Tipton,-5,18159,MISO_0006,0006
+943440,199.0,39.61,-85.66,270,United States,Indiana,Shelby,-5,18145,MISO_0006,0006

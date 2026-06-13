@@ -1,0 +1,8 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+128697,2.9,44.61,-123.02,76,United States,Oregon,Linn,-8,41043
+154551,2.9,44.49,-121.26,871,United States,Oregon,Jefferson,-8,41031
+160126,800.0,45.25,-120.9,666,United States,Oregon,Sherman,-8,41055
+160128,103.0,45.17,-120.9,710,United States,Oregon,Wasco,-8,41065
+161432,400.0,43.33,-120.82,1339,United States,Oregon,Lake,-8,41037
+175056,80.0,46.53,-119.98,561,United States,Washington,Yakima,-8,53077
+189649,300.0,45.57,-119.1,600,United States,Oregon,Umatilla,-8,41059

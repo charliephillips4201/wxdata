@@ -1,0 +1,13 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+128697,2.9,44.61,-123.02,76,United States,Oregon,Linn,-8,41043
+141140,0.5,48.17,-122.14,56,United States,Washington,Snohomish,-8,53061
+154551,2.9,44.49,-121.26,871,United States,Oregon,Jefferson,-8,41031
+158297,19.9,43.33,-121.02,1316,United States,Oregon,Lake,-8,41037
+159546,10.0,43.41,-120.94,1357,United States,Oregon,Lake,-8,41037
+159547,10.0,43.37,-120.94,1339,United States,Oregon,Lake,-8,41037
+166605,4.4,43.25,-120.5,1314,United States,Oregon,Lake,-8,41037
+171114,80.0,46.53,-120.22,545,United States,Washington,Yakima,-8,53077
+179738,20.0,43.57,-119.7,1331,United States,Oregon,Harney,-8,41025
+181022,50.0,45.57,-119.62,341,United States,Oregon,Morrow,-8,41049
+185673,3.2,46.37,-119.34,130,United States,Washington,Benton,-8,53005
+189047,19.9,43.49,-119.14,1317,United States,Oregon,Harney,-8,41025

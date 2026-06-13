@@ -1,0 +1,4 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+400527,200.0,46.32971,-119.8125,450,0,United States,Washington,Benton,-8.0,1,53005
+464942,200.0,45.54375,-119.390625,432,0,United States,Oregon,Morrow,-8.0,1,41049
+464952,300.0,45.54375,-119.109375,768,0,United States,Oregon,Umatilla,-8.0,1,41059

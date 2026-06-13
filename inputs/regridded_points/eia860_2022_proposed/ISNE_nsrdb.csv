@@ -1,0 +1,82 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+1087510,3.5,43.13,-79.02,187,United States,New York,Niagara,-5,36063
+1198508,8.5,43.13,-75.42,180,United States,New York,Oneida,-5,36065
+1269363,2.0,42.89,-73.22,250,United States,Vermont,Bennington,-5,50003
+1269373,4.2,42.49,-73.22,347,United States,Massachusetts,Berkshire,-5,25003
+1270621,5.0,43.97,-73.18,113,United States,Vermont,Addison,-5,50001
+1270646,20.0,42.97,-73.18,341,United States,Vermont,Bennington,-5,50003
+1270675,19.8,41.81,-73.18,358,United States,Connecticut,Litchfield,-5,09005
+1275849,2.0,41.61,-73.02,197,United States,Connecticut,New Haven,-5,09009
+1278404,2.2,43.57,-72.94,376,United States,Vermont,Rutland,-5,50021
+1282362,1.0,41.53,-72.82,56,United States,Connecticut,New Haven,-5,09009
+1282366,1.6,41.37,-72.82,41,United States,Connecticut,New Haven,-5,09009
+1284942,2.0,41.93,-72.74,76,United States,Connecticut,Hartford,-5,09003
+1286241,2.0,41.61,-72.7,34,United States,Connecticut,Middlesex,-5,09007
+1287513,4.0,41.93,-72.66,44,United States,Connecticut,Hartford,-5,09003
+1291387,4.0,42.01,-72.54,62,United States,Connecticut,Hartford,-5,09003
+1291390,124.0,41.89,-72.54,69,United States,Connecticut,Hartford,-5,09003
+1292671,2.0,41.89,-72.5,81,United States,Connecticut,Tolland,-5,09013
+1293967,2.0,41.49,-72.46,63,United States,Connecticut,Middlesex,-5,09007
+1296524,4.0,42.17,-72.38,132,United States,Massachusetts,Hampden,-5,25013
+1302961,5.0,42.65,-72.18,292,United States,Massachusetts,Worcester,-5,25027
+1308146,2.3,42.25,-72.02,210,United States,Massachusetts,Worcester,-5,25027
+1308148,5.0,42.17,-72.02,241,United States,Massachusetts,Worcester,-5,25027
+1309452,3.0,41.93,-71.98,156,United States,Connecticut,Windham,-5,09015
+1312052,4.0,41.89,-71.9,94,United States,Connecticut,Windham,-5,09015
+1314670,70.0,41.73,-71.82,184,United States,Connecticut,Windham,-5,09015
+1314677,9.9,41.45,-71.82,55,United States,Connecticut,New London,-5,09011
+1317301,3.4,42.21,-71.74,132,United States,Massachusetts,Worcester,-5,25027
+1318641,4.5,41.45,-71.7,38,United States,Rhode Island,Washington,-5,44009
+1321263,4.0,42.09,-71.62,91,United States,Massachusetts,Worcester,-5,25027
+1321269,3.0,41.85,-71.62,116,United States,Rhode Island,Providence,-5,44007
+1321272,3.5,41.73,-71.62,128,United States,Rhode Island,Providence,-5,44007
+1321274,40.7,41.65,-71.62,105,United States,Rhode Island,Kent,-5,44003
+1322580,8.0,41.93,-71.58,134,United States,Rhode Island,Providence,-5,44007
+1325222,40.0,41.57,-71.5,50,United States,Rhode Island,Washington,-5,44009
+1329147,1.0,42.05,-71.38,109,United States,Massachusetts,Norfolk,-5,25021
+1331784,5.0,41.73,-71.3,12,United States,Rhode Island,Bristol,-5,44001
+1333101,6.9,41.73,-71.26,16,United States,Rhode Island,Bristol,-5,44001
+1335726,1.4,41.97,-71.18,36,United States,Massachusetts,Bristol,-5,25005
+1335729,3.8,41.85,-71.18,41,United States,Massachusetts,Bristol,-5,25005
+1339664,5.0,41.61,-71.06,26,United States,Massachusetts,Bristol,-5,25005
+1344854,3.8,42.57,-70.9,19,United States,Massachusetts,Essex,-5,25009
+1344876,6.0,41.69,-70.9,22,United States,Massachusetts,Bristol,-5,25005
+1346088,5.0,44.13,-70.86,164,United States,Maine,Oxford,-5,23017
+1347363,2.5,43.97,-70.82,174,United States,Maine,Oxford,-5,23017
+1347417,5.0,41.81,-70.82,37,United States,Massachusetts,Plymouth,-5,25023
+1348636,17.1,43.85,-70.78,141,United States,Maine,Cumberland,-5,23005
+1348686,1.0,41.85,-70.78,32,United States,Massachusetts,Plymouth,-5,25023
+1349909,4.9,43.69,-70.74,130,United States,Maine,York,-5,23031
+1349956,2.0,41.81,-70.74,28,United States,Massachusetts,Plymouth,-5,25023
+1353705,55.0,44.69,-70.62,314,United States,Maine,Oxford,-5,23017
+1355014,2.0,43.33,-70.58,33,United States,Maine,York,-5,23031
+1356249,4.9,44.93,-70.54,737,United States,Maine,Franklin,-5,23007
+1356281,16.4,43.65,-70.54,73,United States,Maine,York,-5,23031
+1358909,3.1,41.69,-70.46,50,United States,Massachusetts,Barnstable,-5,25001
+1360173,5.0,43.65,-70.42,61,United States,Maine,Cumberland,-5,23005
+1364150,20.0,44.21,-70.3,137,United States,Maine,Androscoggin,-5,23001
+1364154,10.0,44.05,-70.3,80,United States,Maine,Androscoggin,-5,23001
+1368166,3.0,44.61,-70.18,174,United States,Maine,Franklin,-5,23007
+1370867,5.0,44.09,-70.1,72,United States,Maine,Androscoggin,-5,23001
+1373550,17.2,43.97,-70.02,65,United States,Maine,Sagadahoc,-5,23023
+1377534,1.0,44.97,-69.9,142,United States,Maine,Somerset,-5,23025
+1378883,4.5,44.33,-69.86,85,United States,Maine,Kennebec,-5,23011
+1380214,1.0,44.33,-69.82,72,United States,Maine,Kennebec,-5,23011
+1381548,1.8,44.09,-69.78,23,United States,Maine,Lincoln,-5,23015
+1382856,3.2,44.73,-69.74,134,United States,Maine,Somerset,-5,23025
+1384186,5.0,43.97,-69.7,29,United States,Maine,Lincoln,-5,23015
+1385457,2.9,44.93,-69.66,165,United States,Maine,Somerset,-5,23025
+1385467,5.0,44.53,-69.66,40,United States,Maine,Kennebec,-5,23011
+1386744,1.0,44.65,-69.62,52,United States,Maine,Somerset,-5,23025
+1389288,4.5,44.57,-69.54,47,United States,Maine,Kennebec,-5,23011
+1399400,74.5,44.17,-69.22,59,United States,Maine,Knox,-5,23013
+1403192,2.0,44.17,-69.1,45,United States,Maine,Knox,-5,23013
+1410730,1.4,44.53,-68.86,96,United States,Maine,Waldo,-5,23027
+1431757,2.0,44.57,-68.18,37,United States,Maine,Hancock,-5,23009
+1434170,100.0,44.73,-68.1,60,United States,Maine,Hancock,-5,23009
+1435317,4.1,46.89,-68.06,188,United States,Maine,Aroostook,-5,23003
+1438867,4.1,46.93,-67.94,181,United States,Maine,Aroostook,-5,23003
+1440043,3.3,46.65,-67.9,193,United States,Maine,Aroostook,-5,23003
+1441206,3.8,46.93,-67.86,217,United States,Maine,Aroostook,-5,23003
+1442386,2.9,46.93,-67.82,219,United States,Maine,Aroostook,-5,23003
+1452974,4.9,44.69,-67.46,37,United States,Maine,Washington,-5,23029

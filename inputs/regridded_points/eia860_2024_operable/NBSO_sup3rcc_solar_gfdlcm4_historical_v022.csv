@@ -1,0 +1,5 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code
+154628,5.0,47.26,-68.575,240,0,United States,Maine,Aroostook,-5.0,1,23003
+155927,4.0,47.22,-68.625,215,0,United States,Maine,Aroostook,-5.0,1,23003
+237840,4.9,44.7,-67.975,43,0,United States,Maine,Washington,-5.0,1,23029
+250817,4.0,44.3,-69.125,99,0,United States,Maine,Waldo,-5.0,1,23027

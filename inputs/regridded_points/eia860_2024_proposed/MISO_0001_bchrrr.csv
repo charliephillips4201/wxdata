@@ -1,0 +1,4 @@
+bchrrr_gid,bchrrr_nameplate,bchrrr_lat,bchrrr_lon,bchrrr_elevation,bchrrr_offshore,bchrrr_country,bchrrr_state,bchrrr_county,bchrrr_timezone,bchrrr_county_FIPS_Code,ba_code,ba_number
+1126832,250.0,46.21294,-99.59509,666,0,United States,North Dakota,McIntosh,-6,38051,MISO_0001,0001
+1323544,400.0,44.143578,-95.39014,411,0,United States,Minnesota,Cottonwood,-6,27033,MISO_0001,0001
+1440312,230.7,44.01055,-92.95703,390,0,United States,Minnesota,Dodge,-6,27039,MISO_0001,0001

@@ -1,0 +1,513 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+1079914,1.1,42.45,-79.34,219,United States,New York,Chautauqua,-5,36013
+1089469,4.0,43.21,-78.94,112,United States,New York,Niagara,-5,36063
+1090454,5.0,43.13,-78.9,190,United States,New York,Niagara,-5,36063
+1094441,5.0,43.09,-78.74,181,United States,New York,Niagara,-5,36063
+1100635,5.0,43.01,-78.5,214,United States,New York,Erie,-5,36029
+1101704,10.0,43.01,-78.46,240,United States,New York,Genesee,-5,36037
+1103866,5.0,42.05,-78.38,479,United States,New York,Cattaraugus,-5,36009
+1107126,7.0,43.01,-78.26,274,United States,New York,Genesee,-5,36037
+1110469,5.0,43.05,-78.14,238,United States,New York,Genesee,-5,36037
+1115058,6.5,43.29,-77.98,107,United States,New York,Monroe,-5,36055
+1162100,2.0,43.41,-76.5,111,United States,New York,Oswego,-5,36075
+1186306,3.3,43.13,-75.78,129,United States,New York,Madison,-5,36053
+1199850,1.5,43.17,-75.38,193,United States,New York,Oneida,-5,36065
+1215632,2.0,43.05,-74.9,260,United States,New York,Herkimer,-5,36043
+1216931,2.0,43.05,-74.86,284,United States,New York,Herkimer,-5,36043
+1225932,2.0,41.33,-74.58,225,United States,New York,Orange,-5,36071
+1232366,2.0,41.37,-74.38,133,United States,New York,Orange,-5,36071
+1233660,1.5,41.41,-74.34,137,United States,New York,Orange,-5,36071
+1236207,6.5,43.05,-74.26,267,United States,New York,Fulton,-5,36035
+1243922,5.0,42.45,-74.02,292,United States,New York,Albany,-5,36001
+1243926,1.6,42.29,-74.02,202,United States,New York,Greene,-5,36039
+1245222,2.0,41.65,-73.98,144,United States,New York,Ulster,-5,36111
+1249030,5.0,42.85,-73.86,105,United States,New York,Saratoga,-5,36091
+1249057,2.0,41.77,-73.86,123,United States,New York,Dutchess,-5,36027
+1255369,1.0,42.85,-73.66,36,United States,New York,Rensselaer,-5,36083
+1256638,5.0,42.77,-73.62,175,United States,New York,Rensselaer,-5,36083
+1263000,1.9,42.21,-73.42,264,United States,Massachusetts,Berkshire,-5,25003
+1263002,1.8,42.13,-73.42,330,United States,Massachusetts,Berkshire,-5,25003
+1264267,2.0,42.33,-73.38,309,United States,Massachusetts,Berkshire,-5,25003
+1264269,3.0,42.25,-73.38,297,United States,Massachusetts,Berkshire,-5,25003
+1265535,2.0,42.45,-73.34,507,United States,Massachusetts,Berkshire,-5,25003
+1265536,3.0,42.41,-73.34,400,United States,Massachusetts,Berkshire,-5,25003
+1265541,2.5,42.21,-73.34,250,United States,Massachusetts,Berkshire,-5,25003
+1265546,2.5,42.01,-73.34,247,United States,Connecticut,Litchfield,-5,09005
+1266810,2.0,42.57,-73.3,442,United States,Massachusetts,Berkshire,-5,25003
+1268029,1.0,44.97,-73.26,42,United States,Vermont,Grand Isle,-5,50013
+1268044,2.2,44.37,-73.26,64,United States,Vermont,Chittenden,-5,50007
+1268091,5.8,42.49,-73.26,352,United States,Massachusetts,Berkshire,-5,25003
+1268092,1.5,42.45,-73.26,320,United States,Massachusetts,Berkshire,-5,25003
+1269332,2.0,44.13,-73.22,116,United States,Vermont,Addison,-5,50001
+1269333,2.2,44.09,-73.22,85,United States,Vermont,Addison,-5,50001
+1269362,2.2,42.93,-73.22,230,United States,Vermont,Bennington,-5,50003
+1269366,2.0,42.77,-73.22,410,United States,Vermont,Bennington,-5,50003
+1269373,1.2,42.49,-73.22,347,United States,Massachusetts,Berkshire,-5,25003
+1269375,1.5,42.41,-73.22,390,United States,Massachusetts,Berkshire,-5,25003
+1269378,1.9,42.29,-73.22,453,United States,Massachusetts,Berkshire,-5,25003
+1269406,2.2,41.17,-73.22,11,United States,Connecticut,Fairfield,-5,09001
+1270612,2.0,44.33,-73.18,115,United States,Vermont,Chittenden,-5,50007
+1270618,4.9,44.09,-73.18,113,United States,Vermont,Addison,-5,50001
+1270624,2.0,43.85,-73.18,121,United States,Vermont,Addison,-5,50001
+1270630,2.2,43.61,-73.18,184,United States,Vermont,Rutland,-5,50021
+1271894,3.5,44.49,-73.14,83,United States,Vermont,Chittenden,-5,50007
+1271895,2.2,44.45,-73.14,111,United States,Vermont,Chittenden,-5,50007
+1271896,2.2,44.41,-73.14,134,United States,Vermont,Chittenden,-5,50007
+1271903,5.0,44.13,-73.14,134,United States,Vermont,Addison,-5,50001
+1271942,2.0,42.57,-73.14,381,United States,Massachusetts,Berkshire,-5,25003
+1271966,2.0,41.61,-73.14,221,United States,Connecticut,Litchfield,-5,09005
+1271974,1.6,41.29,-73.14,97,United States,Connecticut,Fairfield,-5,09001
+1273179,6.9,44.77,-73.1,146,United States,Vermont,Franklin,-5,50011
+1273187,4.7,44.45,-73.1,152,United States,Vermont,Chittenden,-5,50007
+1273188,5.0,44.41,-73.1,217,United States,Vermont,Chittenden,-5,50007
+1273232,2.2,42.65,-73.1,292,United States,Massachusetts,Berkshire,-5,25003
+1273237,2.0,42.45,-73.1,484,United States,Massachusetts,Berkshire,-5,25003
+1273242,5.0,42.25,-73.1,475,United States,Massachusetts,Berkshire,-5,25003
+1273267,0.1,41.25,-73.1,37,United States,Connecticut,Fairfield,-5,09001
+1274483,1.3,44.37,-73.06,285,United States,Vermont,Chittenden,-5,50007
+1274528,2.0,42.57,-73.06,615,United States,Massachusetts,Berkshire,-5,25003
+1274540,3.5,42.09,-73.06,372,United States,Massachusetts,Hampden,-5,25013
+1274546,2.0,41.85,-73.06,300,United States,Connecticut,Litchfield,-5,09005
+1275779,1.9,44.41,-73.02,191,United States,Vermont,Chittenden,-5,50007
+1275782,4.5,44.29,-73.02,351,United States,Vermont,Chittenden,-5,50007
+1275835,4.7,42.17,-73.02,463,United States,Massachusetts,Hampden,-5,25013
+1275851,3.4,41.53,-73.02,137,United States,Connecticut,New Haven,-5,09009
+1277066,2.3,44.93,-72.98,84,United States,Vermont,Franklin,-5,50011
+1277099,3.3,43.61,-72.98,237,United States,Vermont,Rutland,-5,50021
+1277102,2.2,43.49,-72.98,341,United States,Vermont,Rutland,-5,50021
+1277142,1.0,41.89,-72.98,221,United States,Connecticut,Litchfield,-5,09005
+1277147,3.0,41.69,-72.98,236,United States,Connecticut,Hartford,-5,09003
+1278403,2.0,43.61,-72.94,438,United States,Vermont,Rutland,-5,50021
+1278404,4.5,43.57,-72.94,376,United States,Vermont,Rutland,-5,50021
+1278405,2.0,43.53,-72.94,343,United States,Vermont,Rutland,-5,50021
+1278435,4.8,42.33,-72.94,346,United States,Massachusetts,Hampden,-5,25013
+1278438,4.9,42.21,-72.94,416,United States,Massachusetts,Hampden,-5,25013
+1278450,3.5,41.73,-72.94,168,United States,Connecticut,Hartford,-5,09003
+1279732,4.5,42.65,-72.9,446,United States,Massachusetts,Franklin,-5,25011
+1279735,2.0,42.53,-72.9,491,United States,Massachusetts,Hampshire,-5,25015
+1279766,0.8,41.29,-72.9,11,United States,Connecticut,New Haven,-5,09009
+1281064,1.0,41.45,-72.86,74,United States,Connecticut,New Haven,-5,09009
+1282364,16.1,41.45,-72.82,40,United States,Connecticut,New Haven,-5,09009
+1282368,1.1,41.29,-72.82,17,United States,Connecticut,New Haven,-5,09009
+1283588,1.0,44.45,-72.78,498,United States,Vermont,Lamoille,-5,50015
+1283639,4.0,42.41,-72.78,389,United States,Massachusetts,Hampshire,-5,25015
+1283649,7.3,42.01,-72.78,92,United States,Massachusetts,Hampden,-5,25013
+1284936,5.6,42.17,-72.74,85,United States,Massachusetts,Hampden,-5,25013
+1284937,1.5,42.13,-72.74,58,United States,Massachusetts,Hampden,-5,25013
+1284939,5.0,42.05,-72.74,76,United States,Massachusetts,Hampden,-5,25013
+1284944,2.8,41.85,-72.74,55,United States,Connecticut,Hartford,-5,09003
+1284949,1.0,41.65,-72.74,24,United States,Connecticut,Hartford,-5,09003
+1286222,7.2,42.37,-72.7,183,United States,Massachusetts,Hampshire,-5,25015
+1286224,14.1,42.29,-72.7,81,United States,Massachusetts,Hampshire,-5,25015
+1286226,4.7,42.21,-72.7,97,United States,Massachusetts,Hampshire,-5,25015
+1286230,3.6,42.05,-72.7,92,United States,Massachusetts,Hampden,-5,25013
+1286243,2.0,41.53,-72.7,97,United States,Connecticut,Middlesex,-5,09007
+1287458,1.2,44.13,-72.66,315,United States,Vermont,Washington,-5,50023
+1287476,19.6,43.41,-72.66,436,United States,Vermont,Windsor,-5,50027
+1287504,5.0,42.29,-72.66,62,United States,Massachusetts,Hampshire,-5,25015
+1287505,2.5,42.25,-72.66,83,United States,Massachusetts,Hampshire,-5,25015
+1287510,6.0,42.05,-72.66,69,United States,Massachusetts,Hampden,-5,25013
+1287511,2.0,42.01,-72.66,59,United States,Connecticut,Hartford,-5,09003
+1287516,1.0,41.81,-72.66,32,United States,Connecticut,Hartford,-5,09003
+1288739,4.300000000000001,44.53,-72.62,244,United States,Vermont,Lamoille,-5,50015
+1288749,2.0,44.13,-72.62,490,United States,Vermont,Washington,-5,50023
+1288788,2.0,42.57,-72.62,67,United States,Massachusetts,Franklin,-5,25011
+1288791,4.5,42.45,-72.62,57,United States,Massachusetts,Franklin,-5,25011
+1288796,4.5,42.25,-72.62,57,United States,Massachusetts,Hampden,-5,25013
+1288800,1.5,42.09,-72.62,22,United States,Massachusetts,Hampden,-5,25013
+1288811,3.0,41.65,-72.62,64,United States,Connecticut,Hartford,-5,09003
+1290062,2.2,43.29,-72.58,310,United States,Vermont,Windsor,-5,50027
+1290072,2.0,42.89,-72.58,127,United States,Vermont,Windham,-5,50025
+1290078,2.0,42.65,-72.58,190,United States,Massachusetts,Franklin,-5,25011
+1290080,8.5,42.57,-72.58,74,United States,Massachusetts,Franklin,-5,25011
+1290083,2.0,42.45,-72.58,73,United States,Massachusetts,Franklin,-5,25011
+1290084,3.6,42.41,-72.58,48,United States,Massachusetts,Hampshire,-5,25015
+1290090,4.6,42.17,-72.58,60,United States,Massachusetts,Hampden,-5,25013
+1290092,1.8,42.09,-72.58,53,United States,Massachusetts,Hampden,-5,25013
+1290098,1.2,41.85,-72.58,39,United States,Connecticut,Hartford,-5,09003
+1290100,1.0,41.77,-72.58,42,United States,Connecticut,Hartford,-5,09003
+1291373,2.5,42.57,-72.54,94,United States,Massachusetts,Franklin,-5,25011
+1291377,11.600000000000001,42.41,-72.54,68,United States,Massachusetts,Hampshire,-5,25015
+1291378,10.5,42.37,-72.54,68,United States,Massachusetts,Hampshire,-5,25015
+1291382,6.0,42.21,-72.54,75,United States,Massachusetts,Hampden,-5,25013
+1291383,2.0,42.17,-72.54,66,United States,Massachusetts,Hampden,-5,25013
+1291384,10.5,42.13,-72.54,67,United States,Massachusetts,Hampden,-5,25013
+1291386,2.0,42.05,-72.54,65,United States,Massachusetts,Hampden,-5,25013
+1291393,1.0,41.77,-72.54,62,United States,Connecticut,Hartford,-5,09003
+1292615,5.0,44.13,-72.5,448,United States,Vermont,Orange,-5,50017
+1292624,1.8,43.77,-72.5,302,United States,Vermont,Windsor,-5,50027
+1292653,5.0,42.61,-72.5,110,United States,Massachusetts,Franklin,-5,25011
+1292656,4.1,42.49,-72.5,209,United States,Massachusetts,Franklin,-5,25011
+1292663,18.1,42.21,-72.5,93,United States,Massachusetts,Hampden,-5,25013
+1292664,6.199999999999999,42.17,-72.5,73,United States,Massachusetts,Hampden,-5,25013
+1292665,3.5,42.13,-72.5,73,United States,Massachusetts,Hampden,-5,25013
+1292667,4.0,42.05,-72.5,89,United States,Massachusetts,Hampden,-5,25013
+1292668,2.0,42.01,-72.5,90,United States,Connecticut,Tolland,-5,09013
+1292669,19.6,41.97,-72.5,91,United States,Connecticut,Hartford,-5,09003
+1292671,9.7,41.89,-72.5,81,United States,Connecticut,Tolland,-5,09013
+1292673,1.0,41.81,-72.5,90,United States,Connecticut,Hartford,-5,09003
+1293927,1.8,43.09,-72.46,168,United States,Vermont,Windham,-5,50025
+1293937,2.0,42.69,-72.46,88,United States,Massachusetts,Franklin,-5,25011
+1293939,2.9,42.61,-72.46,199,United States,Massachusetts,Franklin,-5,25011
+1293945,5.9,42.37,-72.46,185,United States,Massachusetts,Hampshire,-5,25015
+1293950,1.9,42.17,-72.46,81,United States,Massachusetts,Hampden,-5,25013
+1293952,1.0,42.09,-72.46,81,United States,Massachusetts,Hampden,-5,25013
+1293953,8.5,42.05,-72.46,79,United States,Massachusetts,Hampden,-5,25013
+1293955,5.0,41.97,-72.46,95,United States,Connecticut,Tolland,-5,09013
+1293966,36.9,41.53,-72.46,89,United States,Connecticut,Middlesex,-5,09007
+1295200,5.0,43.65,-72.42,269,United States,Vermont,Windsor,-5,50027
+1295235,1.0,42.25,-72.42,181,United States,Massachusetts,Hampshire,-5,25015
+1295240,3.2,42.05,-72.42,140,United States,Massachusetts,Hampden,-5,25013
+1296465,1.7,44.53,-72.38,329,United States,Vermont,Caledonia,-5,50005
+1296524,2.5,42.17,-72.38,132,United States,Massachusetts,Hampden,-5,25013
+1296526,4.0,42.09,-72.38,201,United States,Massachusetts,Hampden,-5,25013
+1297752,2.1,44.49,-72.34,352,United States,Vermont,Caledonia,-5,50005
+1297769,5.0,43.81,-72.34,453,United States,Vermont,Windsor,-5,50027
+1297799,10.0,42.61,-72.34,229,United States,Massachusetts,Franklin,-5,25011
+1297809,6.5,42.21,-72.34,116,United States,Massachusetts,Hampden,-5,25013
+1297811,3.0,42.13,-72.34,200,United States,Massachusetts,Hampden,-5,25013
+1297812,2.0,42.09,-72.34,249,United States,Massachusetts,Hampden,-5,25013
+1299090,5.0,42.57,-72.3,173,United States,Massachusetts,Franklin,-5,25011
+1299097,4.0,42.29,-72.3,199,United States,Massachusetts,Hampshire,-5,25015
+1299098,1.4,42.25,-72.3,168,United States,Massachusetts,Hampshire,-5,25015
+1299099,8.8,42.21,-72.3,210,United States,Massachusetts,Hampden,-5,25013
+1299100,5.0,42.17,-72.3,193,United States,Massachusetts,Hampden,-5,25013
+1299102,4.5,42.09,-72.3,246,United States,Massachusetts,Hampden,-5,25013
+1299105,2.0,41.97,-72.3,228,United States,Connecticut,Tolland,-5,09013
+1300381,3.3,42.57,-72.26,204,United States,Massachusetts,Worcester,-5,25027
+1300389,3.0,42.25,-72.26,200,United States,Massachusetts,Hampshire,-5,25015
+1300391,1.0,42.17,-72.26,206,United States,Massachusetts,Hampden,-5,25013
+1301614,2.2,44.93,-72.22,222,United States,Vermont,Orleans,-5,50019
+1301680,4.0,42.29,-72.22,213,United States,Massachusetts,Hampshire,-5,25015
+1301681,4.0,42.25,-72.22,282,United States,Massachusetts,Hampshire,-5,25015
+1301683,5.0,42.17,-72.22,279,United States,Massachusetts,Worcester,-5,25027
+1301684,1.9,42.13,-72.22,253,United States,Massachusetts,Hampden,-5,25013
+1301702,4.0,41.41,-72.22,74,United States,Connecticut,New London,-5,09011
+1302909,1.9,44.73,-72.18,341,United States,Vermont,Orleans,-5,50019
+1302962,3.0,42.61,-72.18,327,United States,Massachusetts,Worcester,-5,25027
+1302963,1.0,42.57,-72.18,368,United States,Massachusetts,Worcester,-5,25027
+1302967,1.9,42.41,-72.18,301,United States,Massachusetts,Worcester,-5,25027
+1302970,2.8,42.29,-72.18,273,United States,Massachusetts,Worcester,-5,25027
+1302973,4.0,42.17,-72.18,284,United States,Massachusetts,Worcester,-5,25027
+1302975,5.0,42.09,-72.18,230,United States,Massachusetts,Hampden,-5,25013
+1302986,4.0,41.65,-72.18,104,United States,Connecticut,New London,-5,09011
+1304263,2.8,42.21,-72.14,243,United States,Massachusetts,Worcester,-5,25027
+1304264,1.5,42.17,-72.14,256,United States,Massachusetts,Worcester,-5,25027
+1304277,1.0,41.65,-72.14,107,United States,Connecticut,New London,-5,09011
+1304279,2.5,41.57,-72.14,83,United States,Connecticut,New London,-5,09011
+1304280,2.3,41.53,-72.14,104,United States,Connecticut,New London,-5,09011
+1305544,2.0,42.69,-72.1,303,United States,Massachusetts,Worcester,-5,25027
+1305551,3.0,42.41,-72.1,273,United States,Massachusetts,Worcester,-5,25027
+1305552,1.5,42.37,-72.1,217,United States,Massachusetts,Worcester,-5,25027
+1305555,2.0,42.25,-72.1,223,United States,Massachusetts,Worcester,-5,25027
+1305556,3.4,42.21,-72.1,212,United States,Massachusetts,Worcester,-5,25027
+1305567,1.0,41.77,-72.1,178,United States,Connecticut,Windham,-5,09015
+1305572,3.5,41.57,-72.1,81,United States,Connecticut,New London,-5,09011
+1306838,3.1,42.69,-72.06,293,United States,Massachusetts,Worcester,-5,25027
+1306840,10.0,42.61,-72.06,289,United States,Massachusetts,Worcester,-5,25027
+1306842,3.0,42.53,-72.06,338,United States,Massachusetts,Worcester,-5,25027
+1306843,2.0,42.49,-72.06,307,United States,Massachusetts,Worcester,-5,25027
+1306844,5.0,42.45,-72.06,279,United States,Massachusetts,Worcester,-5,25027
+1306848,3.0,42.29,-72.06,278,United States,Massachusetts,Worcester,-5,25027
+1306849,12.0,42.25,-72.06,225,United States,Massachusetts,Worcester,-5,25027
+1306854,1.0,42.05,-72.06,219,United States,Massachusetts,Worcester,-5,25027
+1306861,4.0,41.77,-72.06,193,United States,Connecticut,Windham,-5,09015
+1306865,20.0,41.61,-72.06,74,United States,Connecticut,New London,-5,09011
+1306870,1.0,41.41,-72.06,59,United States,Connecticut,New London,-5,09011
+1306871,3.5,41.37,-72.06,48,United States,Connecticut,New London,-5,09011
+1308137,7.5,42.61,-72.02,305,United States,Massachusetts,Worcester,-5,25027
+1308138,2.0,42.57,-72.02,321,United States,Massachusetts,Worcester,-5,25027
+1308142,4.7,42.41,-72.02,248,United States,Massachusetts,Worcester,-5,25027
+1308145,15.7,42.29,-72.02,229,United States,Massachusetts,Worcester,-5,25027
+1308146,12.0,42.25,-72.02,210,United States,Massachusetts,Worcester,-5,25027
+1308147,5.0,42.21,-72.02,225,United States,Massachusetts,Worcester,-5,25027
+1308148,4.5,42.17,-72.02,241,United States,Massachusetts,Worcester,-5,25027
+1308149,2.0,42.13,-72.02,232,United States,Massachusetts,Worcester,-5,25027
+1308150,21.1,42.09,-72.02,195,United States,Massachusetts,Worcester,-5,25027
+1308151,2.0,42.05,-72.02,180,United States,Massachusetts,Worcester,-5,25027
+1309389,2.2,44.45,-71.98,339,United States,Vermont,Caledonia,-5,50005
+1309434,1.9,42.65,-71.98,334,United States,Massachusetts,Worcester,-5,25027
+1309439,2.0,42.45,-71.98,298,United States,Massachusetts,Worcester,-5,25027
+1309442,6.0,42.33,-71.98,319,United States,Massachusetts,Worcester,-5,25027
+1309444,4.0,42.25,-71.98,297,United States,Massachusetts,Worcester,-5,25027
+1309445,2.0,42.21,-71.98,288,United States,Massachusetts,Worcester,-5,25027
+1309446,4.0,42.17,-71.98,275,United States,Massachusetts,Worcester,-5,25027
+1309447,6.4,42.13,-71.98,258,United States,Massachusetts,Worcester,-5,25027
+1309448,3.0,42.09,-71.98,227,United States,Massachusetts,Worcester,-5,25027
+1309449,6.0,42.05,-71.98,208,United States,Massachusetts,Worcester,-5,25027
+1310733,2.9,42.61,-71.94,305,United States,Massachusetts,Worcester,-5,25027
+1310734,5.0,42.57,-71.94,342,United States,Massachusetts,Worcester,-5,25027
+1310742,1.0,42.25,-71.94,291,United States,Massachusetts,Worcester,-5,25027
+1310745,2.0,42.13,-71.94,206,United States,Massachusetts,Worcester,-5,25027
+1310747,1.9,42.05,-71.94,196,United States,Massachusetts,Worcester,-5,25027
+1310755,49.4,41.73,-71.94,64,United States,Connecticut,Windham,-5,09015
+1312035,1.5,42.57,-71.9,286,United States,Massachusetts,Worcester,-5,25027
+1312043,2.6,42.25,-71.9,269,United States,Massachusetts,Worcester,-5,25027
+1312044,3.9,42.21,-71.9,245,United States,Massachusetts,Worcester,-5,25027
+1312051,1.7,41.93,-71.9,111,United States,Connecticut,Windham,-5,09015
+1312053,20.0,41.85,-71.9,89,United States,Connecticut,Windham,-5,09015
+1312057,2.0,41.69,-71.9,95,United States,Connecticut,Windham,-5,09015
+1312060,3.0,41.57,-71.9,74,United States,Connecticut,New London,-5,09011
+1313337,4.7,42.61,-71.86,271,United States,Massachusetts,Worcester,-5,25027
+1313339,3.0,42.53,-71.86,290,United States,Massachusetts,Worcester,-5,25027
+1313347,18.7,42.21,-71.86,193,United States,Massachusetts,Worcester,-5,25027
+1313348,11.9,42.17,-71.86,208,United States,Massachusetts,Worcester,-5,25027
+1313349,7.7,42.13,-71.86,180,United States,Massachusetts,Worcester,-5,25027
+1313352,1.0,42.01,-71.86,159,United States,Connecticut,Windham,-5,09015
+1314646,1.8,42.69,-71.82,305,United States,Massachusetts,Middlesex,-5,25017
+1314651,1.5,42.49,-71.82,241,United States,Massachusetts,Worcester,-5,25027
+1314661,1.0,42.09,-71.82,232,United States,Massachusetts,Worcester,-5,25027
+1314678,21.5,41.41,-71.82,45,United States,Rhode Island,Washington,-5,44009
+1315969,1.8,42.65,-71.78,213,United States,Massachusetts,Middlesex,-5,25017
+1315970,9.0,42.61,-71.78,167,United States,Massachusetts,Worcester,-5,25027
+1315971,1.0,42.57,-71.78,168,United States,Massachusetts,Worcester,-5,25027
+1315977,1.5,42.33,-71.78,190,United States,Massachusetts,Worcester,-5,25027
+1315980,6.5,42.21,-71.78,155,United States,Massachusetts,Worcester,-5,25027
+1315981,8.0,42.17,-71.78,187,United States,Massachusetts,Worcester,-5,25027
+1315985,5.0,42.01,-71.78,202,United States,Massachusetts,Worcester,-5,25027
+1315990,2.0,41.81,-71.78,205,United States,Rhode Island,Providence,-5,44007
+1315999,13.1,41.45,-71.78,61,United States,Rhode Island,Washington,-5,44009
+1317291,2.5,42.61,-71.74,171,United States,Massachusetts,Worcester,-5,25027
+1317292,3.0,42.57,-71.74,139,United States,Massachusetts,Worcester,-5,25027
+1317294,2.5,42.49,-71.74,154,United States,Massachusetts,Worcester,-5,25027
+1317295,3.1,42.45,-71.74,172,United States,Massachusetts,Worcester,-5,25027
+1317305,2.0,42.05,-71.74,191,United States,Massachusetts,Worcester,-5,25027
+1317314,3.0,41.69,-71.74,147,United States,Rhode Island,Kent,-5,44003
+1317321,13.9,41.41,-71.74,45,United States,Rhode Island,Washington,-5,44009
+1317322,4.0,41.37,-71.74,39,United States,Rhode Island,Washington,-5,44009
+1318567,2.1,44.41,-71.7,325,United States,New Hampshire,Coos,-5,33007
+1318615,6.0,42.49,-71.7,113,United States,Massachusetts,Worcester,-5,25027
+1318621,6.5,42.25,-71.7,122,United States,Massachusetts,Worcester,-5,25027
+1318625,8.9,42.09,-71.7,142,United States,Massachusetts,Worcester,-5,25027
+1318631,1.2,41.85,-71.7,165,United States,Rhode Island,Providence,-5,44007
+1318636,3.7,41.65,-71.7,140,United States,Rhode Island,Kent,-5,44003
+1318639,3.3,41.53,-71.7,60,United States,Rhode Island,Washington,-5,44009
+1318641,4.0,41.45,-71.7,38,United States,Rhode Island,Washington,-5,44009
+1319934,15.1,42.53,-71.66,95,United States,Massachusetts,Middlesex,-5,25017
+1319936,4.9,42.45,-71.66,96,United States,Massachusetts,Worcester,-5,25027
+1319937,7.0,42.41,-71.66,144,United States,Massachusetts,Worcester,-5,25027
+1319941,2.0,42.25,-71.66,149,United States,Massachusetts,Worcester,-5,25027
+1319942,5.5,42.21,-71.66,148,United States,Massachusetts,Worcester,-5,25027
+1319943,1.9,42.17,-71.66,126,United States,Massachusetts,Worcester,-5,25027
+1319944,10.0,42.13,-71.66,113,United States,Massachusetts,Worcester,-5,25027
+1319948,3.3,41.97,-71.66,125,United States,Rhode Island,Providence,-5,44007
+1319949,2.5,41.93,-71.66,152,United States,Rhode Island,Providence,-5,44007
+1319957,24.0,41.61,-71.66,149,United States,Rhode Island,Kent,-5,44003
+1321251,7.5,42.57,-71.62,80,United States,Massachusetts,Middlesex,-5,25017
+1321259,1.8,42.25,-71.62,148,United States,Massachusetts,Worcester,-5,25027
+1321262,10.0,42.13,-71.62,105,United States,Massachusetts,Worcester,-5,25027
+1321264,1.8,42.05,-71.62,95,United States,Massachusetts,Worcester,-5,25027
+1321265,1.0,42.01,-71.62,92,United States,Rhode Island,Providence,-5,44007
+1321278,4.5,41.49,-71.62,55,United States,Rhode Island,Washington,-5,44009
+1322565,4.7,42.53,-71.58,106,United States,Massachusetts,Worcester,-5,25027
+1322576,1.9,42.09,-71.58,133,United States,Massachusetts,Worcester,-5,25027
+1322578,5.0,42.01,-71.58,101,United States,Rhode Island,Providence,-5,44007
+1322579,15.7,41.97,-71.58,116,United States,Rhode Island,Providence,-5,44007
+1322582,1.8,41.85,-71.58,112,United States,Rhode Island,Providence,-5,44007
+1322583,5.0,41.81,-71.58,126,United States,Rhode Island,Providence,-5,44007
+1322588,11.399999999999999,41.61,-71.58,112,United States,Rhode Island,Kent,-5,44003
+1323881,4.0,42.49,-71.54,106,United States,Massachusetts,Middlesex,-5,25017
+1323883,5.0,42.41,-71.54,79,United States,Massachusetts,Middlesex,-5,25017
+1323888,2.0,42.21,-71.54,141,United States,Massachusetts,Middlesex,-5,25017
+1323891,3.0,42.09,-71.54,94,United States,Massachusetts,Worcester,-5,25027
+1323893,4.2,42.01,-71.54,80,United States,Rhode Island,Providence,-5,44007
+1323894,9.6,41.97,-71.54,113,United States,Rhode Island,Providence,-5,44007
+1323895,2.4,41.93,-71.54,101,United States,Rhode Island,Providence,-5,44007
+1323898,6.3,41.81,-71.54,122,United States,Rhode Island,Providence,-5,44007
+1323900,26.2,41.73,-71.54,95,United States,Rhode Island,Providence,-5,44007
+1323906,3.1,41.49,-71.54,55,United States,Rhode Island,Washington,-5,44009
+1325191,2.4,42.81,-71.5,70,United States,New Hampshire,Hillsborough,-5,33011
+1325195,4.5,42.65,-71.5,70,United States,Massachusetts,Middlesex,-5,25017
+1325197,3.8,42.57,-71.5,81,United States,Massachusetts,Middlesex,-5,25017
+1325200,2.0,42.45,-71.5,89,United States,Massachusetts,Middlesex,-5,25017
+1325201,1.3,42.41,-71.5,72,United States,Massachusetts,Middlesex,-5,25017
+1325205,2.3,42.25,-71.5,111,United States,Massachusetts,Middlesex,-5,25017
+1325209,8.0,42.09,-71.5,81,United States,Massachusetts,Worcester,-5,25027
+1325212,28.799999999999997,41.97,-71.5,111,United States,Rhode Island,Providence,-5,44007
+1325213,3.0,41.93,-71.5,122,United States,Rhode Island,Providence,-5,44007
+1325216,4.3,41.81,-71.5,68,United States,Rhode Island,Providence,-5,44007
+1325220,5.0,41.65,-71.5,63,United States,Rhode Island,Kent,-5,44003
+1325224,3.8,41.49,-71.5,59,United States,Rhode Island,Washington,-5,44009
+1326506,5.0,42.69,-71.46,82,United States,Massachusetts,Middlesex,-5,25017
+1326507,2.6,42.65,-71.46,77,United States,Massachusetts,Middlesex,-5,25017
+1326519,3.3,42.17,-71.46,89,United States,Massachusetts,Middlesex,-5,25017
+1326521,2.9,42.09,-71.46,80,United States,Massachusetts,Norfolk,-5,25021
+1326527,2.0,41.85,-71.46,52,United States,Rhode Island,Providence,-5,44007
+1326530,7.800000000000001,41.73,-71.46,30,United States,Rhode Island,Kent,-5,44003
+1326533,2.0,41.61,-71.46,25,United States,Rhode Island,Washington,-5,44009
+1326535,1.9,41.53,-71.46,39,United States,Rhode Island,Washington,-5,44009
+1327820,5.6,42.65,-71.42,56,United States,Massachusetts,Middlesex,-5,25017
+1327824,1.5,42.49,-71.42,71,United States,Massachusetts,Middlesex,-5,25017
+1327825,4.5,42.45,-71.42,60,United States,Massachusetts,Middlesex,-5,25017
+1327826,1.0,42.41,-71.42,69,United States,Massachusetts,Middlesex,-5,25017
+1327829,1.0,42.29,-71.42,59,United States,Massachusetts,Middlesex,-5,25017
+1327830,2.4,42.25,-71.42,74,United States,Massachusetts,Middlesex,-5,25017
+1327831,1.5,42.21,-71.42,77,United States,Massachusetts,Middlesex,-5,25017
+1327834,2.0,42.09,-71.42,83,United States,Massachusetts,Norfolk,-5,25021
+1327841,1.3,41.81,-71.42,28,United States,Rhode Island,Providence,-5,44007
+1329139,1.3,42.37,-71.38,58,United States,Massachusetts,Middlesex,-5,25017
+1329141,3.5,42.29,-71.38,56,United States,Massachusetts,Middlesex,-5,25017
+1329147,7.0,42.05,-71.38,109,United States,Massachusetts,Norfolk,-5,25021
+1329152,2.0,41.85,-71.38,35,nan,nan,nan,-5,
+1330449,1.3,42.61,-71.34,45,United States,Massachusetts,Middlesex,-5,25017
+1330453,1.5,42.45,-71.34,59,United States,Massachusetts,Middlesex,-5,25017
+1330461,1.2,42.13,-71.34,66,United States,Massachusetts,Norfolk,-5,25021
+1330464,5.0,42.01,-71.34,87,United States,Massachusetts,Norfolk,-5,25021
+1330470,3.0,41.77,-71.34,15,United States,Rhode Island,Providence,-5,44007
+1331768,1.8,42.37,-71.3,56,United States,Massachusetts,Middlesex,-5,25017
+1331776,4.9,42.05,-71.3,90,United States,Massachusetts,Norfolk,-5,25021
+1331780,5.0,41.89,-71.3,52,United States,Massachusetts,Bristol,-5,25005
+1333079,5.0,42.61,-71.26,44,United States,Massachusetts,Middlesex,-5,25017
+1333080,7.4,42.57,-71.26,59,United States,Massachusetts,Middlesex,-5,25017
+1333083,1.6,42.45,-71.26,67,United States,Massachusetts,Middlesex,-5,25017
+1333085,1.7,42.37,-71.26,51,United States,Massachusetts,Middlesex,-5,25017
+1333087,3.0,42.29,-71.26,52,United States,Massachusetts,Norfolk,-5,25021
+1333089,1.0,42.21,-71.26,80,United States,Massachusetts,Norfolk,-5,25021
+1333091,4.4,42.13,-71.26,64,United States,Massachusetts,Norfolk,-5,25021
+1333092,3.5,42.09,-71.26,86,United States,Massachusetts,Norfolk,-5,25021
+1333093,4.0,42.05,-71.26,88,United States,Massachusetts,Norfolk,-5,25021
+1333097,2.0,41.89,-71.26,45,United States,Massachusetts,Bristol,-5,25005
+1333104,5.0,41.61,-71.26,31,United States,Rhode Island,Newport,-5,44005
+1333105,7.5,41.57,-71.26,52,United States,Rhode Island,Newport,-5,44005
+1334412,1.5,42.01,-71.22,53,United States,Massachusetts,Bristol,-5,25005
+1334413,3.3,41.97,-71.22,41,United States,Massachusetts,Bristol,-5,25005
+1334417,1.6,41.81,-71.22,36,United States,Massachusetts,Bristol,-5,25005
+1334419,3.8,41.73,-71.22,16,United States,Massachusetts,Bristol,-5,25005
+1335705,2.0,42.81,-71.18,67,United States,New Hampshire,Rockingham,-5,33015
+1335707,1.1,42.73,-71.18,49,United States,Massachusetts,Essex,-5,25009
+1335710,7.3999999999999995,42.61,-71.18,35,United States,Massachusetts,Middlesex,-5,25017
+1335712,2.0,42.53,-71.18,47,United States,Massachusetts,Middlesex,-5,25017
+1335728,2.5,41.89,-71.18,46,United States,Massachusetts,Bristol,-5,25005
+1335730,4.8,41.81,-71.18,36,United States,Massachusetts,Bristol,-5,25005
+1335736,2.4,41.57,-71.18,26,United States,Rhode Island,Newport,-5,44005
+1337025,1.6,42.57,-71.14,31,United States,Massachusetts,Middlesex,-5,25017
+1337026,1.3,42.53,-71.14,31,United States,Massachusetts,Middlesex,-5,25017
+1337033,3.0,42.25,-71.14,33,United States,Massachusetts,Suffolk,-5,25025
+1337036,5.0,42.13,-71.14,60,United States,Massachusetts,Norfolk,-5,25021
+1337038,3.2,42.05,-71.14,73,United States,Massachusetts,Bristol,-5,25005
+1337040,1.5,41.97,-71.14,29,United States,Massachusetts,Bristol,-5,25005
+1337044,5.9,41.81,-71.14,32,United States,Massachusetts,Bristol,-5,25005
+1338328,3.0,42.81,-71.1,36,United States,Massachusetts,Essex,-5,25009
+1338329,6.0,42.77,-71.1,31,United States,Massachusetts,Essex,-5,25009
+1338347,2.0,42.05,-71.1,58,United States,Massachusetts,Bristol,-5,25005
+1338348,1.6,42.01,-71.1,43,United States,Massachusetts,Bristol,-5,25005
+1338352,3.0,41.85,-71.1,17,United States,Massachusetts,Bristol,-5,25005
+1338354,2.0,41.77,-71.1,19,United States,Massachusetts,Bristol,-5,25005
+1338356,11.5,41.69,-71.1,44,United States,Massachusetts,Bristol,-5,25005
+1338359,5.0,41.57,-71.1,34,United States,Massachusetts,Bristol,-5,25005
+1339635,2.8,42.77,-71.06,32,United States,Massachusetts,Essex,-5,25009
+1339647,1.0,42.29,-71.06,24,United States,Massachusetts,Suffolk,-5,25025
+1339650,3.8,42.17,-71.06,69,United States,Massachusetts,Norfolk,-5,25021
+1339651,2.2,42.13,-71.06,80,United States,Massachusetts,Norfolk,-5,25021
+1339654,3.8,42.01,-71.06,34,United States,Massachusetts,Bristol,-5,25005
+1339656,2.3,41.93,-71.06,20,United States,Massachusetts,Bristol,-5,25005
+1339658,2.2,41.85,-71.06,27,United States,Massachusetts,Bristol,-5,25005
+1339659,3.0,41.81,-71.06,26,United States,Massachusetts,Bristol,-5,25005
+1339663,1.0,41.65,-71.06,38,United States,Massachusetts,Bristol,-5,25005
+1339664,2.5,41.61,-71.06,26,United States,Massachusetts,Bristol,-5,25005
+1340940,3.2,42.77,-71.02,37,United States,Massachusetts,Essex,-5,25009
+1340951,0.7,42.33,-71.02,3,nan,nan,nan,-5,
+1340952,1.1,42.29,-71.02,5,United States,Massachusetts,Norfolk,-5,25021
+1340959,1.7,42.01,-71.02,29,United States,Massachusetts,Plymouth,-5,25023
+1340963,3.0,41.85,-71.02,34,United States,Massachusetts,Bristol,-5,25005
+1340967,2.0,41.69,-71.02,41,United States,Massachusetts,Bristol,-5,25005
+1340968,4.3,41.65,-71.02,35,United States,Massachusetts,Bristol,-5,25005
+1340969,4.6,41.61,-71.02,26,United States,Massachusetts,Bristol,-5,25005
+1342244,1.5,42.85,-70.98,38,United States,Massachusetts,Essex,-5,25009
+1342245,4.5,42.81,-70.98,30,United States,Massachusetts,Essex,-5,25009
+1342251,5.0,42.57,-70.98,31,United States,Massachusetts,Essex,-5,25009
+1342254,2.1,42.45,-70.98,8,United States,Massachusetts,Essex,-5,25009
+1342256,0.1,42.37,-70.98,4,United States,Massachusetts,Suffolk,-5,25025
+1342260,1.0,42.21,-70.98,38,United States,Massachusetts,Norfolk,-5,25021
+1342264,6.0,42.05,-70.98,37,United States,Massachusetts,Plymouth,-5,25023
+1342266,2.3,41.97,-70.98,24,United States,Massachusetts,Plymouth,-5,25023
+1342271,10.9,41.77,-70.98,31,United States,Massachusetts,Bristol,-5,25005
+1342272,6.3,41.73,-70.98,35,United States,Massachusetts,Bristol,-5,25005
+1342273,7.3,41.69,-70.98,36,United States,Massachusetts,Bristol,-5,25005
+1342274,1.0,41.65,-70.98,33,United States,Massachusetts,Bristol,-5,25005
+1342276,1.1,41.57,-70.98,8,United States,Massachusetts,Bristol,-5,25005
+1343547,3.3,42.85,-70.94,29,United States,Massachusetts,Essex,-5,25009
+1343567,2.0,42.05,-70.94,34,United States,Massachusetts,Plymouth,-5,25023
+1343572,2.7,41.85,-70.94,24,United States,Massachusetts,Plymouth,-5,25023
+1343577,1.5,41.65,-70.94,19,United States,Massachusetts,Bristol,-5,25005
+1344830,3.5,43.53,-70.9,192,United States,Maine,York,-5,23031
+1344847,4.8,42.85,-70.9,19,United States,Massachusetts,Essex,-5,25009
+1344849,2.0,42.77,-70.9,15,United States,Massachusetts,Essex,-5,25009
+1344854,2.0,42.57,-70.9,19,United States,Massachusetts,Essex,-5,25009
+1344866,2.0,42.09,-70.9,36,United States,Massachusetts,Plymouth,-5,25023
+1344871,1.0,41.89,-70.9,33,United States,Massachusetts,Plymouth,-5,25023
+1344874,3.5,41.77,-70.9,30,United States,Massachusetts,Plymouth,-5,25023
+1344875,1.9,41.73,-70.9,27,United States,Massachusetts,Bristol,-5,25005
+1346141,2.5,42.01,-70.86,24,United States,Massachusetts,Plymouth,-5,25023
+1346142,1.7,41.97,-70.86,17,United States,Massachusetts,Plymouth,-5,25023
+1346150,4.5,41.65,-70.86,5,United States,Massachusetts,Bristol,-5,25005
+1347411,2.4,42.05,-70.82,29,United States,Massachusetts,Plymouth,-5,25023
+1347414,6.5,41.93,-70.82,36,United States,Massachusetts,Plymouth,-5,25023
+1347415,4.0,41.89,-70.82,39,United States,Massachusetts,Plymouth,-5,25023
+1347419,2.7,41.73,-70.82,17,United States,Massachusetts,Plymouth,-5,25023
+1347420,4.8,41.69,-70.82,19,United States,Massachusetts,Plymouth,-5,25023
+1348646,49.4,43.45,-70.78,122,United States,Maine,York,-5,23031
+1348683,9.0,41.97,-70.78,37,United States,Massachusetts,Plymouth,-5,25023
+1348684,4.0,41.93,-70.78,41,United States,Massachusetts,Plymouth,-5,25023
+1348688,3.9,41.77,-70.78,23,United States,Massachusetts,Plymouth,-5,25023
+1349906,5.0,43.81,-70.74,128,United States,Maine,Cumberland,-5,23005
+1349947,2.5,42.17,-70.74,21,United States,Massachusetts,Plymouth,-5,25023
+1349952,3.5,41.97,-70.74,52,United States,Massachusetts,Plymouth,-5,25023
+1349955,1.5,41.85,-70.74,32,United States,Massachusetts,Plymouth,-5,25023
+1349956,32.3,41.81,-70.74,28,United States,Massachusetts,Plymouth,-5,25023
+1349957,6.5,41.77,-70.74,22,United States,Massachusetts,Plymouth,-5,25023
+1351220,3.0,42.13,-70.7,9,United States,Massachusetts,Plymouth,-5,25023
+1351221,1.9,42.09,-70.7,11,United States,Massachusetts,Plymouth,-5,25023
+1351225,1.1,41.93,-70.7,45,United States,Massachusetts,Plymouth,-5,25023
+1351226,1.0,41.89,-70.7,54,United States,Massachusetts,Plymouth,-5,25023
+1351228,7.0,41.81,-70.7,31,United States,Massachusetts,Plymouth,-5,25023
+1351229,8.0,41.77,-70.7,12,United States,Massachusetts,Plymouth,-5,25023
+1352499,4.3,41.93,-70.66,41,United States,Massachusetts,Plymouth,-5,25023
+1352503,2.0,41.77,-70.66,17,United States,Massachusetts,Plymouth,-5,25023
+1353777,4.0,41.81,-70.62,26,United States,Massachusetts,Plymouth,-5,25023
+1353782,5.0,41.61,-70.62,27,United States,Massachusetts,Barnstable,-5,25001
+1353786,1.1,41.45,-70.62,13,United States,Massachusetts,Dukes,-5,25007
+1354998,2.0,43.97,-70.58,122,United States,Maine,Cumberland,-5,23005
+1355057,3.0,41.61,-70.58,16,United States,Massachusetts,Barnstable,-5,25001
+1356326,4.5,41.85,-70.54,21,United States,Massachusetts,Plymouth,-5,25023
+1356327,2.5,41.81,-70.54,21,United States,Massachusetts,Barnstable,-5,25001
+1356328,1.2,41.77,-70.54,31,United States,Massachusetts,Barnstable,-5,25001
+1356331,3.5,41.65,-70.54,28,United States,Massachusetts,Barnstable,-5,25001
+1357615,4.2,41.69,-70.5,52,United States,Massachusetts,Barnstable,-5,25001
+1357623,2.0,41.37,-70.5,3,United States,Massachusetts,Dukes,-5,25007
+1358849,9.2,44.17,-70.46,141,United States,Maine,Oxford,-5,23017
+1358911,1.5,41.61,-70.46,10,United States,Massachusetts,Barnstable,-5,25001
+1361531,4.0,41.65,-70.38,9,United States,Massachusetts,Barnstable,-5,25001
+1364154,4.9,44.05,-70.3,80,United States,Maine,Androscoggin,-5,23001
+1368169,3.3,44.49,-70.18,138,United States,Maine,Franklin,-5,23007
+1368177,4.6,44.17,-70.18,100,United States,Maine,Androscoggin,-5,23001
+1369525,2.0,44.05,-70.14,79,United States,Maine,Androscoggin,-5,23001
+1369561,5.0,41.69,-70.14,17,United States,Massachusetts,Barnstable,-5,25001
+1370853,77.0,44.65,-70.1,156,United States,Maine,Franklin,-5,23007
+1370900,1.0,41.73,-70.1,17,United States,Massachusetts,Barnstable,-5,25001
+1370901,4.0,41.69,-70.1,17,United States,Massachusetts,Barnstable,-5,25001
+1373544,5.0,44.21,-70.02,82,United States,Maine,Kennebec,-5,23011
+1373580,1.5,41.69,-70.02,21,United States,Massachusetts,Barnstable,-5,25001
+1376227,4.9,43.89,-69.94,19,United States,Maine,Cumberland,-5,23005
+1380202,4.1,44.81,-69.82,152,United States,Maine,Somerset,-5,23025
+1381532,5.0,44.73,-69.78,83,United States,Maine,Somerset,-5,23025
+1381541,2.5,44.37,-69.78,87,United States,Maine,Kennebec,-5,23011
+1382854,5.0,44.81,-69.74,85,United States,Maine,Somerset,-5,23025
+1382866,7.2,44.33,-69.74,64,United States,Maine,Kennebec,-5,23011
+1382868,5.0,44.25,-69.74,75,United States,Maine,Kennebec,-5,23011
+1384172,4.6,44.53,-69.7,61,United States,Maine,Kennebec,-5,23011
+1385466,1.5,44.57,-69.66,70,United States,Maine,Kennebec,-5,23011
+1386745,4.3,44.61,-69.62,78,United States,Maine,Somerset,-5,23025
+1388018,5.0,44.65,-69.58,60,United States,Maine,Kennebec,-5,23011
+1388020,7.0,44.57,-69.58,43,United States,Maine,Kennebec,-5,23011
+1389278,4.9,44.97,-69.54,129,United States,Maine,Somerset,-5,23025
+1391808,4.0,44.85,-69.46,121,United States,Maine,Somerset,-5,23025
+1391809,9.9,44.81,-69.46,118,United States,Maine,Somerset,-5,23025
+1395597,5.0,44.61,-69.34,59,United States,Maine,Waldo,-5,23027
+1396855,5.0,44.85,-69.3,81,United States,Maine,Somerset,-5,23025
+1401928,3.5,44.17,-69.14,76,United States,Maine,Knox,-5,23013
+1405690,4.5,45.25,-69.02,113,United States,Maine,Piscataquis,-5,23021
+1405696,5.0,45.01,-69.02,89,United States,Maine,Penobscot,-5,23019
+1406949,20.0,45.25,-68.98,99,United States,Maine,Piscataquis,-5,23021
+1425639,7.0,44.53,-68.38,55,United States,Maine,Hancock,-5,23009
+1426871,7.0,44.53,-68.34,20,United States,Maine,Hancock,-5,23009

@@ -1,0 +1,13 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code,ba_code,ba_number
+732731,100.0,42.28762,-91.575,301,0,United States,Iowa,Linn,-6.0,1,19113,MISO_0035,0035
+769579,1.3,41.8385,-90.225,203,0,United States,Iowa,Clinton,-6.0,1,19045,MISO_0035,0035
+776390,5.0,41.75429,-92.72813,311,0,United States,Iowa,Poweshiek,-6.0,1,19157,MISO_0035,0035
+806348,24.0,41.38938,-91.09688,166,0,United States,Iowa,Muscatine,-6.0,1,19139,MISO_0035,0035
+831531,1.4,41.08061,-94.3875,378,0,United States,Iowa,Union,-6.0,1,19175,MISO_0035,0035
+907495,250.0,40.15429,-92.5875,297,0,United States,Missouri,Adair,-6.0,1,29001,MISO_0035,0035
+971933,60.0,39.36833,-91.51875,230,0,United States,Missouri,Ralls,-6.0,1,29173,MISO_0035,0035
+990321,50.0,39.14377,-91.85625,241,0,United States,Missouri,Audrain,-6.0,1,29007,MISO_0035,0035
+999557,167.2,39.03149,-90.84375,220,0,United States,Missouri,Lincoln,-6.0,1,29113,MISO_0035,0035
+1006418,250.0,38.94728,-91.94063,253,0,United States,Missouri,Callaway,-6.0,1,29027,MISO_0035,0035
+1070822,200.0,38.16132,-91.828125,259,0,United States,Missouri,Maries,-6.0,1,29125,MISO_0035,0035
+1162899,100.0,37.038513,-89.6625,97,0,United States,Missouri,Scott,-6.0,1,29201,MISO_0035,0035

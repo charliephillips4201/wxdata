@@ -1,0 +1,50 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code
+257943,128.0,44.06,-102.825,900,0,United States,South Dakota,Pennington,-7.0,1,46103
+324350,8.5,42.02,-97.475,469,0,United States,Nebraska,Madison,-6.0,1,31119
+333156,3.1,41.74,-112.175,1323,0,United States,Utah,Box Elder,-7.0,1,49003
+350059,3.4,41.22,-112.025,1309,0,United States,Utah,Weber,-7.0,1,49057
+353960,1.3,41.1,-111.975,1457,0,United States,Utah,Davis,-7.0,1,49011
+356704,150.0,41.02,-104.775,1896,0,United States,Wyoming,Laramie,-7.0,1,56021
+363174,1.0,40.82,-106.275,2414,0,United States,Colorado,Jackson,-7.0,1,08057
+368437,1.5,40.66,-103.125,1193,0,United States,Colorado,Logan,-7.0,1,08075
+369735,7.5,40.62,-103.225,1202,0,United States,Colorado,Logan,-7.0,1,08075
+369736,2.0,40.62,-103.175,1211,0,United States,Colorado,Logan,-7.0,1,08075
+371002,7.1,40.58,-104.875,1518,0,United States,Colorado,Weld,-7.0,1,08123
+373597,1.5,40.5,-105.125,1603,0,United States,Colorado,Larimer,-7.0,1,08069
+376202,4.0,40.42,-104.875,1526,0,United States,Colorado,Weld,-7.0,1,08123
+377508,4.5,40.38,-104.575,1420,0,United States,Colorado,Weld,-7.0,1,08123
+378804,3.9,40.34,-104.775,1429,0,United States,Colorado,Weld,-7.0,1,08123
+380101,5.0,40.3,-104.925,1515,0,United States,Colorado,Weld,-7.0,1,08123
+380104,1.5,40.3,-104.775,1444,0,United States,Colorado,Weld,-7.0,1,08123
+381403,4.0,40.26,-104.825,1454,0,United States,Colorado,Weld,-7.0,1,08123
+381404,2.0,40.26,-104.775,1459,0,United States,Colorado,Weld,-7.0,1,08123
+381426,5.0,40.26,-103.675,1294,0,United States,Colorado,Morgan,-7.0,1,08087
+382699,7.8,40.22,-105.025,1523,0,United States,Colorado,Weld,-7.0,1,08123
+382704,2.0,40.22,-104.775,1493,0,United States,Colorado,Weld,-7.0,1,08123
+386611,6.0,40.1,-104.425,1466,0,United States,Colorado,Weld,-7.0,1,08123
+390501,1.8,39.98,-104.925,1554,0,United States,Colorado,Adams,-7.0,1,08001
+391730,4.0,39.94,-108.475,2103,0,United States,Colorado,Rio Blanco,-7.0,1,08103
+391783,1.0,39.94,-105.825,2711,0,United States,Colorado,Grand,-7.0,1,08049
+398304,5.0,39.74,-104.775,1664,0,United States,Colorado,Arapahoe,-7.0,1,08005
+402208,1.5,39.62,-104.575,1808,0,United States,Colorado,Arapahoe,-7.0,1,08005
+404743,2.0,39.54,-107.825,1676,0,United States,Colorado,Garfield,-7.0,1,08045
+408638,3.0,39.42,-108.075,1576,0,United States,Colorado,Garfield,-7.0,1,08045
+413862,5.0,39.26,-106.875,2341,0,United States,Colorado,Pitkin,-7.0,1,08097
+419031,2.0,39.1,-108.425,1431,0,United States,Colorado,Mesa,-7.0,1,08077
+423014,35.0,38.98,-104.275,2104,0,United States,Colorado,El Paso,-7.0,1,08041
+424303,5.5,38.94,-104.825,1942,0,United States,Colorado,El Paso,-7.0,1,08041
+429505,2.0,38.78,-104.725,1812,0,United States,Colorado,El Paso,-7.0,1,08041
+430804,2.0,38.74,-104.775,1764,0,United States,Colorado,El Paso,-7.0,1,08041
+434706,70.0,38.62,-104.675,1641,0,United States,Colorado,El Paso,-7.0,1,08041
+442340,5.0,38.38,-112.975,1534,0,United States,Utah,Beaver,-7.0,1,49001
+445108,1.0,38.3,-104.575,1462,0,United States,Colorado,Pueblo,-7.0,1,08101
+447537,2.0,38.22,-113.125,1534,0,United States,Utah,Beaver,-7.0,1,49001
+447725,2.0,38.22,-103.725,1309,0,United States,Colorado,Crowley,-7.0,1,08025
+449007,12.3,38.18,-104.625,1483,0,United States,Colorado,Pueblo,-7.0,1,08101
+455528,1.5,37.98,-103.575,1252,0,United States,Colorado,Otero,-7.0,1,08089
+474927,5.0,37.38,-108.625,1890,0,United States,Colorado,Montezuma,-7.0,1,08083
+474929,2.2,37.38,-108.525,1883,0,United States,Colorado,Montezuma,-7.0,1,08083
+474981,1.6,37.38,-105.925,2305,0,United States,Colorado,Alamosa,-7.0,1,08003
+477528,2.0,37.3,-108.575,1954,0,United States,Colorado,Montezuma,-7.0,1,08083
+482742,1.7,37.14,-107.875,1895,0,United States,Colorado,La Plata,-7.0,1,08067
+504907,30.6,36.46,-104.625,1831,0,United States,New Mexico,Colfax,-7.0,1,35007

@@ -1,0 +1,9 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+782775,3550.5,41.67008,-107.2125,2320,0,United States,Wyoming,Carbon,-7.0,1,56007
+1074357,108.0,38.10518,-121.78125,55,0,United States,California,Solano,-8.0,1,06095
+1101964,97.0,37.76834,-121.58437,58,0,United States,California,Alameda,-8.0,1,06001
+1104262,21.0,37.74027,-121.640625,232,0,United States,California,Alameda,-8.0,1,06001
+1104263,13.5,37.74027,-121.6125,159,0,United States,California,Alameda,-8.0,1,06001
+1159480,132.8,37.06658,-121.13438,159,0,United States,California,Merced,-8.0,1,06047
+1320580,15.5,35.10168,-118.32188,1315,0,United States,California,Kern,-8.0,1,06029
+1414939,29.4,33.95081,-116.6625,755,0,United States,California,Riverside,-8.0,1,06065

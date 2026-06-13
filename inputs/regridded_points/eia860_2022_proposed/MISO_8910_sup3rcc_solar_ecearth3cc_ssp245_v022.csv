@@ -1,0 +1,30 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code,ba_code,ba_number
+1254895,175.0,35.91571,-89.775,79,0,United States,Arkansas,Mississippi,-6.0,1,05093,MISO_8910,8910
+1275545,180.0,35.66308,-91.18125,74,0,United States,Arkansas,Jackson,-6.0,1,05067,MISO_8910,8910
+1277888,150.0,35.63501,-89.97188,73,0,United States,Arkansas,Mississippi,-6.0,1,05093,MISO_8910,8910
+1300876,180.0,35.35431,-90.30937,68,0,United States,Arkansas,Crittenden,-6.0,1,05035,MISO_8910,8910
+1307739,122.0,35.2701,-91.35,65,0,United States,Arkansas,Woodruff,-6.0,1,05147,MISO_8910,8910
+1316928,95.0,35.15782,-91.65938,68,0,United States,Arkansas,White,-6.0,1,05145,MISO_8910,8910
+1316976,180.0,35.15782,-90.30937,64,0,United States,Arkansas,Crittenden,-6.0,1,05035,MISO_8910,8910
+1333080,100.0,34.96133,-90.19688,64,0,United States,Mississippi,Desoto,-6.0,1,28033,MISO_8910,8910
+1374465,200.0,34.45607,-90.61875,54,0,United States,Arkansas,Phillips,-6.0,1,05107,MISO_8910,8910
+1452664,99.0,33.501682,-90.64687,38,0,United States,Mississippi,Sunflower,-6.0,1,28133,MISO_8910,8910
+1452683,100.0,33.501682,-90.1125,42,0,United States,Mississippi,Leflore,-6.0,1,28083,MISO_8910,8910
+1466420,75.0,33.33326,-91.88438,48,0,United States,Arkansas,Ashley,-6.0,1,05003,MISO_8910,8910
+1473328,109.2,33.24905,-91.65938,57,0,United States,Arkansas,Ashley,-6.0,1,05003,MISO_8910,8910
+1519314,49.0,32.68765,-92.05312,26,0,United States,Louisiana,Ouachita,-6.0,1,22073,MISO_8910,8910
+1528523,200.0,32.57537,-91.8,24,0,United States,Louisiana,Morehouse,-6.0,1,22067,MISO_8910,8910
+1530887,100.0,32.5473,-90.0,84,0,United States,Mississippi,Madison,-6.0,1,28089,MISO_8910,8910
+1530897,175.0,32.5473,-89.71875,102,0,United States,Mississippi,Scott,-6.0,1,28123,MISO_8910,8910
+1620605,96.0,31.452562,-89.49375,86,0,United States,Mississippi,Covington,-6.0,1,28031,MISO_8910,8910
+1671027,140.0,30.83502,-94.5,100,0,United States,Texas,Tyler,-6.0,1,48457,MISO_8910,8910
+1673381,125.0,30.80695,-92.98125,47,0,United States,Louisiana,Beauregard,-6.0,1,22011,MISO_8910,8910
+1684938,300.0,30.6666,-91.37813,12,0,United States,Louisiana,Pointe Coupee,-6.0,1,22077,MISO_8910,8910
+1689510,135.0,30.61046,-92.16563,19,0,United States,Louisiana,Saint Landry,-6.0,1,22097,MISO_8910,8910
+1705532,115.0,30.41397,-94.359375,31,0,United States,Texas,Hardin,-6.0,1,48199,MISO_8910,8910
+1707902,150.0,30.3859,-92.390625,13,0,United States,Louisiana,Acadia,-6.0,1,22001,MISO_8910,8910
+1714735,200.0,30.30169,-94.275,17,0,United States,Texas,Hardin,-6.0,1,48199,MISO_8910,8910
+1742461,170.0,29.96485,-90.73125,2,0,United States,Louisiana,Saint James,-6.0,1,22093,MISO_8910,8910
+1753800,1.9,29.8245,-95.25938,16,0,United States,Texas,Harris,-6.0,1,48201,MISO_8910,8910
+1765307,1.6,29.68415,-95.0625,7,0,United States,Texas,Harris,-6.0,1,48201,MISO_8910,8910
+1769907,2.3,29.62801,-95.0625,7,0,United States,Texas,Harris,-6.0,1,48201,MISO_8910,8910

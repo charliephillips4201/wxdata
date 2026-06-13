@@ -1,0 +1,10 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+301558,2.0,38.21,-113.1,1539,United States,Utah,Beaver,-7,49001
+304034,5.0,38.37,-112.98,1525,United States,Utah,Beaver,-7,49001
+396885,110.0,37.69,-108.74,2137,United States,Colorado,Dolores,-7,08033
+396891,140.0,37.45,-108.74,2051,United States,Colorado,Montezuma,-7,08083
+399511,5.0,37.37,-108.62,1900,United States,Colorado,Montezuma,-7,08083
+400387,2.0,37.29,-108.58,1885,United States,Colorado,Montezuma,-7,08083
+403850,2.0,39.09,-108.42,1450,United States,Colorado,Mesa,-7,08077
+486689,200.0,38.37,-104.9,1588,United States,Colorado,Pueblo,-7,08101
+487658,150.0,40.61,-104.86,1561,United States,Colorado,Weld,-7,08123

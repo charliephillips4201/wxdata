@@ -1,0 +1,38 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code
+503240,1.0,36.26895,-117.99,1143,0,United States,California,Inyo,-8.0,1,06027
+515107,255.0,35.91008,-114.975,809,0,United States,Nevada,Clark,-8.0,1,32003
+535689,56.0,35.28205,-118.035,708,0,United States,California,Kern,-8.0,1,06029
+535690,47.3,35.28205,-117.99,630,0,United States,California,Kern,-8.0,1,06029
+537160,8.5,35.23719,-118.215,1512,0,United States,California,Kern,-8.0,1,06029
+537164,143.8,35.23719,-118.035,674,0,United States,California,Kern,-8.0,1,06029
+537165,464.6,35.23719,-117.99,659,0,United States,California,Kern,-8.0,1,06029
+537166,105.0,35.23719,-117.945,677,0,United States,California,Kern,-8.0,1,06029
+538638,60.0,35.19233,-118.08,1092,0,United States,California,Kern,-8.0,1,06029
+538640,90.0,35.19233,-117.99,689,0,United States,California,Kern,-8.0,1,06029
+557816,3.0,34.609158,-117.945,809,0,United States,California,Los Angeles,-8.0,1,06037
+559302,6.8,34.564297,-117.45,910,0,United States,California,San Bernardino,-8.0,1,06071
+566655,2.0,34.34,-118.44,744,0,United States,California,Los Angeles,-8.0,1,06037
+568130,1.6,34.29514,-118.44,312,0,United States,California,Los Angeles,-8.0,1,06037
+569602,6.0,34.25028,-118.575,274,0,United States,California,Los Angeles,-8.0,1,06037
+569603,0.6000000000000001,34.25028,-118.53,267,0,United States,California,Los Angeles,-8.0,1,06037
+569604,4.4,34.25028,-118.485,270,0,United States,California,Los Angeles,-8.0,1,06037
+571077,1.9,34.20542,-118.575,245,0,United States,California,Los Angeles,-8.0,1,06037
+571079,5.7,34.20542,-118.485,235,0,United States,California,Los Angeles,-8.0,1,06037
+571080,1.3,34.20542,-118.44,236,0,United States,California,Los Angeles,-8.0,1,06037
+571081,1.9,34.20542,-118.395,232,0,United States,California,Los Angeles,-8.0,1,06037
+574024,3.0,34.1157,-118.71,351,0,United States,California,Los Angeles,-8.0,1,06037
+574035,1.0,34.1157,-118.215,192,0,United States,California,Los Angeles,-8.0,1,06037
+575507,1.6,34.070843,-118.35,128,0,United States,California,Los Angeles,-8.0,1,06037
+575510,2.4000000000000004,34.070843,-118.215,160,0,United States,California,Los Angeles,-8.0,1,06037
+575531,2.5,34.070843,-117.27,324,0,United States,California,San Bernardino,-8.0,1,06071
+576984,0.9,34.02598,-118.26,73,0,United States,California,Los Angeles,-8.0,1,06037
+576985,6.5,34.02598,-118.215,79,0,United States,California,Los Angeles,-8.0,1,06037
+577003,2.6,34.02598,-117.405,326,0,United States,California,San Bernardino,-8.0,1,06071
+578479,2.5,33.98112,-117.36,297,0,United States,California,Riverside,-8.0,1,06065
+582883,3.8,33.846542,-118.305,16,0,United States,California,Los Angeles,-8.0,1,06037
+584358,1.2,33.801685,-118.305,19,0,United States,California,Los Angeles,-8.0,1,06037
+584359,1.3,33.801685,-118.26,15,0,United States,California,Los Angeles,-8.0,1,06037
+584362,1.8,33.801685,-118.125,23,0,United States,California,Los Angeles,-8.0,1,06037
+585833,15.1,33.756824,-118.305,27,0,United States,California,Los Angeles,-8.0,1,06037
+587309,3.9000000000000004,33.711964,-118.26,6,1,United States,None,None,-8.0,1,
+587355,1.0,33.711964,-116.19,16,0,United States,California,Riverside,-8.0,1,06065

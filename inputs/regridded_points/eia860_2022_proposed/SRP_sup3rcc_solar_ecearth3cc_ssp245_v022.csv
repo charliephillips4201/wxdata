@@ -1,0 +1,4 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code
+1472585,260.0,33.24905,-112.55625,320,0,United States,Arizona,Maricopa,-7.0,1,04013
+1502523,88.0,32.88414,-111.4875,448,0,United States,Arizona,Pinal,-7.0,1,04021
+1504819,300.0,32.85607,-111.6,449,0,United States,Arizona,Pinal,-7.0,1,04021

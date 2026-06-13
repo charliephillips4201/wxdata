@@ -1,0 +1,24 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+212669,100.7,45.106262,-117.81,1045,0,United States,Oregon,Union,-8.0,1,41061
+234806,20.0,44.43337,-117.27,1137,0,United States,Oregon,Baker,-8.0,1,41001
+236279,10.0,44.388508,-117.36,1127,0,United States,Oregon,Baker,-8.0,1,41001
+236281,13.0,44.388508,-117.27,1140,0,United States,Oregon,Baker,-8.0,1,41001
+237755,10.0,44.34365,-117.315,890,0,United States,Oregon,Baker,-8.0,1,41001
+280571,88.0,43.042732,-115.47,965,0,United States,Idaho,Elmore,-7.0,1,16039
+280572,46.0,43.042732,-115.425,975,0,United States,Idaho,Elmore,-7.0,1,16039
+280573,23.0,43.042732,-115.38,1008,0,United States,Idaho,Elmore,-7.0,1,16039
+282046,23.0,42.99787,-115.47,935,0,United States,Idaho,Elmore,-7.0,1,16039
+282048,22.4,42.99787,-115.38,949,0,United States,Idaho,Elmore,-7.0,1,16039
+285006,16.8,42.908154,-115.02,876,0,United States,Idaho,Twin Falls,-7.0,1,16083
+286481,67.3,42.863293,-115.02,995,0,United States,Idaho,Twin Falls,-7.0,1,16083
+286482,12.0,42.863293,-114.975,1015,0,United States,Idaho,Twin Falls,-7.0,1,16083
+286483,10.5,42.863293,-114.93,832,0,United States,Idaho,Twin Falls,-7.0,1,16083
+287955,22.5,42.81843,-115.065,1029,0,United States,Idaho,Elmore,-7.0,1,16039
+287956,31.5,42.81843,-115.02,1017,0,United States,Idaho,Twin Falls,-7.0,1,16083
+287957,24.0,42.81843,-114.975,1025,0,United States,Idaho,Twin Falls,-7.0,1,16083
+289432,21.0,42.773575,-114.975,1065,0,United States,Idaho,Twin Falls,-7.0,1,16083
+292382,21.0,42.683853,-114.975,1097,0,United States,Idaho,Twin Falls,-7.0,1,16083
+292428,79.2,42.683853,-112.905,1443,0,United States,Idaho,Power,-7.0,1,16077
+298305,21.3,42.504417,-113.94,1312,0,United States,Idaho,Cassia,-7.0,1,16031
+299778,19.5,42.459557,-114.03,1399,0,United States,Idaho,Cassia,-7.0,1,16031
+301255,12.0,42.414696,-113.94,1330,0,United States,Idaho,Cassia,-7.0,1,16031

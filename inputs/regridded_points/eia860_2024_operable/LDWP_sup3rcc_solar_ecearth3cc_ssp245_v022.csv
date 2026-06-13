@@ -1,0 +1,43 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code
+1223991,1.0,36.28062,-118.0125,1123,0,United States,California,Inyo,-8.0,1,06027
+1256300,255.0,35.88764,-114.94688,529,0,United States,Nevada,Clark,-8.0,1,32003
+1306791,103.3,35.2701,-118.0125,628,0,United States,California,Kern,-8.0,1,06029
+1309084,8.5,35.24203,-118.20937,1286,0,United States,California,Kern,-8.0,1,06029
+1309090,87.8,35.24203,-118.04063,689,0,United States,California,Kern,-8.0,1,06029
+1309091,56.0,35.24203,-118.0125,665,0,United States,California,Kern,-8.0,1,06029
+1309092,155.0,35.24203,-117.984375,655,0,United States,California,Kern,-8.0,1,06029
+1309093,105.0,35.24203,-117.95625,647,0,United States,California,Kern,-8.0,1,06029
+1311389,60.0,35.21396,-118.06875,774,0,United States,California,Kern,-8.0,1,06029
+1311392,309.6,35.21396,-117.984375,680,0,United States,California,Kern,-8.0,1,06029
+1315991,90.0,35.15782,-118.0125,733,0,United States,California,Kern,-8.0,1,06029
+1361993,3.0,34.59642,-117.95625,801,0,United States,California,Los Angeles,-8.0,1,06037
+1366612,6.8,34.54028,-117.421875,919,0,United States,California,San Bernardino,-8.0,1,06071
+1384976,2.0,34.31572,-118.43437,417,0,United States,California,Los Angeles,-8.0,1,06037
+1387276,1.6,34.28765,-118.43437,339,0,United States,California,Los Angeles,-8.0,1,06037
+1389574,4.4,34.25958,-118.49062,281,0,United States,California,Los Angeles,-8.0,1,06037
+1391871,6.0,34.23151,-118.575,262,0,United States,California,Los Angeles,-8.0,1,06037
+1391873,0.6000000000000001,34.23151,-118.51875,253,0,United States,California,Los Angeles,-8.0,1,06037
+1391874,3.2,34.23151,-118.49062,257,0,United States,California,Los Angeles,-8.0,1,06037
+1391877,1.9,34.23151,-118.40625,262,0,United States,California,Los Angeles,-8.0,1,06037
+1394174,2.5,34.20344,-118.49062,233,0,United States,California,Los Angeles,-8.0,1,06037
+1394175,1.3,34.20344,-118.4625,236,0,United States,California,Los Angeles,-8.0,1,06037
+1396471,1.9,34.17537,-118.575,267,0,United States,California,Los Angeles,-8.0,1,06037
+1401066,3.0,34.11923,-118.71562,282,0,United States,California,Los Angeles,-8.0,1,06037
+1401084,1.0,34.11923,-118.20937,184,0,United States,California,Los Angeles,-8.0,1,06037
+1405679,1.6,34.06309,-118.35,64,0,United States,California,Los Angeles,-8.0,1,06037
+1405683,1.1,34.06309,-118.2375,97,0,United States,California,Los Angeles,-8.0,1,06037
+1405684,1.3,34.06309,-118.20937,104,0,United States,California,Los Angeles,-8.0,1,06037
+1405717,2.5,34.06309,-117.28125,311,0,United States,California,San Bernardino,-8.0,1,06071
+1407983,1.0,34.03502,-118.2375,77,0,United States,California,Los Angeles,-8.0,1,06037
+1408013,2.6,34.03502,-117.39375,286,0,United States,California,San Bernardino,-8.0,1,06071
+1410283,0.9,34.00695,-118.2375,64,0,United States,California,Los Angeles,-8.0,1,06037
+1410285,5.5,34.00695,-118.18125,52,0,United States,California,Los Angeles,-8.0,1,06037
+1412614,2.5,33.978878,-117.36562,269,0,United States,California,Riverside,-8.0,1,06065
+1424081,3.8,33.838528,-118.29375,14,0,United States,California,Los Angeles,-8.0,1,06037
+1426386,1.8,33.810455,-118.15312,17,0,United States,California,Los Angeles,-8.0,1,06037
+1428681,1.2,33.782387,-118.29375,4,0,United States,California,Los Angeles,-8.0,1,06037
+1428682,1.3,33.782387,-118.265625,12,0,United States,California,Los Angeles,-8.0,1,06037
+1430981,15.1,33.754314,-118.29375,10,0,United States,California,Los Angeles,-8.0,1,06037
+1433281,1.1,33.726246,-118.29375,39,0,United States,California,Los Angeles,-8.0,1,06037
+1433282,2.8,33.726246,-118.265625,0,1,United States,nan,nan,-8.0,1,
+1435655,1.0,33.698174,-116.2125,-7,0,United States,California,Riverside,-8.0,1,06065

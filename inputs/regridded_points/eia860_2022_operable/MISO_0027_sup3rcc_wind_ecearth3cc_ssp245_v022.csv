@@ -1,0 +1,41 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code,ba_code,ba_number
+445410,28.0,45.79638,-86.54063,195,0,United States,Michigan,Delta,-5.0,1,26041,MISO_0027,0027
+447774,1.8,45.76831,-84.74062,197,0,United States,Michigan,Emmet,-5.0,1,26047,MISO_0027,0027
+454606,72.8,45.6841,-86.65312,189,0,United States,Michigan,Delta,-5.0,1,26041,MISO_0027,0027
+537371,11.0,44.673573,-87.6375,258,0,United States,Wisconsin,Kewaunee,-6.0,1,55061,MISO_0027,0027
+564961,20.0,44.33673,-87.91875,275,0,United States,Wisconsin,Brown,-6.0,1,55009,MISO_0027,0027
+576554,60.0,44.19638,-85.30312,437,0,United States,Michigan,Missaukee,-5.0,1,26113,MISO_0027,0027
+597339,149.0,43.94375,-82.9125,218,0,United States,Michigan,Huron,-5.0,1,26063,MISO_0027,0027
+599643,29.4,43.91568,-82.8,218,0,United States,Michigan,Huron,-5.0,1,26063,MISO_0027,0027
+601748,145.2,43.88761,-88.28438,285,0,United States,Wisconsin,Fond du Lac,-6.0,1,55039,MISO_0027,0027
+601930,162.0,43.88761,-83.16563,192,0,United States,Michigan,Huron,-5.0,1,26063,MISO_0027,0027
+604117,100.8,43.85954,-86.34375,240,0,United States,Michigan,Mason,-5.0,1,26105,MISO_0027,0027
+604227,14.4,43.85954,-83.25,189,0,United States,Michigan,Huron,-5.0,1,26063,MISO_0027,0027
+604230,59.4,43.85954,-83.16563,195,0,United States,Michigan,Huron,-5.0,1,26063,MISO_0027,0027
+604244,84.0,43.85954,-82.77187,221,0,United States,Michigan,Huron,-5.0,1,26063,MISO_0027,0027
+606529,52.8,43.83147,-83.19375,196,0,United States,Michigan,Huron,-5.0,1,26063,MISO_0027,0027
+608825,100.0,43.8034,-83.30625,192,0,United States,Michigan,Huron,-5.0,1,26063,MISO_0027,0027
+613158,5.0,43.74726,-90.81563,404,0,United States,Wisconsin,Monroe,-6.0,1,55081,MISO_0027,0027
+613425,149.6,43.74726,-83.30625,194,0,United States,Michigan,Huron,-5.0,1,26063,MISO_0027,0027
+615737,69.0,43.71919,-82.96875,249,0,United States,Michigan,Huron,-5.0,1,26063,MISO_0027,0027
+617846,67.7,43.69112,-88.34062,317,0,United States,Wisconsin,Fond du Lac,-6.0,1,55039,MISO_0027,0027
+617972,383.5,43.69112,-84.796875,241,0,United States,Michigan,Isabella,-5.0,1,26073,MISO_0027,0027
+620344,32.0,43.66305,-82.77187,264,0,United States,Michigan,Sanilac,-5.0,1,26151,MISO_0027,0027
+620345,90.0,43.66305,-82.74375,242,0,United States,Michigan,Sanilac,-5.0,1,26151,MISO_0027,0027
+624740,129.0,43.60691,-88.50938,311,0,United States,Wisconsin,Dodge,-6.0,1,55027,MISO_0027,0027
+624919,230.9,43.60691,-83.475,192,0,United States,Michigan,Tuscola,-5.0,1,26157,MISO_0027,0027
+629317,162.0,43.55077,-89.15625,296,0,United States,Wisconsin,Columbia,-6.0,1,55021,MISO_0027,0027
+631776,161.3,43.5227,-84.68437,230,0,United States,Michigan,Isabella,-5.0,1,26073,MISO_0027,0027
+631813,120.0,43.5227,-83.64375,184,0,United States,Michigan,Tuscola,-5.0,1,26157,MISO_0027,0027
+631816,100.3,43.5227,-83.55937,191,0,United States,Michigan,Tuscola,-5.0,1,26157,MISO_0027,0027
+638683,102.0,43.43849,-84.4875,218,0,United States,Michigan,Gratiot,-5.0,1,26057,MISO_0027,0027
+638718,178.0,43.43849,-83.50313,213,0,United States,Michigan,Tuscola,-5.0,1,26157,MISO_0027,0027
+640841,54.0,43.41042,-88.48125,345,0,United States,Wisconsin,Dodge,-6.0,1,55027,MISO_0027,0027
+640984,110.4,43.41042,-84.45937,220,0,United States,Michigan,Gratiot,-5.0,1,26057,MISO_0027,0027
+652483,300.6,43.27007,-84.4875,214,0,United States,Michigan,Gratiot,-5.0,1,26057,MISO_0027,0027
+661670,150.0,43.15779,-84.85313,230,0,United States,Michigan,Montcalm,-5.0,1,26117,MISO_0027,0027
+666111,9.9,43.10165,-89.325,262,0,United States,Wisconsin,Dane,-6.0,1,55025,MISO_0027,0027
+677573,30.0,42.9613,-90.39375,359,0,United States,Wisconsin,Iowa,-6.0,1,55049,MISO_0027,0027
+698362,3.0,42.70867,-87.890625,209,0,United States,Wisconsin,Racine,-6.0,1,55101,MISO_0027,0027
+700578,98.0,42.6806,-90.25313,324,0,United States,Wisconsin,Lafayette,-6.0,1,55065,MISO_0027,0027
+762883,150.0,41.92271,-84.4875,361,0,United States,Michigan,Hillsdale,-5.0,1,26059,MISO_0027,0027

@@ -1,0 +1,69 @@
+region_code: MISO
+geography_type: ba
+dry_run: true
+target_years: [2023]
+
+local_data_root: "C:/wxdata_local/wxdata"
+
+forecast_cases:
+  operational:
+    - year_range: [2007, 2014]
+      scenario: historical
+      wind_source: wtk
+      solar_source: nsrdb
+      load_weather_source: wtk_nsrdb
+    - year_range: [2015, 2023]
+      scenario: historical
+      wind_source: bchrrr
+      solar_source: nsrdb
+      load_weather_source: bchrrr_nsrdb
+    - year_range: [2024, 2059]
+      scenario: ssp585
+      wind_source: sup3rcc
+      solar_source: sup3rcc
+      load_weather_source: sup3rcc
+      climate_model: conus_mriesm20_ssp585_r1i1p1f1
+
+weather:
+  site_hsds_profile: public
+
+renewables:
+  generator_source: eia860_2024
+  generator_status: operable
+  # Optional: uncomment to override the default wind SAM JSON for this config.
+  # wind_sam_file: configs/sam/wind_gen_custom_losses_v1.json
+  miso_subregions: true
+  miso_site_map: "{inputs_root}/miso_subregions/eia860_2024_operable_miso_subregions.xlsx"
+
+load:
+  mode: tell
+  ba_code: MISO
+  tell_region: 56669
+  ba_weather_code: MISO
+  miso_subregions: true
+  actuals_source: eia930
+  training_weather_source: bchrrr_nsrdb
+  tell_training_years: [2019, 2020, 2021, 2022, 2023]
+  load_outlier_same_hour_deviation_fraction: 0.4
+  engineered_features: high
+  base_x_variables: [temperature_2m, specifichumidity_2m, windspeed_10m, ghi, Population]
+  start_time: "2019-01-01 00:00:00"
+  mlp_selection: rolling
+  mlp_validation_fraction: 0.10
+  model_selection_metric: RMS_NORM
+  final_test_year_count: 1
+  train_holdout_days: 30
+  rolling_validation_windows: 4
+  rolling_validation_step_days: 90
+  min_train_history_days: 365
+  mlp_candidates:
+    - {mlp_hidden_layer_sizes: 150, mlp_max_iter: 1500}
+    - {mlp_hidden_layer_sizes: 300, mlp_max_iter: 2000}
+    - {mlp_hidden_layer_sizes: 600, mlp_max_iter: 2500}
+    - {mlp_hidden_layer_sizes: 1200, mlp_max_iter: 3000}
+    - {mlp_hidden_layer_sizes: 2000, mlp_max_iter: 4000}
+
+plots:
+  window_start: "2023-01-01 00:00:00"
+  window_end: "2023-01-31 23:59:59"
+  window_title: "MISO Actual vs. Modeled Wind, Solar, and Load"

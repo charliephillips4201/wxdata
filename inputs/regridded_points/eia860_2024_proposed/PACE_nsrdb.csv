@@ -1,0 +1,9 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+290215,300.0,37.61,-113.66,1605,United States,Utah,Iron,-7,49021
+305707,58.0,37.89,-112.9,1741,United States,Utah,Iron,-7,49021
+308186,99.0,37.97,-112.78,1751,United States,Utah,Iron,-7,49021
+316571,1.5,40.49,-112.38,1485,United States,Utah,Tooele,-7,49045
+322658,25.0,40.57,-112.1,1748,United States,Utah,Salt Lake,-7,49035
+330591,95.0,37.09,-111.74,1433,United States,Utah,Kane,-7,49025
+344573,400.0,39.01,-111.1,1868,United States,Utah,Emery,-7,49015
+347238,300.0,39.17,-110.98,1698,United States,Utah,Emery,-7,49015

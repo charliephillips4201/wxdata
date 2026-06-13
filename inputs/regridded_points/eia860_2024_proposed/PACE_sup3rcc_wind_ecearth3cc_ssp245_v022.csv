@@ -1,0 +1,6 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+628489,359.0,43.55077,-112.44375,1566,0,United States,Idaho,Bonneville,-7.0,1,16019
+757512,6.1,41.97885,-106.171875,2109,0,United States,Wyoming,Carbon,-7.0,1,56007
+787413,590.0,41.61394,-106.14375,2269,0,United States,Wyoming,Carbon,-7.0,1,56007
+789715,590.0,41.58587,-106.0875,2271,0,United States,Wyoming,Carbon,-7.0,1,56007
+803345,119.0,41.41745,-110.86875,2350,0,United States,Wyoming,Uinta,-7.0,1,56041

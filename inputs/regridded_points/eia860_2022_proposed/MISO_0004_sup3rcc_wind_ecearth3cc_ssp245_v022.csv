@@ -1,0 +1,7 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code,ba_code,ba_number
+868535,205.2,40.631485,-88.65,226,0,United States,Illinois,McLean,-6.0,1,17113,MISO_0004,0004
+896137,259.8,40.29464,-88.59375,223,0,United States,Illinois,McLean,-6.0,1,17113,MISO_0004,0004
+905291,171.0,40.18236,-89.8875,159,0,United States,Illinois,Mason,-6.0,1,17125,MISO_0004,0004
+914503,202.5,40.07008,-89.55,179,0,United States,Illinois,Logan,-6.0,1,17107,MISO_0004,0004
+925982,400.0,39.92973,-90.140625,192,0,United States,Illinois,Cass,-6.0,1,17017,MISO_0004,0004
+951256,54.4,39.62096,-90.87187,249,0,United States,Illinois,Pike,-6.0,1,17149,MISO_0004,0004

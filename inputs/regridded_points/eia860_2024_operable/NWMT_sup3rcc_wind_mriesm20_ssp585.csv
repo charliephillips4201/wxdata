@@ -1,0 +1,14 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+127249,35.0,47.70811,-111.96,1185,0,United States,Montana,Teton,-7.0,1,30099
+134636,9.0,47.48381,-111.42,1072,0,United States,Montana,Cascade,-7.0,1,30013
+139078,40.0,47.34923,-110.655,1436,0,United States,Montana,Judith Basin,-7.0,1,30045
+139079,80.0,47.34923,-110.61,1402,0,United States,Montana,Judith Basin,-7.0,1,30045
+156877,102.8,46.810917,-106.2,904,0,United States,Montana,Rosebud,-7.0,1,30087
+156881,207.9,46.810917,-106.02,885,0,United States,Montana,Custer,-7.0,1,30017
+164173,135.0,46.58662,-109.755,1382,0,United States,Montana,Wheatland,-7.0,1,30107
+168591,9.7,46.45204,-110.07,1359,0,United States,Montana,Wheatland,-7.0,1,30107
+170060,17.7,46.40718,-110.34,1649,0,United States,Montana,Meagher,-7.0,1,30059
+174504,20.0,46.272606,-109.485,1204,0,United States,Montana,Wheatland,-7.0,1,30107
+180419,1.8,46.093166,-108.81,1146,0,United States,Montana,Yellowstone,-7.0,1,30111
+187775,25.0,45.868874,-109.665,1519,0,United States,Montana,Sweet Grass,-7.0,1,30097
+187779,79.7,45.868874,-109.485,1519,0,United States,Montana,Stillwater,-7.0,1,30095

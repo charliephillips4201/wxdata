@@ -1,0 +1,5 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code
+194133,5.0,47.295376,-68.5875,221,0,Canada,New Brunswick,Madawaska,-4.0,1,
+197632,4.0,47.22057,-68.625,215,0,United States,Maine,Aroostook,-5.0,1,23003
+314900,4.9,44.714615,-67.95,39,0,United States,Maine,Washington,-5.0,1,23029
+334119,4.0,44.30319,-69.1125,112,0,United States,Maine,Waldo,-5.0,1,23027

@@ -1,0 +1,5 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+151618,100.0,38.93,-121.46,20,United States,California,Sutter,-8,06101
+152235,344.0,38.77,-121.42,24,United States,California,Placer,-8,06061
+305811,400.0,33.73,-112.9,544,United States,Arizona,Maricopa,-7,04013
+370465,235.0,32.09,-109.94,1307,United States,Arizona,Cochise,-7,04003

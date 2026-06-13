@@ -1,0 +1,4 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+572767,100.0,34.16056,-108.9,2353,0,United States,New Mexico,Catron,-7.0,1,35003
+612708,249.8,32.949352,-103.68,1283,0,United States,New Mexico,Lea,-7.0,1,35025
+634691,30.0,32.27646,-110.07,1654,0,United States,Arizona,Cochise,-7.0,1,04003

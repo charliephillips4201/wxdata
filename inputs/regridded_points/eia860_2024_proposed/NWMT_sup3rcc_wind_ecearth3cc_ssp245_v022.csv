@@ -1,0 +1,4 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+387086,80.0,46.49813,-109.71562,1328,0,United States,Montana,Wheatland,-7.0,1,30107
+398562,630.0,46.35778,-110.390625,1647,0,United States,Montana,Meagher,-7.0,1,30059
+430794,248.0,45.9648,-109.49062,1532,0,United States,Montana,Sweet Grass,-7.0,1,30097

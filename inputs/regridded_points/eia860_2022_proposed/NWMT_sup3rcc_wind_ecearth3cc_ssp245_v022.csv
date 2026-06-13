@@ -1,0 +1,10 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+361911,102.8,46.8069,-106.2,898,0,United States,Montana,Rosebud,-7.0,1,30087
+364218,208.2,46.77883,-106.00313,934,0,United States,Montana,Custer,-7.0,1,30017
+387068,80.0,46.49813,-110.22188,1451,0,United States,Montana,Wheatland,-7.0,1,30107
+387086,80.0,46.49813,-109.71562,1328,0,United States,Montana,Wheatland,-7.0,1,30107
+398562,600.0,46.35778,-110.390625,1647,0,United States,Montana,Meagher,-7.0,1,30059
+430794,50.0,45.9648,-109.49062,1532,0,United States,Montana,Sweet Grass,-7.0,1,30097
+435395,60.0,45.90866,-109.4625,1497,0,United States,Montana,Stillwater,-7.0,1,30095
+435397,60.0,45.90866,-109.40625,1467,0,United States,Montana,Stillwater,-7.0,1,30095
+437695,50.0,45.88059,-109.4625,1487,0,United States,Montana,Stillwater,-7.0,1,30095

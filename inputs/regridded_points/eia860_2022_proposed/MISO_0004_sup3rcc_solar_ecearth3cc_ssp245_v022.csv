@@ -1,0 +1,17 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code,ba_code,ba_number
+811012,20.0,41.33324,-89.296875,185,0,United States,Illinois,Bureau,-6.0,1,17011,MISO_0004,0004
+820221,2.0,41.22096,-89.04375,202,0,United States,Illinois,La Salle,-6.0,1,17099,MISO_0004,0004
+824822,2.0,41.16482,-89.015625,215,0,United States,Illinois,La Salle,-6.0,1,17099,MISO_0004,0004
+843212,35.0,40.940258,-89.296875,216,0,United States,Illinois,Marshall,-6.0,1,17123,MISO_0004,0004
+847763,35.0,40.884117,-90.675,238,0,United States,Illinois,Warren,-6.0,1,17187,MISO_0004,0004
+847786,2.0,40.884117,-90.02812,219,0,United States,Illinois,Knox,-6.0,1,17095,MISO_0004,0004
+905297,50.0,40.18236,-89.71875,169,0,United States,Illinois,Mason,-6.0,1,17125,MISO_0004,0004
+919156,150.0,40.01394,-88.05937,208,0,United States,Illinois,Champaign,-6.0,1,17019,MISO_0004,0004
+935179,30.0,39.81745,-90.225,177,0,United States,Illinois,Morgan,-6.0,1,17137,MISO_0004,0004
+937440,140.0,39.78938,-91.32188,144,0,United States,Illinois,Adams,-6.0,1,17001,MISO_0004,0004
+958194,592.8,39.53675,-89.80312,204,0,United States,Illinois,Sangamon,-6.0,1,17167,MISO_0004,0004
+958221,250.0,39.53675,-89.04375,188,0,United States,Illinois,Christian,-6.0,1,17021,MISO_0004,0004
+1006548,52.0,38.94728,-88.28438,167,0,United States,Illinois,Jasper,-6.0,1,17079,MISO_0004,0004
+1022639,250.0,38.75079,-88.5375,151,0,United States,Illinois,Clay,-6.0,1,17025,MISO_0004,0004
+1080115,50.0,38.04904,-89.2125,134,0,United States,Illinois,Perry,-6.0,1,17145,MISO_0004,0004
+1105428,2.0,37.74027,-88.84688,134,0,United States,Illinois,Williamson,-6.0,1,17199,MISO_0004,0004

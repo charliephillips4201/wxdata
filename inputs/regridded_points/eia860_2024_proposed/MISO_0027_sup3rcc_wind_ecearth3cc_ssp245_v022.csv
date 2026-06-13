@@ -1,0 +1,3 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code,ba_code,ba_number
+677571,67.2,42.9613,-90.45,349,0,United States,Wisconsin,Grant,-6.0,1,55043,MISO_0027,0027
+689260,200.0,42.82095,-85.13438,260,0,United States,Michigan,Ionia,-5.0,1,26067,MISO_0027,0027

@@ -1,0 +1,14 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+395999,234.0,46.38585,-117.7875,840,0,United States,Washington,Columbia,-8.0,1,53013
+432770,43.0,45.93673,-118.60313,366,0,United States,Oregon,Umatilla,-8.0,1,41059
+435070,102.3,45.90866,-118.60313,630,0,United States,Oregon,Umatilla,-8.0,1,41059
+435074,8.0,45.90866,-118.49062,519,0,United States,Oregon,Umatilla,-8.0,1,41059
+437375,10.0,45.88059,-118.4625,553,0,United States,Oregon,Umatilla,-8.0,1,41059
+448841,8.0,45.74024,-119.41875,251,0,United States,Oregon,Umatilla,-8.0,1,41059
+451141,5.0,45.71217,-119.41875,280,0,United States,Oregon,Umatilla,-8.0,1,41059
+451142,9.9,45.71217,-119.390625,245,0,United States,Oregon,Umatilla,-8.0,1,41059
+453423,9.9,45.6841,-119.925,215,0,United States,Oregon,Morrow,-8.0,1,41049
+453441,6.6,45.6841,-119.41875,313,0,United States,Oregon,Umatilla,-8.0,1,41059
+455739,23.2,45.65603,-119.475,326,0,United States,Oregon,Morrow,-8.0,1,41049
+455740,10.0,45.65603,-119.44688,334,0,United States,Oregon,Morrow,-8.0,1,41049
+478744,20.0,45.37533,-119.33437,917,0,United States,Oregon,Morrow,-8.0,1,41049

@@ -1,0 +1,198 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+851666,4.0,42.45,-89.9,299,United States,Illinois,Stephenson,-6,17177
+852620,70.0,41.25,-89.86,236,United States,Illinois,Henry,-6,17073
+859129,2.0,42.29,-89.58,240,United States,Illinois,Stephenson,-6,17177
+861021,2.0,42.21,-89.5,263,United States,Illinois,Stephenson,-6,17177
+870404,3.9,42.33,-89.1,241,United States,Illinois,Winnebago,-6,17201
+871347,1.5,41.89,-89.06,238,United States,Illinois,Lee,-6,17103
+871366,5.0,41.13,-89.06,212,United States,Illinois,La Salle,-6,17099
+873202,1200.0,41.81,-88.98,268,United States,Illinois,Lee,-6,17103
+876881,500.0,42.05,-88.82,262,United States,Illinois,De Kalb,-6,17037
+878709,95.0,41.89,-88.74,270,United States,Illinois,De Kalb,-6,17037
+879617,4.9,41.93,-88.7,276,United States,Illinois,De Kalb,-6,17037
+880516,2.0,42.25,-88.66,239,United States,Illinois,McHenry,-6,17111
+881457,3.9,40.85,-88.62,199,United States,Illinois,Livingston,-6,17105
+884204,125.0,38.65,-88.5,147,United States,Illinois,Clay,-6,17025
+885904,4.3,42.05,-88.42,280,United States,Illinois,Kane,-6,17089
+886791,2.0,42.29,-88.38,286,United States,Illinois,McHenry,-6,17111
+888572,2.0,42.45,-88.3,249,United States,Illinois,McHenry,-6,17111
+888603,5.0,41.21,-88.3,176,United States,Illinois,Grundy,-6,17063
+889480,1.9,41.81,-88.26,227,United States,Illinois,Dupage,-6,17043
+892146,1.3,41.41,-88.14,185,United States,Illinois,Will,-6,17197
+893023,2.2,41.61,-88.1,199,United States,Illinois,Will,-6,17197
+893893,2.9000000000000004,41.93,-88.06,235,United States,Illinois,Dupage,-6,17043
+893899,1.0,41.69,-88.06,215,United States,Illinois,Will,-6,17197
+894775,1.8,41.69,-88.02,226,United States,Illinois,Dupage,-6,17043
+894780,8.9,41.49,-88.02,197,United States,Illinois,Will,-6,17197
+896504,4.5,42.01,-87.94,203,United States,Illinois,Cook,-6,17031
+896505,12.0,41.97,-87.94,205,United States,Illinois,Dupage,-6,17043
+897368,1.6,42.01,-87.9,200,United States,Illinois,Cook,-6,17031
+897370,7.1,41.93,-87.9,200,United States,Illinois,Cook,-6,17031
+898232,3.0,41.97,-87.86,198,United States,Illinois,Cook,-6,17031
+898233,2.4,41.93,-87.86,196,United States,Illinois,Cook,-6,17031
+899106,2.0,41.81,-87.82,189,United States,Illinois,Cook,-6,17031
+899123,1.9,41.13,-87.82,198,United States,Illinois,Kankakee,-6,17091
+899976,4.0,41.77,-87.78,190,United States,Illinois,Cook,-6,17031
+900843,1.9,41.85,-87.74,186,United States,Illinois,Cook,-6,17031
+900853,2.3,41.45,-87.74,234,United States,Illinois,Will,-6,17197
+901712,1.8,41.85,-87.7,184,United States,Illinois,Cook,-6,17031
+919292,200.0,40.81,-86.86,208,United States,Indiana,White,-5,18181
+922532,900.0,41.09,-86.7,218,United States,Indiana,Pulaski,-5,18131
+922533,224.0,41.05,-86.7,216,United States,Indiana,Pulaski,-5,18131
+926542,51.9,41.73,-86.5,240,United States,Indiana,Saint Joseph,-5,18141
+935161,150.0,41.89,-86.06,267,United States,Michigan,Cass,-5,26027
+938543,50.0,37.25,-85.9,182,United States,Kentucky,Hart,-6,21099
+942565,100.0,41.49,-85.7,262,United States,Indiana,Elkhart,-5,18039
+950821,245.0,40.53,-85.3,271,United States,Indiana,Blackford,-5,18009
+951649,150.0,40.41,-85.26,282,United States,Indiana,Blackford,-5,18009
+953301,250.0,40.41,-85.18,281,United States,Indiana,Jay,-5,18075
+953302,39.0,40.37,-85.18,290,United States,Indiana,Jay,-5,18075
+953308,150.0,40.13,-85.18,315,United States,Indiana,Randolph,-5,18135
+959964,180.0,41.37,-84.86,259,United States,Indiana,De Kalb,-5,18033
+964989,90.0,41.29,-84.62,219,United States,Ohio,Defiance,-5,39039
+964998,49.5,40.93,-84.62,232,United States,Ohio,Van Wert,-5,39161
+965841,46.0,40.93,-84.58,231,United States,Ohio,Van Wert,-5,39161
+966669,49.0,41.57,-84.54,263,United States,Ohio,Williams,-5,39171
+971750,199.0,41.69,-84.3,247,United States,Ohio,Fulton,-5,39051
+971847,100.0,37.81,-84.3,265,United States,Kentucky,Madison,-5,21151
+972683,70.0,38.37,-84.26,243,United States,Kentucky,Harrison,-5,21097
+976003,206.0,41.49,-84.1,213,United States,Ohio,Fulton,-5,39051
+976013,150.0,41.09,-84.1,225,United States,Ohio,Putnam,-5,39137
+982059,50.0,41.33,-83.82,208,United States,Ohio,Wood,-5,39173
+982098,175.0,39.77,-83.82,315,United States,Ohio,Greene,-5,39057
+982955,250.0,40.69,-83.78,293,United States,Ohio,Hardin,-5,39065
+982989,49.9,39.33,-83.78,325,United States,Ohio,Clinton,-5,39027
+982992,200.0,39.21,-83.78,315,United States,Ohio,Highland,-5,39071
+983012,188.5,38.41,-83.78,271,United States,Kentucky,Fleming,-5,21069
+987316,120.0,41.09,-83.58,246,United States,Ohio,Hancock,-5,39063
+989057,90.0,41.13,-83.5,238,United States,Ohio,Hancock,-5,39063
+990811,240.0,40.37,-83.42,309,United States,Ohio,Union,-5,39159
+990836,45.0,39.37,-83.42,293,United States,Ohio,Highland,-5,39071
+992519,250.0,40.37,-83.34,297,United States,Ohio,Union,-5,39159
+992545,120.0,39.33,-83.34,274,United States,Ohio,Ross,-5,39141
+993449,80.0,37.29,-83.3,328,United States,Kentucky,Perry,-5,21193
+994218,155.0,39.81,-83.26,292,United States,Ohio,Madison,-5,39097
+995877,100.0,39.57,-83.18,251,United States,Ohio,Pickaway,-5,39129
+996678,100.0,40.61,-83.14,295,United States,Ohio,Marion,-5,39101
+996703,100.0,39.61,-83.14,234,United States,Ohio,Pickaway,-5,39129
+996758,410.0,37.41,-83.14,387,United States,Kentucky,Breathitt,-5,21025
+1003291,125.0,41.33,-82.82,218,United States,Ohio,Erie,-5,39043
+1006623,108.0,39.97,-82.66,310,United States,Ohio,Licking,-5,39089
+1008270,100.0,39.89,-82.58,293,United States,Ohio,Fairfield,-5,39045
+1024693,48.0,39.01,-81.78,200,United States,Ohio,Meigs,-5,39105
+1038508,150.0,40.85,-81.14,380,United States,Ohio,Stark,-5,39151
+1040305,80.0,40.69,-81.06,346,United States,Ohio,Carroll,-5,39019
+1041300,150.0,37.05,-81.02,814,United States,Virginia,Bland,-5,51021
+1044054,20.0,36.69,-80.9,770,United States,Virginia,Galax,-5,
+1045831,75.0,36.89,-80.82,645,United States,Virginia,Wythe,-5,51197
+1047628,150.0,36.81,-80.74,743,United States,Virginia,Carroll,-5,51035
+1048526,150.0,37.13,-80.7,645,United States,Virginia,Pulaski,-5,51155
+1049357,143.0,40.37,-80.66,347,United States,Ohio,Jefferson,-5,39081
+1051180,8.4,40.45,-80.58,325,United States,West Virginia,Hancock,-5,54029
+1054770,50.0,41.41,-80.42,361,United States,Pennsylvania,Mercer,-5,42085
+1054782,401.6,40.93,-80.42,363,United States,Pennsylvania,Lawrence,-5,42073
+1057444,20.0,42.01,-80.3,231,United States,Pennsylvania,Erie,-5,42049
+1067947,38.8,36.61,-79.86,234,United States,Virginia,Henry,-5,51089
+1070687,20.0,41.33,-79.74,420,United States,Pennsylvania,Venango,-5,42121
+1071753,201.1,36.69,-79.7,286,United States,Virginia,Henry,-5,51089
+1077257,11.5,39.17,-79.46,951,United States,West Virginia,Tucker,-5,54093
+1079025,20.0,41.41,-79.38,485,United States,Pennsylvania,Clarion,-5,42031
+1079076,4.0,39.37,-79.38,764,United States,Maryland,Garrett,-5,24023
+1080028,140.0,37.89,-79.34,486,United States,Virginia,Rockbridge,-5,51163
+1082748,175.0,39.45,-79.22,771,United States,Maryland,Garrett,-5,24023
+1082814,60.0,36.81,-79.22,180,United States,Virginia,Pittsylvania,-5,51143
+1084715,60.4,37.13,-79.14,207,United States,Virginia,Campbell,-5,51031
+1086676,60.0,37.17,-79.06,226,United States,Virginia,Campbell,-5,51031
+1087638,3.0,38.01,-79.02,434,United States,Virginia,Augusta,-5,51015
+1087646,50.0,37.69,-79.02,216,United States,Virginia,Amherst,-5,51009
+1087669,95.0,36.77,-79.02,150,United States,Virginia,Halifax,-5,51083
+1089597,3.0,38.09,-78.94,430,United States,Virginia,Augusta,-5,51015
+1090527,15.0,40.21,-78.9,546,United States,Pennsylvania,Somerset,-5,42111
+1091581,60.0,37.37,-78.86,237,United States,Virginia,Appomattox,-5,51011
+1092580,5.0,37.17,-78.82,205,United States,Virginia,Charlotte,-5,51037
+1094560,50.0,38.33,-78.74,325,United States,Virginia,Rockingham,-5,51165
+1095603,77.2,36.81,-78.7,119,United States,Virginia,Halifax,-5,51083
+1097626,3.0,37.29,-78.62,198,United States,Virginia,Prince Edward,-5,51147
+1098556,120.0,41.65,-78.58,608,United States,Pennsylvania,Mc Kean,-5,
+1098671,167.0,37.05,-78.58,135,United States,Virginia,Charlotte,-5,51037
+1100773,74.9,37.49,-78.5,164,United States,Virginia,Buckingham,-5,51029
+1101836,149.5,37.73,-78.46,131,United States,Virginia,Buckingham,-5,51029
+1102915,150.0,37.09,-78.42,174,United States,Virginia,Prince Edward,-5,51147
+1110517,126.5,41.13,-78.14,419,United States,Pennsylvania,Clearfield,-5,42033
+1111656,202.4,41.13,-78.1,393,United States,Pennsylvania,Clearfield,-5,42033
+1111704,30.0,39.21,-78.1,197,United States,Virginia,Frederick,-5,51069
+1112778,35.0,41.85,-78.06,678,United States,Pennsylvania,Potter,-5,42105
+1112798,162.0,41.05,-78.06,460,United States,Pennsylvania,Centre,-5,42027
+1114051,900.0,37.01,-78.02,98,United States,Virginia,Lunenburg,-5,51111
+1116364,118.0,38.01,-77.94,130,United States,Virginia,Louisa,-5,51109
+1116375,18.0,37.57,-77.94,106,United States,Virginia,Powhatan,-5,51145
+1117509,50.0,39.53,-77.9,132,United States,West Virginia,Berkeley,-5,54003
+1117537,100.0,38.41,-77.9,87,United States,Virginia,Culpeper,-5,51047
+1117576,3.0,36.85,-77.9,104,United States,Virginia,Brunswick,-5,51025
+1119928,5.8,39.57,-77.82,134,United States,Maryland,Washington,-5,24043
+1119979,20.0,37.53,-77.82,110,United States,Virginia,Powhatan,-5,51145
+1121137,100.1,40.17,-77.78,389,United States,Pennsylvania,Franklin,-5,42055
+1121192,25.0,37.97,-77.78,99,United States,Virginia,Louisa,-5,51109
+1122435,5.0,37.45,-77.74,81,United States,Virginia,Chesterfield,-5,51041
+1123605,5.0,40.89,-77.7,435,United States,Pennsylvania,Centre,-5,42027
+1123722,93.0,36.21,-77.7,34,United States,North Carolina,Halifax,-5,37083
+1124890,34.2,40.09,-77.66,229,United States,Pennsylvania,Franklin,-5,42055
+1128806,82.5,36.85,-77.54,60,United States,Virginia,Greensville,-5,51081
+1130050,50.0,38.93,-77.5,98,United States,Virginia,Loudoun,-5,51107
+1130120,110.0,36.13,-77.5,34,United States,North Carolina,Halifax,-5,37083
+1131354,5.0,38.37,-77.46,70,United States,Virginia,Stafford,-5,51179
+1132702,3.0,36.13,-77.42,32,United States,North Carolina,Halifax,-5,37083
+1133911,15.0,39.49,-77.38,96,United States,Maryland,Frederick,-5,24021
+1136496,20.0,39.57,-77.3,137,United States,Maryland,Frederick,-5,24021
+1137814,20.0,37.45,-77.26,42,United States,Virginia,Henrico,-5,51087
+1137819,20.0,37.25,-77.26,39,United States,Virginia,Prince George,-5,51149
+1140285,70.0,39.89,-77.18,167,United States,Pennsylvania,Adams,-5,42001
+1141614,120.0,37.45,-77.14,41,United States,Virginia,Charles City,-5,51036
+1144143,20.0,37.49,-77.06,32,United States,Virginia,New Kent,-5,51127
+1146633,1.3,38.93,-76.98,36,United States,District of Columbia,District of Columbia,-5,11000
+1146639,2.0,38.69,-76.98,42,United States,Maryland,Prince George's,-5,24033
+1147907,2.0,39.17,-76.94,141,United States,Maryland,Howard,-5,24027
+1147908,2.0,39.13,-76.94,125,United States,Maryland,Montgomery,-5,24031
+1147957,150.0,37.17,-76.94,33,United States,Virginia,Surry,-5,51181
+1149260,50.2,36.69,-76.9,14,United States,Virginia,Isle of Wight,-5,51093
+1150486,2.0,39.33,-76.86,126,United States,Maryland,Baltimore,-5,24005
+1151745,65.0,40.97,-76.82,171,United States,Pennsylvania,Northumberland,-5,42097
+1151769,75.0,40.01,-76.82,138,United States,Pennsylvania,York,-5,42133
+1153047,31.8,40.77,-76.78,268,United States,Pennsylvania,Northumberland,-5,42097
+1154350,79.6,40.09,-76.74,120,United States,Pennsylvania,York,-5,42133
+1154380,3.5999999999999996,38.89,-76.74,41,United States,Maryland,Prince George's,-5,24033
+1154427,208.2,37.01,-76.74,28,United States,Virginia,Isle of Wight,-5,51093
+1155664,1.4,39.17,-76.7,41,United States,Maryland,Anne Arundel,-5,24003
+1155671,1.0,38.89,-76.7,33,United States,Maryland,Prince George's,-5,24033
+1155721,2.0,36.89,-76.7,25,United States,Virginia,Isle of Wight,-5,51093
+1158307,99.0,37.57,-76.62,22,United States,Virginia,Gloucester,-5,51073
+1158324,20.0,36.89,-76.62,26,United States,Virginia,Isle of Wight,-5,51093
+1159603,62.0,37.85,-76.58,35,United States,Virginia,Richmond,-5,51159
+1159632,70.0,36.69,-76.58,24,United States,Virginia,Suffolk,-5,
+1160823,100.5,41.73,-76.54,394,United States,Pennsylvania,Bradford,-5,42015
+1160885,1.8,39.25,-76.54,3,nan,nan,nan,-5,
+1160919,60.0,37.89,-76.54,42,United States,Virginia,Northumberland,-5,51133
+1164914,3.0,37.69,-76.42,24,United States,Virginia,Lancaster,-5,51103
+1175681,51.1,38.53,-76.1,6,United States,Maryland,Dorchester,-5,24019
+1177006,55.8,39.21,-76.06,9,United States,Maryland,Kent,-5,24029
+1182374,2.0,38.61,-75.9,12,United States,Maryland,Dorchester,-5,24019
+1183692,4.0,39.69,-75.86,92,United States,Maryland,Cecil,-5,24015
+1185042,1.1,39.65,-75.82,37,United States,Maryland,Cecil,-5,24015
+1186400,2.5,39.37,-75.78,24,United States,Maryland,Kent,-5,24029
+1186403,64.0,39.25,-75.78,21,United States,Maryland,Kent,-5,24029
+1186409,145.0,39.01,-75.78,18,United States,Maryland,Caroline,-5,24011
+1189114,4.0,39.37,-75.7,24,United States,Delaware,New Castle,-5,10003
+1189138,46.0,38.41,-75.7,13,United States,Maryland,Wicomico,-5,24045
+1191807,60.0,41.05,-75.62,578,United States,Pennsylvania,Carbon,-5,42025
+1193212,114.0,39.37,-75.58,10,United States,Delaware,New Castle,-5,10003
+1193215,4.0,39.25,-75.58,12,United States,Delaware,Kent,-5,10001
+1193223,4.0,38.93,-75.58,20,United States,Delaware,Kent,-5,10001
+1193224,50.0,38.89,-75.58,20,United States,Delaware,Kent,-5,10001
+1193228,4.0,38.73,-75.58,13,United States,Delaware,Sussex,-5,10005
+1194552,1.5,39.93,-75.54,108,United States,Pennsylvania,Chester,-5,42029
+1197271,3.0,39.05,-75.46,8,United States,Delaware,Kent,-5,10001
+1198627,2.0,38.37,-75.42,18,United States,Maryland,Wicomico,-5,24045
+1209148,15.4,40.81,-75.1,110,United States,Pennsylvania,Northampton,-5,42095
+1213107,2.3,39.69,-74.98,46,United States,New Jersey,Gloucester,-5,34015
+1220833,15.4,40.77,-74.74,234,United States,New Jersey,Morris,-5,34027
+1231120,3.6999999999999997,39.37,-74.42,3,United States,New Jersey,Atlantic,-5,34001

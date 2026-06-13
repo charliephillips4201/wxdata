@@ -1,0 +1,12 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+424521,55.0,32.57,-107.5,1441,United States,New Mexico,Luna,-7,35029
+429936,5.0,32.61,-107.26,1384,United States,New Mexico,Dona Ana,-7,35013
+438132,12.0,32.25,-106.9,1305,United States,New Mexico,Dona Ana,-7,35013
+441846,3.0,32.29,-106.74,1225,United States,New Mexico,Dona Ana,-7,35013
+443735,20.2,31.81,-106.66,1243,United States,New Mexico,Dona Ana,-7,35013
+448446,4.1000000000000005,32.41,-106.46,1249,United States,New Mexico,Dona Ana,-7,35013
+449409,10.5,31.97,-106.42,1224,United States,Texas,El Paso,-7,48141
+450363,2.0,31.81,-106.38,1195,United States,Texas,El Paso,-7,48141
+451308,10.0,32.05,-106.34,1224,United States,New Mexico,Otero,-7,35035
+454166,3.0,31.81,-106.22,1222,United States,Texas,El Paso,-7,48141
+457938,5.0,32.93,-106.06,1275,United States,New Mexico,Otero,-7,35035

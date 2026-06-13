@@ -1,0 +1,21 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+271904,500.0,32.53,-114.58,67,United States,Arizona,Yuma,-7,04027
+275148,70.0,32.65,-114.42,111,United States,Arizona,Yuma,-7,04027
+287895,300.0,33.93,-113.78,468,United States,Arizona,La Paz,-7,04012
+291942,168.0,32.93,-113.58,137,United States,Arizona,Yuma,-7,04027
+292731,500.09999999999997,33.57,-113.54,420,United States,Arizona,La Paz,-7,04012
+300855,150.0,33.45,-113.14,340,United States,Arizona,Maricopa,-7,04013
+301677,300.0,33.45,-113.1,345,United States,Arizona,Maricopa,-7,04013
+302499,300.0,33.49,-113.06,368,United States,Arizona,Maricopa,-7,04013
+305821,127.0,33.33,-112.9,261,United States,Arizona,Maricopa,-7,04013
+308301,300.0,33.37,-112.78,285,United States,Arizona,Maricopa,-7,04013
+309968,200.0,33.57,-112.7,396,United States,Arizona,Maricopa,-7,04013
+326317,0.1,33.41,-111.94,358,United States,Arizona,Maricopa,-7,04013
+327132,1000.0,35.65,-111.9,1993,United States,Arizona,Coconino,-7,04005
+333311,250.0,32.73,-111.62,468,United States,Arizona,Pinal,-7,04021
+334183,100.0,32.73,-111.58,473,United States,Arizona,Pinal,-7,04021
+338550,300.0,33.17,-111.38,511,United States,Arizona,Pinal,-7,04021
+340320,170.0,32.49,-111.3,580,United States,Arizona,Pima,-7,04019
+341091,400.0,36.69,-111.26,1773,United States,Arizona,Coconino,-7,04005
+365979,475.0,35.01,-110.14,1577,United States,Arizona,Navajo,-7,04017
+373120,300.0,32.05,-109.82,1272,United States,Arizona,Cochise,-7,04003

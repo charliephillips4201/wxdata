@@ -1,0 +1,34 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+124839,1.2,44.57,-123.3,134,United States,Oregon,Benton,-8,41003
+128752,1.4,42.41,-123.02,405,United States,Oregon,Jackson,-8,41029
+131534,2.3,42.45,-122.82,410,United States,Oregon,Jackson,-8,41029
+131535,9.9,42.41,-122.82,436,United States,Oregon,Jackson,-8,41029
+132090,10.0,42.53,-122.78,519,United States,Oregon,Jackson,-8,41029
+133699,1.4,45.53,-122.66,50,United States,Oregon,Multnomah,-8,41051
+140771,1.5,39.69,-122.18,61,United States,California,Glenn,-8,06021
+144874,1.0,42.13,-121.9,1254,United States,Oregon,Klamath,-8,41035
+145462,9.9,42.61,-121.86,1329,United States,Oregon,Klamath,-8,41035
+146073,2.8,42.21,-121.82,1329,United States,Oregon,Klamath,-8,41035
+146674,1.7,42.25,-121.78,1318,United States,Oregon,Klamath,-8,41035
+146676,2.9,42.17,-121.78,1247,United States,Oregon,Klamath,-8,41035
+149084,5.6,42.69,-121.62,1477,United States,Oregon,Klamath,-8,41035
+149100,8.0,42.05,-121.62,1273,United States,Oregon,Klamath,-8,41035
+149704,18.0,42.25,-121.58,1301,United States,Oregon,Klamath,-8,41035
+150928,61.2,42.05,-121.5,1440,United States,Oregon,Klamath,-8,41035
+152154,10.0,42.01,-121.42,1251,United States,Oregon,Klamath,-8,41035
+155165,10.0,44.61,-121.22,782,United States,Oregon,Jefferson,-8,41031
+155175,9.9,44.21,-121.22,969,United States,Oregon,Deschutes,-8,41017
+155179,29.8,44.05,-121.22,1091,United States,Oregon,Deschutes,-8,41017
+156400,10.0,44.69,-121.14,742,United States,Oregon,Jefferson,-8,41031
+157700,5.0,42.21,-121.06,1528,United States,Oregon,Klamath,-8,41035
+158320,8.0,42.41,-121.02,1327,United States,Oregon,Klamath,-8,41035
+159680,3.6,38.05,-120.94,90,United States,California,San Joaquin,-8,06077
+160153,56.3,44.17,-120.9,1046,United States,Oregon,Crook,-8,41013
+165928,110.0,44.17,-120.54,1117,United States,Oregon,Crook,-8,41013
+167940,57.3,42.17,-120.42,1448,United States,Oregon,Lake,-8,41037
+168594,10.0,42.21,-120.38,1447,United States,Oregon,Lake,-8,41037
+168595,2.0,42.17,-120.38,1442,United States,Oregon,Lake,-8,41037
+169252,8.0,42.17,-120.34,1457,United States,Oregon,Lake,-8,41037
+185684,6.0,45.93,-119.34,124,United States,Washington,Benton,-8,53005
+191867,1.4,35.33,-118.98,117,United States,California,Kern,-8,06029
+193186,1.0,34.97,-118.9,314,United States,California,Kern,-8,06029

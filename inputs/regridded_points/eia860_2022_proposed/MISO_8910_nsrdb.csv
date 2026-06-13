@@ -1,0 +1,30 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code,ba_code,ba_number
+736962,1.9,29.81,-95.26,17,United States,Texas,Harris,-6,48201,MISO_8910,8910
+741265,1.6,29.69,-95.06,11,United States,Texas,Harris,-6,48201,MISO_8910,8910
+741267,2.3,29.61,-95.06,9,United States,Texas,Harris,-6,48201,MISO_8910,8910
+753064,140.0,30.85,-94.5,100,United States,Texas,Tyler,-6,48457,MISO_8910,8910
+756314,115.0,30.41,-94.34,34,United States,Texas,Hardin,-6,48199,MISO_8910,8910
+757931,200.0,30.29,-94.26,24,United States,Texas,Hardin,-6,48199,MISO_8910,8910
+784041,125.0,30.81,-92.98,49,United States,Louisiana,Beauregard,-6,22011,MISO_8910,8910
+795665,150.0,30.41,-92.42,15,United States,Louisiana,Acadia,-6,22001,MISO_8910,8910
+800593,135.0,30.61,-92.18,22,United States,Louisiana,Saint Landry,-6,22097,MISO_8910,8910
+803029,49.0,32.69,-92.06,29,United States,Louisiana,Ouachita,-6,22073,MISO_8910,8910
+806363,75.0,33.33,-91.9,48,United States,Arkansas,Ashley,-6,05003,MISO_8910,8910
+808945,200.0,32.57,-91.78,29,United States,Louisiana,Morehouse,-6,22067,MISO_8910,8910
+811479,95.0,35.17,-91.66,67,United States,Arkansas,White,-6,05145,MISO_8910,8910
+811527,109.2,33.25,-91.66,58,United States,Arkansas,Ashley,-6,05003,MISO_8910,8910
+817762,300.0,30.65,-91.38,15,United States,Louisiana,Pointe Coupee,-6,22077,MISO_8910,8910
+818534,122.0,35.25,-91.34,62,United States,Arkansas,Woodruff,-6,05147,MISO_8910,8910
+822086,180.0,35.65,-91.18,72,United States,Arkansas,Jackson,-6,05067,MISO_8910,8910
+832174,170.0,29.97,-90.74,6,United States,Louisiana,Saint James,-6,22093,MISO_8910,8910
+834871,200.0,34.45,-90.62,53,United States,Arkansas,Phillips,-6,05107,MISO_8910,8910
+834895,99.0,33.49,-90.62,36,United States,Mississippi,Sunflower,-6,28133,MISO_8910,8910
+842502,180.0,35.33,-90.3,66,United States,Arkansas,Crittenden,-6,05035,MISO_8910,8910
+842506,180.0,35.17,-90.3,64,United States,Arkansas,Crittenden,-6,05035,MISO_8910,8910
+845365,100.0,34.97,-90.18,62,United States,Mississippi,Desoto,-6,28033,MISO_8910,8910
+847267,100.0,33.49,-90.1,43,United States,Mississippi,Carroll,-6,28015,MISO_8910,8910
+849146,100.0,32.57,-90.02,78,United States,Mississippi,Madison,-6,28089,MISO_8910,8910
+849995,150.0,35.65,-89.98,71,United States,Arkansas,Mississippi,-6,05093,MISO_8910,8910
+854608,175.0,35.93,-89.78,76,United States,Arkansas,Mississippi,-6,05093,MISO_8910,8910
+855624,175.0,32.57,-89.74,108,United States,Mississippi,Scott,-6,28123,MISO_8910,8910
+861290,96.0,31.45,-89.5,80,United States,Mississippi,Covington,-6,28031,MISO_8910,8910

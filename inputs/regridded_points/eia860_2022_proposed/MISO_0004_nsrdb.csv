@@ -1,0 +1,17 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code,ba_code,ba_number
+819308,140.0,39.81,-91.3,206,United States,Illinois,Adams,-6,17001,MISO_0004,0004
+833757,35.0,40.89,-90.66,235,United States,Illinois,Warren,-6,17187,MISO_0004,0004
+844296,30.0,39.81,-90.22,180,United States,Illinois,Morgan,-6,17137,MISO_0004,0004
+848938,2.0,40.89,-90.02,219,United States,Illinois,Knox,-6,17095,MISO_0004,0004
+853586,592.8,39.53,-89.82,204,United States,Illinois,Sangamon,-6,17167,MISO_0004,0004
+855434,50.0,40.17,-89.74,175,United States,Illinois,Mason,-6,17125,MISO_0004,0004
+865752,20.0,41.33,-89.3,153,United States,Illinois,Bureau,-6,17011,MISO_0004,0004
+865762,35.0,40.93,-89.3,208,United States,Illinois,Marshall,-6,17123,MISO_0004,0004
+867706,50.0,38.05,-89.22,131,United States,Illinois,Perry,-6,17145,MISO_0004,0004
+872296,2.0,41.21,-89.02,209,United States,Illinois,La Salle,-6,17099,MISO_0004,0004
+872297,2.0,41.17,-89.02,215,United States,Illinois,La Salle,-6,17099,MISO_0004,0004
+872338,250.0,39.53,-89.02,191,United States,Illinois,Shelby,-6,17173,MISO_0004,0004
+876068,2.0,37.73,-88.86,142,United States,Illinois,Williamson,-6,17199,MISO_0004,0004
+883308,250.0,38.73,-88.54,148,United States,Illinois,Clay,-6,17025,MISO_0004,0004
+889552,52.0,38.93,-88.26,165,United States,Illinois,Jasper,-6,17079,MISO_0004,0004
+893941,150.0,40.01,-88.06,207,United States,Illinois,Champaign,-6,17019,MISO_0004,0004

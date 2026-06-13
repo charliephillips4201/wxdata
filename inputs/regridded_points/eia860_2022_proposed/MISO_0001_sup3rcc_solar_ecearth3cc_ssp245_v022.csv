@@ -1,0 +1,51 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code,ba_code,ba_number
+376047,1.0,46.63848,-96.75,282,0,United States,Minnesota,Clay,-6.0,1,27027,MISO_0001,0001
+401431,15.2,46.32971,-94.3875,369,0,United States,Minnesota,Cass,-6.0,1,27021,MISO_0001,0001
+403672,49.9,46.30164,-96.046875,391,0,United States,Minnesota,Otter Tail,-6.0,1,27111,MISO_0001,0001
+458923,1.0,45.62796,-94.6125,378,0,United States,Minnesota,Stearns,-6.0,1,27145,MISO_0001,0001
+461214,1.0,45.59989,-94.86562,387,0,United States,Minnesota,Stearns,-6.0,1,27145,MISO_0001,0001
+470433,1.0,45.48761,-94.33125,332,0,United States,Minnesota,Stearns,-6.0,1,27145,MISO_0001,0001
+470485,1.0,45.48761,-92.86875,255,0,United States,Minnesota,Chisago,-6.0,1,27025,MISO_0001,0001
+470486,1.0,45.48761,-92.84062,284,0,United States,Minnesota,Chisago,-6.0,1,27025,MISO_0001,0001
+472731,1.0,45.45954,-94.3875,359,0,United States,Minnesota,Stearns,-6.0,1,27145,MISO_0001,0001
+472784,1.0,45.45954,-92.89687,272,0,United States,Minnesota,Chisago,-6.0,1,27025,MISO_0001,0001
+475044,1.0,45.43147,-94.02187,299,0,United States,Minnesota,Sherburne,-6.0,1,27141,MISO_0001,0001
+477387,1.0,45.4034,-92.8125,283,0,United States,Minnesota,Chisago,-6.0,1,27025,MISO_0001,0001
+477388,1.0,45.4034,-92.78438,284,0,United States,Minnesota,Chisago,-6.0,1,27025,MISO_0001,0001
+477391,1.0,45.4034,-92.7,282,0,United States,Minnesota,Chisago,-6.0,1,27025,MISO_0001,0001
+491160,1.0,45.234978,-93.57188,269,0,United States,Minnesota,Wright,-6.0,1,27171,MISO_0001,0001
+498019,1.0,45.15077,-94.725,370,0,United States,Minnesota,Meeker,-6.0,1,27093,MISO_0001,0001
+514092,1.0,44.954277,-95.484375,316,0,United States,Minnesota,Chippewa,-6.0,1,27023,MISO_0001,0001
+514142,1.0,44.954277,-94.078125,310,0,United States,Minnesota,McLeod,-6.0,1,27085,MISO_0001,0001
+516396,1.0,44.926205,-95.37187,323,0,United States,Minnesota,Chippewa,-6.0,1,27023,MISO_0001,0001
+518751,1.0,44.898136,-93.825,305,0,United States,Minnesota,Carver,-6.0,1,27019,MISO_0001,0001
+518779,1.0,44.898136,-93.0375,215,0,United States,Minnesota,Dakota,-6.0,1,27037,MISO_0001,0001
+525602,1.0,44.813923,-95.203125,327,0,United States,Minnesota,Renville,-6.0,1,27129,MISO_0001,0001
+527882,1.0,44.785854,-95.765625,325,0,United States,Minnesota,Yellow Medicine,-6.0,1,27173,MISO_0001,0001
+527944,1.0,44.785854,-94.02187,303,0,United States,Minnesota,McLeod,-6.0,1,27085,MISO_0001,0001
+530197,0.9,44.757782,-95.34375,320,0,United States,Minnesota,Renville,-6.0,1,27129,MISO_0001,0001
+539397,1.0,44.6455,-95.34375,322,0,United States,Minnesota,Redwood,-6.0,1,27127,MISO_0001,0001
+541688,1.0,44.61743,-95.59688,323,0,United States,Minnesota,Yellow Medicine,-6.0,1,27173,MISO_0001,0001
+548613,1.0,44.53322,-94.89375,306,0,United States,Minnesota,Renville,-6.0,1,27129,MISO_0001,0001
+548637,1.0,44.53322,-94.21875,301,0,United States,Minnesota,Sibley,-6.0,1,27143,MISO_0001,0001
+553207,2.0,44.47708,-95.0625,317,0,United States,Minnesota,Redwood,-6.0,1,27127,MISO_0001,0001
+555526,1.0,44.44901,-94.52812,313,0,United States,Minnesota,Nicollet,-6.0,1,27103,MISO_0001,0001
+555580,45.0,44.44901,-93.00938,286,0,United States,Minnesota,Goodhue,-6.0,1,27049,MISO_0001,0001
+557860,1.0,44.42094,-93.57188,324,0,United States,Minnesota,Le Sueur,-6.0,1,27079,MISO_0001,0001
+557875,1.0,44.42094,-93.15,325,0,United States,Minnesota,Rice,-6.0,1,27131,MISO_0001,0001
+560196,1.0,44.39287,-92.55937,350,0,United States,Minnesota,Goodhue,-6.0,1,27049,MISO_0001,0001
+562515,1.0,44.3648,-92.025,216,0,United States,Minnesota,Wabasha,-6.0,1,27157,MISO_0001,0001
+564724,1.0,44.33673,-94.58437,305,0,United States,Minnesota,Brown,-6.0,1,27015,MISO_0001,0001
+567116,1.0,44.30866,-91.99687,218,0,United States,Minnesota,Wabasha,-6.0,1,27157,MISO_0001,0001
+569397,1.0,44.28059,-92.53125,315,0,United States,Minnesota,Wabasha,-6.0,1,27157,MISO_0001,0001
+571634,1.0,44.25252,-94.30312,287,0,United States,Minnesota,Nicollet,-6.0,1,27103,MISO_0001,0001
+573946,2.0,44.22445,-93.96562,297,0,United States,Minnesota,Blue Earth,-6.0,1,27013,MISO_0001,0001
+574003,1.0,44.22445,-92.3625,244,0,United States,Minnesota,Wabasha,-6.0,1,27157,MISO_0001,0001
+576274,1.0,44.19638,-93.17812,359,0,United States,Minnesota,Steele,-6.0,1,27147,MISO_0001,0001
+580895,1.0,44.14024,-92.5875,332,0,United States,Minnesota,Olmsted,-6.0,1,27109,MISO_0001,0001
+583170,1.0,44.11217,-93.29063,343,0,United States,Minnesota,Steele,-6.0,1,27147,MISO_0001,0001
+583218,1.0,44.11217,-91.94063,363,0,United States,Minnesota,Winona,-6.0,1,27169,MISO_0001,0001
+585461,1.0,44.0841,-93.54375,344,0,United States,Minnesota,Waseca,-6.0,1,27161,MISO_0001,0001
+587791,1.0,44.05603,-92.7,378,0,United States,Minnesota,Dodge,-6.0,1,27039,MISO_0001,0001
+594578,1.0,43.97182,-95.87813,525,0,United States,Minnesota,Murray,-6.0,1,27101,MISO_0001,0001
+594663,1.0,43.97182,-93.4875,359,0,United States,Minnesota,Waseca,-6.0,1,27161,MISO_0001,0001

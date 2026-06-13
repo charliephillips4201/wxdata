@@ -1,0 +1,9 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+393453,90.0,35.57,-108.9,2019,United States,New Mexico,McKinley,-7,35031
+404788,100.0,36.77,-108.38,1616,United States,New Mexico,San Juan,-7,35045
+428941,140.0,36.25,-107.3,2073,United States,New Mexico,Rio Arriba,-7,35039
+438972,140.0,35.29,-106.86,1899,United States,New Mexico,Sandoval,-7,35043
+438974,100.0,35.21,-106.86,1829,United States,New Mexico,Bernalillo,-7,35001
+439917,5.0,34.65,-106.82,1544,United States,New Mexico,Valencia,-7,35061
+439918,5.0,34.61,-106.82,1545,United States,New Mexico,Valencia,-7,35061
+473464,10.8,36.97,-105.42,2636,United States,New Mexico,Taos,-7,35055

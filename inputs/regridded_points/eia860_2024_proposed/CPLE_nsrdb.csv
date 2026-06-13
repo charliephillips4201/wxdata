@@ -1,0 +1,21 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+1061331,60.0,34.25,-80.14,61,United States,South Carolina,Lee,-5,45061
+1062274,75.0,34.45,-80.1,122,United States,South Carolina,Darlington,-5,45031
+1063220,124.9,34.41,-80.06,80,United States,South Carolina,Darlington,-5,45031
+1064175,74.9,34.37,-80.02,60,United States,South Carolina,Darlington,-5,45031
+1065130,74.9,34.45,-79.98,65,United States,South Carolina,Darlington,-5,45031
+1066113,74.9,33.69,-79.94,20,United States,South Carolina,Williamsburg,-5,45089
+1067996,74.9,34.65,-79.86,31,United States,South Carolina,Chesterfield,-5,45025
+1068001,74.9,34.45,-79.86,52,United States,South Carolina,Darlington,-5,45031
+1075544,75.0,34.73,-79.54,64,United States,North Carolina,Scotland,-5,37165
+1077365,80.0,34.85,-79.46,78,United States,North Carolina,Scotland,-5,37165
+1078287,16.0,34.45,-79.42,41,United States,South Carolina,Dillon,-5,45033
+1078294,9.6,34.17,-79.42,17,United States,South Carolina,Marion,-5,45067
+1079202,65.0,34.33,-79.38,32,United States,South Carolina,Dillon,-5,45033
+1081029,2.0,34.21,-79.3,26,United States,South Carolina,Marion,-5,45067
+1081951,2.0,34.25,-79.26,25,United States,South Carolina,Marion,-5,45067
+1089684,80.0,34.61,-78.94,39,United States,North Carolina,Robeson,-5,37155
+1094623,1.0,35.81,-78.74,141,United States,North Carolina,Wake,-5,37183
+1111800,80.0,35.37,-78.1,28,United States,North Carolina,Wayne,-5,37191
+1139141,80.0,34.97,-77.22,9,United States,North Carolina,Jones,-5,37103
+1142928,5.0,35.49,-77.1,12,United States,North Carolina,Beaufort,-5,37013

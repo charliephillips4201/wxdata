@@ -1,0 +1,29 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+501798,100.7,45.094627,-117.81563,1045,0,United States,Oregon,Union,-8.0,1,41061
+557017,10.0,44.420944,-117.28125,1137,0,United States,Oregon,Baker,-8.0,1,41001
+557018,10.0,44.420944,-117.25313,1315,0,United States,Oregon,Baker,-8.0,1,41001
+559317,13.0,44.392876,-117.28125,1140,0,United States,Oregon,Baker,-8.0,1,41001
+561615,10.0,44.364807,-117.3375,1104,0,United States,Oregon,Baker,-8.0,1,41001
+561616,10.0,44.364807,-117.30937,835,0,United States,Oregon,Baker,-8.0,1,41001
+669781,44.0,43.045513,-115.48125,965,0,United States,Idaho,Elmore,-7.0,1,16039
+669782,46.0,43.045513,-115.453125,973,0,United States,Idaho,Elmore,-7.0,1,16039
+669783,23.0,43.045513,-115.425,975,0,United States,Idaho,Elmore,-7.0,1,16039
+672082,44.0,43.01744,-115.453125,954,0,United States,Idaho,Elmore,-7.0,1,16039
+672084,23.0,43.01744,-115.39687,957,0,United States,Idaho,Elmore,-7.0,1,16039
+674384,22.4,42.989372,-115.39687,948,0,United States,Idaho,Elmore,-7.0,1,16039
+681298,16.8,42.905163,-115.00313,873,0,United States,Idaho,Twin Falls,-7.0,1,16083
+683597,58.9,42.87709,-115.03125,995,0,United States,Idaho,Twin Falls,-7.0,1,16083
+683599,12.0,42.87709,-114.975,1015,0,United States,Idaho,Twin Falls,-7.0,1,16083
+685897,8.4,42.849022,-115.03125,1047,0,United States,Idaho,Twin Falls,-7.0,1,16083
+685898,13.5,42.849022,-115.00313,1023,0,United States,Idaho,Twin Falls,-7.0,1,16083
+685899,10.5,42.849022,-114.975,1033,0,United States,Idaho,Twin Falls,-7.0,1,16083
+685900,10.5,42.849022,-114.94688,1040,0,United States,Idaho,Twin Falls,-7.0,1,16083
+688196,22.5,42.820953,-115.05937,1029,0,United States,Idaho,Elmore,-7.0,1,16039
+688198,21.0,42.820953,-115.00313,1058,0,United States,Idaho,Twin Falls,-7.0,1,16083
+690498,10.5,42.79288,-115.00313,1046,0,United States,Idaho,Twin Falls,-7.0,1,16083
+692799,21.0,42.764812,-114.975,1065,0,United States,Idaho,Twin Falls,-7.0,1,16083
+699698,21.0,42.680603,-115.00313,1135,0,United States,Idaho,Twin Falls,-7.0,1,16083
+699773,79.2,42.680603,-112.89375,1443,0,United States,Idaho,Power,-7.0,1,16077
+715836,21.3,42.48411,-113.93437,1365,0,United States,Idaho,Cassia,-7.0,1,16031
+718133,19.5,42.45604,-114.01875,1399,0,United States,Idaho,Cassia,-7.0,1,16031
+720436,12.0,42.42797,-113.93437,1330,0,United States,Idaho,Cassia,-7.0,1,16031

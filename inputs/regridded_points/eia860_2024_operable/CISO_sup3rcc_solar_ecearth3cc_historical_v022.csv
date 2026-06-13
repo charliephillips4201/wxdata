@@ -1,0 +1,579 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code
+835170,3.0,41.02447,-121.41563,988,0,United States,California,Shasta,-8.0,1,06089
+839674,2.2,40.96833,-124.11562,35,0,United States,California,Humboldt,-8.0,1,06023
+888111,7.6,40.37885,-120.2625,1238,0,United States,California,Lassen,-8.0,1,06035
+906516,2.5,40.15429,-120.12187,1244,0,United States,California,Lassen,-8.0,1,06035
+908742,8.4,40.12622,-122.203125,89,0,United States,California,Tehama,-8.0,1,06103
+940956,1.7,39.73324,-121.80937,73,0,United States,California,Butte,-8.0,1,06007
+947862,3.5,39.64903,-121.640625,97,0,United States,California,Butte,-8.0,1,06007
+970860,1.0,39.36833,-121.69688,30,0,United States,California,Butte,-8.0,1,06007
+970861,2.5,39.36833,-121.66875,29,0,United States,California,Butte,-8.0,1,06007
+977761,1.3,39.28412,-121.66875,25,0,United States,California,Sutter,-8.0,1,06101
+1012272,3.0,38.86307,-121.359375,30,0,United States,California,Placer,-8.0,1,06061
+1019113,2.5,38.77886,-123.01875,179,0,United States,California,Sonoma,-8.0,1,06097
+1021415,1.2,38.75079,-122.9625,92,0,United States,California,Sonoma,-8.0,1,06097
+1026059,2.3,38.69465,-121.725,11,0,United States,California,Yolo,-8.0,1,06113
+1026064,7.0,38.69465,-121.58437,9,0,United States,California,Sacramento,-8.0,1,06067
+1026091,1.5,38.69465,-120.825,546,0,United States,California,El Dorado,-8.0,1,06017
+1028359,2.0,38.66658,-121.725,11,0,United States,California,Yolo,-8.0,1,06113
+1030683,1.5,38.63851,-121.05,242,0,United States,California,El Dorado,-8.0,1,06017
+1030685,1.3,38.63851,-120.99375,323,0,United States,California,El Dorado,-8.0,1,06017
+1032983,1.0,38.61044,-121.05,160,0,United States,California,El Dorado,-8.0,1,06017
+1035218,3.0,38.58237,-122.87813,31,0,United States,California,Sonoma,-8.0,1,06097
+1037557,2.5,38.5543,-121.78125,19,0,United States,California,Yolo,-8.0,1,06113
+1037558,13.0,38.5543,-121.75313,17,0,United States,California,Yolo,-8.0,1,06113
+1039820,1.5,38.52623,-122.82188,26,0,United States,California,Sonoma,-8.0,1,06097
+1039849,5.0,38.52623,-122.00625,56,0,United States,California,Yolo,-8.0,1,06113
+1042122,1.3,38.49816,-122.765625,42,0,United States,California,Sonoma,-8.0,1,06097
+1042132,1.4,38.49816,-122.484375,105,0,United States,California,Napa,-8.0,1,06055
+1042160,4.0,38.49816,-121.69688,11,0,United States,California,Solano,-8.0,1,06095
+1042171,1.0,38.49816,-121.3875,14,0,United States,California,Sacramento,-8.0,1,06067
+1044424,1.2,38.47009,-122.70937,83,0,United States,California,Sonoma,-8.0,1,06097
+1049051,1.0,38.41395,-121.95,34,0,United States,California,Solano,-8.0,1,06095
+1049052,2.0,38.41395,-121.921875,28,0,United States,California,Solano,-8.0,1,06095
+1051351,8.6,38.38588,-121.95,30,0,United States,California,Solano,-8.0,1,06095
+1055950,1.1,38.32974,-121.97813,45,0,United States,California,Solano,-8.0,1,06095
+1058250,1.0,38.30167,-121.97813,46,0,United States,California,Solano,-8.0,1,06095
+1060523,2.0,38.2736,-122.7375,80,0,United States,California,Sonoma,-8.0,1,06097
+1062839,2.0,38.24553,-122.2875,5,0,United States,California,Napa,-8.0,1,06055
+1062846,1.0,38.24553,-122.09062,17,0,United States,California,Solano,-8.0,1,06095
+1065130,1.0,38.21746,-122.54063,105,0,United States,California,Sonoma,-8.0,1,06097
+1067426,1.0,38.18939,-122.65312,114,0,United States,California,Sonoma,-8.0,1,06097
+1067440,1.1,38.18939,-122.25938,18,0,United States,California,Napa,-8.0,1,06055
+1069729,3.0,38.16132,-122.56875,2,0,United States,California,Marin,-8.0,1,06041
+1069742,3.0,38.16132,-122.203125,187,0,United States,California,Napa,-8.0,1,06055
+1072029,1.0,38.13325,-122.56875,31,0,United States,California,Marin,-8.0,1,06041
+1072041,6.3,38.13325,-122.23125,32,0,United States,California,Solano,-8.0,1,06095
+1072079,1.5,38.13325,-121.1625,28,0,United States,California,San Joaquin,-8.0,1,06077
+1072080,1.0,38.13325,-121.13438,30,0,United States,California,San Joaquin,-8.0,1,06077
+1074344,5.0,38.10518,-122.14687,73,0,United States,California,Solano,-8.0,1,06095
+1081239,2.3,38.02097,-122.2875,3,0,United States,California,Contra Costa,-8.0,1,06013
+1081240,30.2,38.02097,-122.25938,16,0,United States,California,Contra Costa,-8.0,1,06013
+1081254,19.2,38.02097,-121.86562,6,0,United States,California,Contra Costa,-8.0,1,06013
+1083558,1.5,37.9929,-121.75313,25,0,United States,California,Contra Costa,-8.0,1,06013
+1083560,1.0,37.9929,-121.69688,4,0,United States,California,Contra Costa,-8.0,1,06013
+1083574,4.5,37.9929,-121.30312,8,0,United States,California,San Joaquin,-8.0,1,06077
+1085859,0.9,37.96483,-121.725,28,0,United States,California,Contra Costa,-8.0,1,06013
+1088136,10.5,37.93676,-122.37187,3,0,United States,California,Contra Costa,-8.0,1,06013
+1090437,2.2,37.90869,-122.34375,5,0,United States,California,Contra Costa,-8.0,1,06013
+1090458,1.3,37.90869,-121.75313,72,0,United States,California,Contra Costa,-8.0,1,06013
+1090476,1.0,37.90869,-121.24687,9,0,United States,California,San Joaquin,-8.0,1,06077
+1090478,3.7,37.90869,-121.19063,14,0,United States,California,San Joaquin,-8.0,1,06077
+1092802,1.5,37.88062,-120.515625,314,0,United States,California,Tuolumne,-8.0,1,06109
+1092804,3.6,37.88062,-120.45937,364,0,United States,California,Tuolumne,-8.0,1,06109
+1095063,5.0,37.85255,-121.6125,4,0,United States,California,Contra Costa,-8.0,1,06013
+1095077,1.0,37.85255,-121.21875,11,0,United States,California,San Joaquin,-8.0,1,06077
+1095084,1.0,37.85255,-121.02187,32,0,United States,California,San Joaquin,-8.0,1,06077
+1095089,1.6,37.85255,-120.88125,65,0,United States,California,Stanislaus,-8.0,1,06099
+1099678,1.5,37.79641,-121.19063,15,0,United States,California,San Joaquin,-8.0,1,06077
+1101950,1.0,37.76834,-121.97813,162,0,United States,California,Contra Costa,-8.0,1,06013
+1101951,2.0,37.76834,-121.95,158,0,United States,California,Contra Costa,-8.0,1,06013
+1104232,4.5,37.74027,-122.484375,62,0,United States,California,San Francisco,-8.0,1,06075
+1104266,2.4,37.74027,-121.52812,48,0,United States,California,San Joaquin,-8.0,1,06077
+1104267,1.0,37.74027,-121.5,27,0,United States,California,San Joaquin,-8.0,1,06077
+1104285,25.0,37.74027,-120.99375,35,0,United States,California,Stanislaus,-8.0,1,06099
+1106544,2.0,37.7122,-122.14687,16,0,United States,California,Alameda,-8.0,1,06001
+1106553,1.5,37.7122,-121.89375,112,0,United States,California,Alameda,-8.0,1,06001
+1106560,1.2,37.7122,-121.69688,193,0,United States,California,Alameda,-8.0,1,06001
+1106566,3.0,37.7122,-121.52812,86,0,United States,California,San Joaquin,-8.0,1,06077
+1108859,3.3,37.68413,-121.725,179,0,United States,California,Alameda,-8.0,1,06001
+1113434,3.0999999999999996,37.62799,-122.42812,54,0,United States,California,San Mateo,-8.0,1,06081
+1113444,1.6,37.62799,-122.14687,-3,0,United States,California,Alameda,-8.0,1,06001
+1118039,1.1,37.57185,-122.2875,0,1,United States,nan,nan,-8.0,1,
+1124951,1.3,37.48764,-121.95,4,0,United States,California,Alameda,-8.0,1,06001
+1124952,1.4,37.48764,-121.921875,30,0,United States,California,Alameda,-8.0,1,06001
+1129544,3.4,37.4315,-122.14687,12,0,United States,California,Santa Clara,-8.0,1,06085
+1131844,1.3,37.403427,-122.14687,39,0,United States,California,Santa Clara,-8.0,1,06085
+1131849,1.6,37.403427,-122.00625,4,0,United States,California,Santa Clara,-8.0,1,06085
+1131879,190.0,37.403427,-121.1625,104,0,United States,California,Stanislaus,-8.0,1,06099
+1134180,40.0,37.37536,-121.13438,77,0,United States,California,Stanislaus,-8.0,1,06099
+1134205,5.5,37.37536,-120.43125,74,0,United States,California,Merced,-8.0,1,06047
+1136453,1.7,37.347286,-121.89375,24,0,United States,California,Santa Clara,-8.0,1,06085
+1136495,2.0,37.347286,-120.7125,39,0,United States,California,Merced,-8.0,1,06047
+1136502,1.5,37.347286,-120.515625,53,0,United States,California,Merced,-8.0,1,06047
+1138749,14.4,37.319218,-122.00625,57,0,United States,California,Santa Clara,-8.0,1,06085
+1141056,2.2,37.291145,-121.80937,73,0,United States,California,Santa Clara,-8.0,1,06085
+1143349,2.7,37.263077,-122.00625,112,0,United States,California,Santa Clara,-8.0,1,06085
+1143354,1.7,37.263077,-121.86562,55,0,United States,California,Santa Clara,-8.0,1,06085
+1143398,1.5,37.263077,-120.62813,36,0,United States,California,Merced,-8.0,1,06047
+1143403,3.0,37.263077,-120.4875,49,0,United States,California,Merced,-8.0,1,06047
+1145659,3.1,37.235004,-121.725,356,0,United States,California,Santa Clara,-8.0,1,06085
+1145681,40.0,37.235004,-121.10625,74,0,United States,California,Stanislaus,-8.0,1,06099
+1154883,108.0,37.122723,-121.05,62,0,United States,California,Merced,-8.0,1,06047
+1154909,20.0,37.122723,-120.31875,66,0,United States,California,Madera,-8.0,1,06039
+1154910,1.0,37.122723,-120.29063,70,0,United States,California,Madera,-8.0,1,06039
+1154914,7.6,37.122723,-120.17812,87,0,United States,California,Madera,-8.0,1,06039
+1157198,1.0,37.094654,-120.62813,32,0,United States,California,Merced,-8.0,1,06047
+1157215,4.3,37.094654,-120.15,87,0,United States,California,Madera,-8.0,1,06039
+1159497,1.5,37.06658,-120.65625,32,0,United States,California,Merced,-8.0,1,06047
+1159498,1.5,37.06658,-120.62813,33,0,United States,California,Merced,-8.0,1,06047
+1159514,1.5,37.06658,-120.17812,78,0,United States,California,Madera,-8.0,1,06039
+1164047,2.0,37.01044,-122.0625,305,0,United States,California,Santa Cruz,-8.0,1,06087
+1164064,1.4,37.01044,-121.58437,70,0,United States,California,Santa Clara,-8.0,1,06085
+1164086,200.0,37.01044,-120.96562,144,0,United States,California,Merced,-8.0,1,06047
+1166352,2.4,36.982372,-121.921875,45,0,United States,California,Santa Cruz,-8.0,1,06087
+1166389,3.0,36.982372,-120.88125,66,0,United States,California,Merced,-8.0,1,06047
+1166398,1.0,36.982372,-120.62813,36,0,United States,California,Merced,-8.0,1,06047
+1166409,5.0,36.982372,-120.31875,52,0,United States,California,Madera,-8.0,1,06039
+1168715,1.0,36.9543,-120.15,71,0,United States,California,Madera,-8.0,1,06039
+1168718,3.0,36.9543,-120.06563,83,0,United States,California,Madera,-8.0,1,06039
+1168719,2.2,36.9543,-120.0375,84,0,United States,California,Madera,-8.0,1,06039
+1168722,50.0,36.9543,-119.953125,96,0,United States,California,Madera,-8.0,1,06039
+1170991,20.0,36.92623,-120.825,72,0,United States,California,Merced,-8.0,1,06047
+1171021,4.3,36.92623,-119.98125,87,0,United States,California,Madera,-8.0,1,06039
+1173330,2.2,36.89816,-119.72813,122,0,United States,California,Fresno,-8.0,1,06019
+1175563,4.4,36.87009,-121.6125,140,0,United States,California,San Benito,-8.0,1,06069
+1175569,1.0,36.87009,-121.44375,104,0,United States,California,San Benito,-8.0,1,06069
+1175570,1.5,36.87009,-121.41563,80,0,United States,California,San Benito,-8.0,1,06069
+1175597,20.0,36.87009,-120.65625,53,0,United States,California,Fresno,-8.0,1,06019
+1177870,1.5,36.84202,-121.41563,87,0,United States,California,San Benito,-8.0,1,06069
+1177909,5.4,36.84202,-120.31875,49,0,United States,California,Madera,-8.0,1,06039
+1180209,5.0,36.81395,-120.31875,49,0,United States,California,Madera,-8.0,1,06039
+1180227,1.2,36.81395,-119.8125,103,0,United States,California,Fresno,-8.0,1,06019
+1180228,1.2,36.81395,-119.78438,101,0,United States,California,Fresno,-8.0,1,06019
+1180230,1.0,36.81395,-119.72813,106,0,United States,California,Fresno,-8.0,1,06019
+1180232,1.0,36.81395,-119.671875,116,0,United States,California,Fresno,-8.0,1,06019
+1182531,2.4,36.78588,-119.7,105,0,United States,California,Fresno,-8.0,1,06019
+1182533,1.0,36.78588,-119.64375,112,0,United States,California,Fresno,-8.0,1,06019
+1184807,5.0,36.75781,-120.375,51,0,United States,California,Fresno,-8.0,1,06019
+1184827,2.2,36.75781,-119.8125,93,0,United States,California,Fresno,-8.0,1,06019
+1187057,1.0,36.72974,-121.78125,1,0,United States,California,Monterey,-8.0,1,06053
+1187099,1.0,36.72974,-120.6,99,0,United States,California,Fresno,-8.0,1,06019
+1187105,5.0,36.72974,-120.43125,63,0,United States,California,Fresno,-8.0,1,06019
+1187106,221.6,36.72974,-120.40312,56,0,United States,California,Fresno,-8.0,1,06019
+1187128,2.0,36.72974,-119.78438,92,0,United States,California,Fresno,-8.0,1,06019
+1187130,1.5,36.72974,-119.72813,95,0,United States,California,Fresno,-8.0,1,06019
+1189424,10.0,36.70167,-119.89687,77,0,United States,California,Fresno,-8.0,1,06019
+1189429,1.5,36.70167,-119.75625,90,0,United States,California,Fresno,-8.0,1,06019
+1191728,1.5,36.6736,-119.78438,86,0,United States,California,Fresno,-8.0,1,06019
+1191730,2.8,36.6736,-119.72813,93,0,United States,California,Fresno,-8.0,1,06019
+1191741,1.2,36.6736,-119.41875,121,0,United States,California,Fresno,-8.0,1,06019
+1194012,1.3,36.64553,-120.234375,50,0,United States,California,Fresno,-8.0,1,06019
+1194014,3.5,36.64553,-120.17812,52,0,United States,California,Fresno,-8.0,1,06019
+1194035,4.0,36.64553,-119.5875,104,0,United States,California,Fresno,-8.0,1,06019
+1196262,1.7,36.61746,-121.640625,16,0,United States,California,Monterey,-8.0,1,06053
+1196289,140.0,36.61746,-120.88125,403,0,United States,California,San Benito,-8.0,1,06069
+1196307,200.0,36.61746,-120.375,55,0,United States,California,Fresno,-8.0,1,06019
+1196310,19.0,36.61746,-120.29063,50,0,United States,California,Fresno,-8.0,1,06019
+1196317,3.0,36.61746,-120.09375,58,0,United States,California,Fresno,-8.0,1,06019
+1196332,2.9,36.61746,-119.671875,94,0,United States,California,Fresno,-8.0,1,06019
+1196340,2.6,36.61746,-119.44688,109,0,United States,California,Fresno,-8.0,1,06019
+1198606,205.3,36.58939,-120.40312,64,0,United States,California,Fresno,-8.0,1,06019
+1198607,402.5,36.58939,-120.375,59,0,United States,California,Fresno,-8.0,1,06019
+1198639,1.4,36.58939,-119.475,105,0,United States,California,Fresno,-8.0,1,06019
+1200908,9.0,36.56132,-120.34688,67,0,United States,California,Fresno,-8.0,1,06019
+1203209,30.0,36.53325,-120.31875,77,0,United States,California,Fresno,-8.0,1,06019
+1203215,21.3,36.53325,-120.15,56,0,United States,California,Fresno,-8.0,1,06019
+1203217,20.0,36.53325,-120.09375,57,0,United States,California,Fresno,-8.0,1,06019
+1203241,2.0,36.53325,-119.41875,100,0,United States,California,Tulare,-8.0,1,06107
+1205517,2.4,36.50518,-120.09375,58,0,United States,California,Fresno,-8.0,1,06019
+1205537,3.7,36.50518,-119.53125,92,0,United States,California,Tulare,-8.0,1,06107
+1205539,1.6,36.50518,-119.475,94,0,United States,California,Tulare,-8.0,1,06107
+1205645,103.5,36.50518,-116.49375,703,0,United States,Nevada,Nye,-8.0,1,32023
+1207771,4.9,36.47711,-121.3875,79,0,United States,California,Monterey,-8.0,1,06053
+1207844,1.0,36.47711,-119.33437,98,0,United States,California,Tulare,-8.0,1,06107
+1210107,2.1,36.44904,-120.375,129,0,United States,California,Fresno,-8.0,1,06019
+1210119,3.4,36.44904,-120.0375,61,0,United States,California,Fresno,-8.0,1,06019
+1210129,1.5,36.44904,-119.75625,75,0,United States,California,Fresno,-8.0,1,06019
+1210145,2.9000000000000004,36.44904,-119.30625,99,0,United States,California,Tulare,-8.0,1,06107
+1212408,20.0,36.42097,-120.34688,132,0,United States,California,Fresno,-8.0,1,06019
+1212436,1.1,36.42097,-119.55937,83,0,United States,California,Kings,-8.0,1,06031
+1214712,60.0,36.3929,-120.234375,81,0,United States,California,Fresno,-8.0,1,06019
+1214716,20.0,36.3929,-120.12187,75,0,United States,California,Fresno,-8.0,1,06019
+1214717,15.0,36.3929,-120.09375,71,0,United States,California,Fresno,-8.0,1,06019
+1214743,3.3,36.3929,-119.3625,94,0,United States,California,Tulare,-8.0,1,06107
+1214747,3.5,36.3929,-119.25,108,0,United States,California,Tulare,-8.0,1,06107
+1217015,20.0,36.36483,-120.15,81,0,United States,California,Fresno,-8.0,1,06019
+1217016,15.0,36.36483,-120.12187,80,0,United States,California,Fresno,-8.0,1,06019
+1217041,4.0,36.36483,-119.41875,89,0,United States,California,Tulare,-8.0,1,06107
+1217042,3.5,36.36483,-119.390625,92,0,United States,California,Tulare,-8.0,1,06107
+1219342,1.3,36.33676,-119.390625,91,0,United States,California,Tulare,-8.0,1,06107
+1219345,1.5,36.33676,-119.30625,103,0,United States,California,Tulare,-8.0,1,06107
+1221627,7.9,36.30869,-119.8125,65,0,United States,California,Kings,-8.0,1,06031
+1221634,3.0,36.30869,-119.61562,74,0,United States,California,Kings,-8.0,1,06031
+1221638,2.9,36.30869,-119.50313,79,0,United States,California,Kings,-8.0,1,06031
+1221643,1.0,36.30869,-119.3625,94,0,United States,California,Tulare,-8.0,1,06107
+1221647,3.0,36.30869,-119.25,106,0,United States,California,Tulare,-8.0,1,06107
+1223920,1.0,36.28062,-120.00938,81,0,United States,California,Fresno,-8.0,1,06019
+1223933,2.6,36.28062,-119.64375,70,0,United States,California,Kings,-8.0,1,06031
+1223937,2.9,36.28062,-119.53125,76,0,United States,California,Kings,-8.0,1,06031
+1223945,1.1,36.28062,-119.30625,100,0,United States,California,Tulare,-8.0,1,06107
+1223951,3.5,36.28062,-119.1375,118,0,United States,California,Tulare,-8.0,1,06107
+1226212,1.3,36.25255,-120.234375,138,0,United States,California,Fresno,-8.0,1,06019
+1226224,131.0,36.25255,-119.89687,67,0,United States,California,Kings,-8.0,1,06031
+1226226,20.0,36.25255,-119.84062,62,0,United States,California,Kings,-8.0,1,06031
+1226228,1.5,36.25255,-119.78438,64,0,United States,California,Kings,-8.0,1,06031
+1226235,4.0,36.25255,-119.5875,70,0,United States,California,Kings,-8.0,1,06031
+1226292,4.0,36.25255,-117.984375,1134,0,United States,California,Inyo,-8.0,1,06027
+1228524,591.9,36.22448,-119.89687,67,0,United States,California,Kings,-8.0,1,06031
+1228526,20.0,36.22448,-119.84062,62,0,United States,California,Kings,-8.0,1,06031
+1228527,115.5,36.22448,-119.8125,61,0,United States,California,Kings,-8.0,1,06031
+1228551,4.0,36.22448,-119.1375,106,0,United States,California,Tulare,-8.0,1,06107
+1230824,250.0,36.19641,-119.89687,67,0,United States,California,Kings,-8.0,1,06031
+1230841,3.0,36.19641,-119.41875,79,0,United States,California,Tulare,-8.0,1,06107
+1230843,3.4,36.19641,-119.3625,85,0,United States,California,Tulare,-8.0,1,06107
+1230852,4.5,36.19641,-119.109375,113,0,United States,California,Tulare,-8.0,1,06107
+1233084,4.0,36.16834,-121.02187,184,0,United States,California,Monterey,-8.0,1,06053
+1233116,20.0,36.16834,-120.12187,119,0,United States,California,Fresno,-8.0,1,06019
+1233119,20.0,36.16834,-120.0375,93,0,United States,California,Fresno,-8.0,1,06019
+1233124,400.6,36.16834,-119.89687,67,0,United States,California,Kings,-8.0,1,06031
+1233133,20.0,36.16834,-119.64375,62,0,United States,California,Kings,-8.0,1,06031
+1233136,4.1,36.16834,-119.55937,64,0,United States,California,Kings,-8.0,1,06031
+1235411,2.0,36.14027,-120.2625,174,0,United States,California,Fresno,-8.0,1,06019
+1235412,1.2,36.14027,-120.234375,186,0,United States,California,Fresno,-8.0,1,06019
+1235413,2.0,36.14027,-120.20625,185,0,United States,California,Fresno,-8.0,1,06019
+1235416,10.0,36.14027,-120.12187,124,0,United States,California,Fresno,-8.0,1,06019
+1235417,150.0,36.14027,-120.09375,107,0,United States,California,Fresno,-8.0,1,06019
+1235418,18.0,36.14027,-120.06563,98,0,United States,California,Fresno,-8.0,1,06019
+1235435,39.8,36.14027,-119.5875,63,0,United States,California,Kings,-8.0,1,06031
+1235436,54.0,36.14027,-119.55937,62,0,United States,California,Kings,-8.0,1,06031
+1237736,1.1,36.1122,-119.55937,63,0,United States,California,Kings,-8.0,1,06031
+1237740,1.2,36.1122,-119.44688,69,0,United States,California,Tulare,-8.0,1,06107
+1237754,3.5,36.1122,-119.05312,126,0,United States,California,Tulare,-8.0,1,06107
+1242322,20.0,36.05606,-119.953125,64,0,United States,California,Kings,-8.0,1,06031
+1242336,5.0,36.05606,-119.55937,55,0,United States,California,Kings,-8.0,1,06031
+1242345,6.300000000000001,36.05606,-119.30625,83,0,United States,California,Tulare,-8.0,1,06107
+1242355,3.0,36.05606,-119.025,139,0,United States,California,Tulare,-8.0,1,06107
+1244642,1.0,36.02799,-119.390625,71,0,United States,California,Tulare,-8.0,1,06107
+1244653,5.0,36.02799,-119.08125,129,0,United States,California,Tulare,-8.0,1,06107
+1244654,1.1,36.02799,-119.05312,136,0,United States,California,Tulare,-8.0,1,06107
+1246915,15.8,35.99992,-120.15,235,0,United States,California,Kings,-8.0,1,06031
+1246916,6.0,35.99992,-120.12187,245,0,United States,California,Kings,-8.0,1,06031
+1246939,3.0,35.99992,-119.475,61,0,United States,California,Tulare,-8.0,1,06107
+1249216,39.0,35.97185,-120.12187,234,0,United States,California,Kings,-8.0,1,06031
+1249242,1.2,35.97185,-119.390625,69,0,United States,California,Tulare,-8.0,1,06107
+1253840,20.0,35.91571,-119.44688,61,0,United States,California,Tulare,-8.0,1,06107
+1256138,20.2,35.88764,-119.50313,62,0,United States,California,Tulare,-8.0,1,06107
+1256140,50.0,35.88764,-119.44688,62,0,United States,California,Tulare,-8.0,1,06107
+1256154,19.8,35.88764,-119.05312,164,0,United States,California,Tulare,-8.0,1,06107
+1258439,20.0,35.85957,-119.475,62,0,United States,California,Tulare,-8.0,1,06107
+1258453,20.0,35.85957,-119.08125,148,0,United States,California,Tulare,-8.0,1,06107
+1258455,20.0,35.85957,-119.025,173,0,United States,California,Tulare,-8.0,1,06107
+1260753,20.0,35.8315,-119.08125,157,0,United States,California,Tulare,-8.0,1,06107
+1260754,104.8,35.8315,-119.05312,167,0,United States,California,Tulare,-8.0,1,06107
+1263040,20.0,35.80343,-119.44688,63,0,United States,California,Tulare,-8.0,1,06107
+1263052,1.0,35.80343,-119.109375,156,0,United States,California,Tulare,-8.0,1,06107
+1263115,2.0,35.80343,-117.3375,501,0,United States,California,Inyo,-8.0,1,06027
+1265325,3.5,35.77536,-119.86875,103,0,United States,California,Kern,-8.0,1,06029
+1265345,7.0,35.77536,-119.30625,80,0,United States,California,Kern,-8.0,1,06029
+1265498,58.0,35.77536,-115.00313,574,0,United States,Nevada,Clark,-8.0,1,32003
+1265499,247.6,35.77536,-114.975,576,0,United States,Nevada,Clark,-8.0,1,32003
+1267596,1.1,35.74729,-120.68437,207,0,United States,California,San Luis Obispo,-8.0,1,06079
+1267644,1.0,35.74729,-119.33437,80,0,United States,California,Kern,-8.0,1,06029
+1269924,20.0,35.71922,-119.89687,141,0,United States,California,Kern,-8.0,1,06029
+1269927,15.0,35.71922,-119.8125,109,0,United States,California,Kern,-8.0,1,06029
+1269929,5.0,35.71922,-119.75625,74,0,United States,California,Kern,-8.0,1,06029
+1269941,3.1,35.71922,-119.41875,73,0,United States,California,Kern,-8.0,1,06029
+1272198,3.0,35.69115,-120.62813,247,0,United States,California,San Luis Obispo,-8.0,1,06079
+1272303,11.1,35.69115,-117.675,672,0,United States,California,Kern,-8.0,1,06029
+1274500,1.1,35.66308,-120.57188,279,0,United States,California,San Luis Obispo,-8.0,1,06079
+1274521,3.0,35.66308,-119.98125,199,0,United States,California,Kern,-8.0,1,06029
+1274525,17.1,35.66308,-119.86875,174,0,United States,California,Kern,-8.0,1,06029
+1274526,1.9,35.66308,-119.84062,156,0,United States,California,Kern,-8.0,1,06029
+1274598,31.799999999999997,35.66308,-117.81563,731,0,United States,California,Kern,-8.0,1,06029
+1276830,1.5,35.63501,-119.72813,112,0,United States,California,Kern,-8.0,1,06029
+1276835,15.0,35.63501,-119.5875,75,0,United States,California,Kern,-8.0,1,06029
+1276987,260.1,35.63501,-115.3125,900,0,United States,Nevada,Clark,-8.0,1,32003
+1279096,1.6,35.60694,-120.68437,225,0,United States,California,San Luis Obispo,-8.0,1,06079
+1279106,280.0,35.60694,-120.40312,413,0,United States,California,San Luis Obispo,-8.0,1,06079
+1279125,6.4,35.60694,-119.86875,198,0,United States,California,Kern,-8.0,1,06029
+1279126,52.0,35.60694,-119.84062,180,0,United States,California,Kern,-8.0,1,06029
+1279131,30.0,35.60694,-119.7,107,0,United States,California,Kern,-8.0,1,06029
+1279135,31.5,35.60694,-119.5875,76,0,United States,California,Kern,-8.0,1,06029
+1279141,2.3,35.60694,-119.41875,86,0,United States,California,Kern,-8.0,1,06029
+1279142,3.8,35.60694,-119.390625,90,0,United States,California,Kern,-8.0,1,06029
+1279144,9.2,35.60694,-119.33437,101,0,United States,California,Kern,-8.0,1,06029
+1279284,299.5,35.60694,-115.39687,790,0,United States,California,San Bernardino,-8.0,1,06071
+1281428,1.5,35.57887,-119.78438,171,0,United States,California,Kern,-8.0,1,06029
+1281450,5.0,35.57887,-119.16563,150,0,United States,California,Kern,-8.0,1,06029
+1281530,2.0,35.57887,-116.91563,953,0,United States,California,San Bernardino,-8.0,1,06071
+1283696,1.5,35.5508,-120.68437,259,0,United States,California,San Luis Obispo,-8.0,1,06079
+1286045,2.3,35.52273,-119.30625,106,0,United States,California,Kern,-8.0,1,06029
+1286052,5.2,35.52273,-119.109375,184,0,United States,California,Kern,-8.0,1,06029
+1286054,1.0,35.52273,-119.05312,271,0,United States,California,Kern,-8.0,1,06029
+1288329,5.0,35.49466,-119.75625,185,0,United States,California,Kern,-8.0,1,06029
+1288351,2.9,35.49466,-119.1375,135,0,United States,California,Kern,-8.0,1,06029
+1290598,1.1,35.46659,-120.62813,263,0,United States,California,San Luis Obispo,-8.0,1,06079
+1290649,1.6,35.46659,-119.19375,111,0,United States,California,Kern,-8.0,1,06029
+1290650,5.0,35.46659,-119.16563,116,0,United States,California,Kern,-8.0,1,06029
+1292953,1.3,35.43852,-119.08125,141,0,United States,California,Kern,-8.0,1,06029
+1292954,4.3,35.43852,-119.05312,159,0,United States,California,Kern,-8.0,1,06029
+1295218,585.9,35.41045,-120.06563,645,0,United States,California,San Luis Obispo,-8.0,1,06079
+1295232,20.0,35.41045,-119.671875,165,0,United States,California,Kern,-8.0,1,06029
+1295234,20.0,35.41045,-119.61562,111,0,United States,California,Kern,-8.0,1,06029
+1295251,1.4,35.41045,-119.1375,115,0,United States,California,Kern,-8.0,1,06029
+1295255,1.1,35.41045,-119.025,133,0,United States,California,Kern,-8.0,1,06029
+1295257,1.1,35.41045,-118.96875,225,0,United States,California,Kern,-8.0,1,06029
+1297551,20.0,35.38238,-119.1375,114,0,United States,California,Kern,-8.0,1,06029
+1299851,1.5,35.35431,-119.1375,113,0,United States,California,Kern,-8.0,1,06029
+1302094,1.2,35.32624,-120.74062,77,0,United States,California,San Luis Obispo,-8.0,1,06079
+1302096,6.7,35.32624,-120.68437,211,0,United States,California,San Luis Obispo,-8.0,1,06079
+1302123,249.8,35.32624,-119.925,635,0,United States,California,San Luis Obispo,-8.0,1,06079
+1302156,1.0,35.32624,-118.99687,117,0,United States,California,Kern,-8.0,1,06029
+1302157,5.3,35.32624,-118.96875,115,0,United States,California,Kern,-8.0,1,06029
+1302160,27.0,35.32624,-118.88438,154,0,United States,California,Kern,-8.0,1,06029
+1302162,15.0,35.32624,-118.828125,213,0,United States,California,Kern,-8.0,1,06029
+1302163,36.6,35.32624,-118.8,252,0,United States,California,Kern,-8.0,1,06029
+1304434,20.0,35.29817,-119.61562,331,0,United States,California,Kern,-8.0,1,06029
+1304457,1.2,35.29817,-118.96875,111,0,United States,California,Kern,-8.0,1,06029
+1304461,60.0,35.29817,-118.85625,163,0,United States,California,Kern,-8.0,1,06029
+1306751,2.0,35.2701,-119.1375,101,0,United States,California,Kern,-8.0,1,06029
+1311342,4.5,35.21396,-119.390625,114,0,United States,California,Kern,-8.0,1,06029
+1311353,20.0,35.21396,-119.08125,96,0,United States,California,Kern,-8.0,1,06029
+1311359,2.4,35.21396,-118.9125,113,0,United States,California,Kern,-8.0,1,06029
+1315960,20.0,35.15782,-118.88438,119,0,United States,California,Kern,-8.0,1,06029
+1315992,1.9,35.15782,-117.984375,716,0,United States,California,Kern,-8.0,1,06029
+1318247,30.0,35.12975,-119.25,98,0,United States,California,Kern,-8.0,1,06029
+1318293,3.0,35.12975,-117.95625,719,0,United States,California,Kern,-8.0,1,06029
+1320545,20.0,35.10168,-119.30625,135,0,United States,California,Kern,-8.0,1,06029
+1320552,100.0,35.10168,-119.109375,105,0,United States,California,Kern,-8.0,1,06029
+1320554,200.0,35.10168,-119.05312,93,0,United States,California,Kern,-8.0,1,06029
+1320558,20.0,35.10168,-118.94063,130,0,United States,California,Kern,-8.0,1,06029
+1320571,4.0,35.10168,-118.575,1224,0,United States,California,Kern,-8.0,1,06029
+1322845,4.5,35.07361,-119.30625,174,0,United States,California,Kern,-8.0,1,06029
+1322858,2.2,35.07361,-118.94063,164,0,United States,California,Kern,-8.0,1,06029
+1325149,3.9,35.04554,-119.19375,220,0,United States,California,Kern,-8.0,1,06029
+1325215,84.4,35.04554,-117.3375,619,0,United States,California,San Bernardino,-8.0,1,06071
+1327481,40.0,35.01747,-118.29375,1023,0,United States,California,Kern,-8.0,1,06029
+1327485,60.0,35.01747,-118.18125,836,0,United States,California,Kern,-8.0,1,06029
+1327486,15.0,35.01747,-118.15312,806,0,United States,California,Kern,-8.0,1,06029
+1327487,123.5,35.01747,-118.125,795,0,United States,California,Kern,-8.0,1,06029
+1327508,138.0,35.01747,-117.53438,755,0,United States,California,San Bernardino,-8.0,1,06071
+1327514,100.4,35.01747,-117.36562,652,0,United States,California,San Bernardino,-8.0,1,06071
+1329759,5.0,34.9894,-118.9125,315,0,United States,California,Kern,-8.0,1,06029
+1329760,1.3,34.9894,-118.88438,294,0,United States,California,Kern,-8.0,1,06029
+1332058,1.5,34.96133,-118.94063,419,0,United States,California,Kern,-8.0,1,06029
+1332087,149.3,34.96133,-118.125,769,0,United States,California,Kern,-8.0,1,06029
+1332088,154.4,34.96133,-118.09688,763,0,United States,California,Kern,-8.0,1,06029
+1332089,68.0,34.96133,-118.06875,756,0,United States,California,Kern,-8.0,1,06029
+1334380,110.0,34.93326,-118.32188,895,0,United States,California,Kern,-8.0,1,06029
+1334387,164.9,34.93326,-118.125,780,0,United States,California,Kern,-8.0,1,06029
+1334388,148.9,34.93326,-118.09688,783,0,United States,California,Kern,-8.0,1,06029
+1334395,1.0,34.93326,-117.9,716,0,United States,California,Kern,-8.0,1,06029
+1336635,41.6,34.90519,-119.5875,732,0,United States,California,Santa Barbara,-8.0,1,06083
+1336678,111.2,34.90519,-118.37813,898,0,United States,California,Kern,-8.0,1,06029
+1336679,128.0,34.90519,-118.35,865,0,United States,California,Kern,-8.0,1,06029
+1336683,40.0,34.90519,-118.2375,800,0,United States,California,Kern,-8.0,1,06029
+1336694,3.0,34.90519,-117.92812,715,0,United States,California,Kern,-8.0,1,06029
+1336695,1.0,34.90519,-117.9,705,0,United States,California,Kern,-8.0,1,06029
+1339033,33.8,34.87712,-116.83125,593,0,United States,California,San Bernardino,-8.0,1,06071
+1341274,75.0,34.84905,-118.49062,904,0,United States,California,Kern,-8.0,1,06029
+1341275,100.0,34.84905,-118.4625,849,0,United States,California,Kern,-8.0,1,06029
+1341277,192.0,34.84905,-118.40625,811,0,United States,California,Kern,-8.0,1,06029
+1341278,259.1,34.84905,-118.37813,797,0,United States,California,Kern,-8.0,1,06029
+1341279,279.0,34.84905,-118.35,774,0,United States,California,Kern,-8.0,1,06029
+1341281,125.0,34.84905,-118.29375,742,0,United States,California,Kern,-8.0,1,06029
+1341286,1.0,34.84905,-118.15312,705,0,United States,California,Kern,-8.0,1,06029
+1341332,482.0,34.84905,-116.859375,651,0,United States,California,San Bernardino,-8.0,1,06071
+1343571,40.0,34.82098,-118.575,890,0,United States,California,Kern,-8.0,1,06029
+1343572,85.0,34.82098,-118.546875,878,0,United States,California,Kern,-8.0,1,06029
+1343573,185.1,34.82098,-118.51875,852,0,United States,California,Kern,-8.0,1,06029
+1343574,20.2,34.82098,-118.49062,839,0,United States,California,Kern,-8.0,1,06029
+1343576,40.0,34.82098,-118.43437,799,0,United States,California,Kern,-8.0,1,06029
+1343577,318.0,34.82098,-118.40625,792,0,United States,California,Kern,-8.0,1,06029
+1343579,18.0,34.82098,-118.35,768,0,United States,California,Kern,-8.0,1,06029
+1343580,263.9,34.82098,-118.32188,756,0,United States,California,Kern,-8.0,1,06029
+1345873,66.0,34.79291,-118.51875,841,0,United States,California,Los Angeles,-8.0,1,06037
+1345876,253.0,34.79291,-118.43437,811,0,United States,California,Los Angeles,-8.0,1,06037
+1345885,3.0,34.79291,-118.18125,709,0,United States,California,Los Angeles,-8.0,1,06037
+1348215,4.0,34.76484,-117.3375,747,0,United States,California,San Bernardino,-8.0,1,06071
+1350402,25.3,34.73677,-120.515625,84,0,United States,California,Santa Barbara,-8.0,1,06083
+1350480,140.0,34.73677,-118.32188,758,0,United States,California,Los Angeles,-8.0,1,06037
+1350481,172.0,34.73677,-118.29375,741,0,United States,California,Los Angeles,-8.0,1,06037
+1350487,3.0,34.73677,-118.125,710,0,United States,California,Los Angeles,-8.0,1,06037
+1350492,6.7,34.73677,-117.984375,721,0,United States,California,Los Angeles,-8.0,1,06037
+1352780,65.0,34.7087,-118.32188,761,0,United States,California,Los Angeles,-8.0,1,06037
+1352781,91.0,34.7087,-118.29375,743,0,United States,California,Los Angeles,-8.0,1,06037
+1352782,29.9,34.7087,-118.265625,728,0,United States,California,Los Angeles,-8.0,1,06037
+1352786,1.5,34.7087,-118.15312,710,0,United States,California,Los Angeles,-8.0,1,06037
+1352787,5.5,34.7087,-118.125,715,0,United States,California,Los Angeles,-8.0,1,06037
+1352788,1.5,34.7087,-118.09688,723,0,United States,California,Los Angeles,-8.0,1,06037
+1352789,2.5,34.7087,-118.06875,725,0,United States,California,Los Angeles,-8.0,1,06037
+1355080,75.0,34.68063,-118.32188,792,0,United States,California,Los Angeles,-8.0,1,06037
+1355081,40.0,34.68063,-118.29375,753,0,United States,California,Los Angeles,-8.0,1,06037
+1355083,2.3,34.68063,-118.2375,724,0,United States,California,Los Angeles,-8.0,1,06037
+1355089,1.5,34.68063,-118.06875,738,0,United States,California,Los Angeles,-8.0,1,06037
+1355092,3.0,34.68063,-117.984375,749,0,United States,California,Los Angeles,-8.0,1,06037
+1355115,20.0,34.68063,-117.3375,787,0,United States,California,San Bernardino,-8.0,1,06071
+1357381,138.0,34.65256,-118.29375,868,0,United States,California,Los Angeles,-8.0,1,06037
+1357386,4.0,34.65256,-118.15312,757,0,United States,California,Los Angeles,-8.0,1,06037
+1357388,1.5,34.65256,-118.09688,755,0,United States,California,Los Angeles,-8.0,1,06037
+1357389,30.0,34.65256,-118.06875,752,0,United States,California,Los Angeles,-8.0,1,06037
+1357390,3.5,34.65256,-118.04063,754,0,United States,California,Los Angeles,-8.0,1,06037
+1357392,3.0,34.65256,-117.984375,763,0,United States,California,Los Angeles,-8.0,1,06037
+1359694,16.0,34.62449,-117.92812,795,0,United States,California,Los Angeles,-8.0,1,06037
+1359714,100.0,34.62449,-117.36562,849,0,United States,California,San Bernardino,-8.0,1,06071
+1361988,20.9,34.59642,-118.09688,788,0,United States,California,Los Angeles,-8.0,1,06037
+1361994,8.0,34.59642,-117.92812,810,0,United States,California,Los Angeles,-8.0,1,06037
+1362004,2.0,34.59642,-117.64687,933,0,United States,California,San Bernardino,-8.0,1,06071
+1362011,200.0,34.59642,-117.45,865,0,United States,California,San Bernardino,-8.0,1,06071
+1362015,3.5,34.59642,-117.3375,800,0,United States,California,San Bernardino,-8.0,1,06071
+1362020,1.0,34.59642,-117.19688,930,0,United States,California,San Bernardino,-8.0,1,06071
+1364302,1.2,34.56835,-117.703125,908,0,United States,California,Los Angeles,-8.0,1,06037
+1364306,1.2,34.56835,-117.59062,929,0,United States,California,San Bernardino,-8.0,1,06071
+1364307,3.0,34.56835,-117.5625,924,0,United States,California,San Bernardino,-8.0,1,06071
+1364314,27.0,34.56835,-117.36562,889,0,United States,California,San Bernardino,-8.0,1,06071
+1364315,2.0,34.56835,-117.3375,848,0,United States,California,San Bernardino,-8.0,1,06071
+1366610,3.0,34.54028,-117.47813,935,0,United States,California,San Bernardino,-8.0,1,06071
+1366611,1.5,34.54028,-117.45,925,0,United States,California,San Bernardino,-8.0,1,06071
+1366620,3.0,34.54028,-117.19688,889,0,United States,California,San Bernardino,-8.0,1,06071
+1366625,20.0,34.54028,-117.05625,1046,0,United States,California,San Bernardino,-8.0,1,06071
+1368894,9.5,34.51221,-117.92812,929,0,United States,California,Los Angeles,-8.0,1,06037
+1368910,25.0,34.51221,-117.47813,975,0,United States,California,San Bernardino,-8.0,1,06071
+1368913,6.0,34.51221,-117.39375,945,0,United States,California,San Bernardino,-8.0,1,06071
+1368922,1.0,34.51221,-117.140625,915,0,United States,California,San Bernardino,-8.0,1,06071
+1371207,2.5,34.48414,-117.5625,1076,0,United States,California,San Bernardino,-8.0,1,06071
+1371210,5.0,34.48414,-117.47813,1033,0,United States,California,San Bernardino,-8.0,1,06071
+1371218,1.0,34.48414,-117.25313,855,0,United States,California,San Bernardino,-8.0,1,06071
+1371222,1.5,34.48414,-117.140625,913,0,United States,California,San Bernardino,-8.0,1,06071
+1375725,1.8,34.428,-119.86875,14,0,United States,California,Santa Barbara,-8.0,1,06083
+1375773,4.5,34.428,-118.51875,424,0,United States,California,Los Angeles,-8.0,1,06037
+1375810,3.0,34.428,-117.47813,1159,0,United States,California,San Bernardino,-8.0,1,06071
+1375814,1.5,34.428,-117.36562,1056,0,United States,California,San Bernardino,-8.0,1,06071
+1378059,2.9,34.39993,-118.9125,148,0,United States,California,Ventura,-8.0,1,06111
+1378110,1.5,34.39993,-117.47813,1238,0,United States,California,San Bernardino,-8.0,1,06071
+1378132,30.0,34.39993,-116.859375,1031,0,United States,California,San Bernardino,-8.0,1,06071
+1387262,2.6,34.28765,-118.828125,189,0,United States,California,Ventura,-8.0,1,06111
+1389634,1.9,34.25958,-116.80312,2116,0,United States,California,San Bernardino,-8.0,1,06071
+1394151,5.8,34.20344,-119.1375,21,0,United States,California,Ventura,-8.0,1,06111
+1394259,9.0,34.20344,-116.1,584,0,United States,California,San Bernardino,-8.0,1,06071
+1396450,1.5,34.17537,-119.16563,13,0,United States,California,Ventura,-8.0,1,06111
+1396454,3.7,34.17537,-119.05312,17,0,United States,California,Ventura,-8.0,1,06111
+1396557,14.0,34.17537,-116.15625,664,0,United States,California,San Bernardino,-8.0,1,06071
+1398766,1.0,34.1473,-118.71562,292,0,United States,California,Los Angeles,-8.0,1,06037
+1398807,4.0,34.1473,-117.5625,525,0,United States,California,San Bernardino,-8.0,1,06071
+1398854,18.5,34.1473,-116.24062,739,0,United States,California,San Bernardino,-8.0,1,06071
+1401094,2.5,34.11923,-117.92812,161,0,United States,California,Los Angeles,-8.0,1,06037
+1401099,3.0,34.11923,-117.7875,336,0,United States,California,Los Angeles,-8.0,1,06037
+1401112,4.2,34.11923,-117.421875,428,0,United States,California,San Bernardino,-8.0,1,06071
+1401113,2.2,34.11923,-117.39375,417,0,United States,California,San Bernardino,-8.0,1,06071
+1401117,3.0,34.11923,-117.28125,333,0,United States,California,San Bernardino,-8.0,1,06071
+1401119,4.3,34.11923,-117.225,353,0,United States,California,San Bernardino,-8.0,1,06071
+1403399,1.7,34.09116,-117.7875,297,0,United States,California,Los Angeles,-8.0,1,06037
+1403406,1.3,34.09116,-117.59062,340,0,United States,California,San Bernardino,-8.0,1,06071
+1403407,1.8,34.09116,-117.5625,345,0,United States,California,San Bernardino,-8.0,1,06071
+1403408,1.0,34.09116,-117.53438,340,0,United States,California,San Bernardino,-8.0,1,06071
+1403411,4.0,34.09116,-117.45,374,0,United States,California,San Bernardino,-8.0,1,06071
+1403414,0.9,34.09116,-117.36562,356,0,United States,California,San Bernardino,-8.0,1,06071
+1403416,2.5,34.09116,-117.30937,321,0,United States,California,San Bernardino,-8.0,1,06071
+1403417,2.0,34.09116,-117.28125,309,0,United States,California,San Bernardino,-8.0,1,06071
+1403418,1.0,34.09116,-117.25313,328,0,United States,California,San Bernardino,-8.0,1,06071
+1403420,1.9,34.09116,-117.19688,382,0,United States,California,San Bernardino,-8.0,1,06071
+1405685,1.9,34.06309,-118.18125,124,0,United States,California,Los Angeles,-8.0,1,06037
+1405706,1.5,34.06309,-117.59062,293,0,United States,California,San Bernardino,-8.0,1,06071
+1405711,1.1,34.06309,-117.45,329,0,United States,California,San Bernardino,-8.0,1,06071
+1407986,1.0,34.03502,-118.15312,80,0,United States,California,Los Angeles,-8.0,1,06037
+1407997,1.8,34.03502,-117.84375,228,0,United States,California,Los Angeles,-8.0,1,06037
+1408005,1.5,34.03502,-117.61875,256,0,United States,California,San Bernardino,-8.0,1,06071
+1408007,3.0,34.03502,-117.5625,263,0,United States,California,San Bernardino,-8.0,1,06071
+1408008,6.5,34.03502,-117.53438,266,0,United States,California,San Bernardino,-8.0,1,06071
+1408009,2.0,34.03502,-117.50625,259,0,United States,California,San Bernardino,-8.0,1,06071
+1408014,3.6,34.03502,-117.36562,263,0,United States,California,San Bernardino,-8.0,1,06071
+1410297,1.5,34.00695,-117.84375,170,0,United States,California,Los Angeles,-8.0,1,06037
+1410307,3.9,34.00695,-117.5625,231,0,United States,California,San Bernardino,-8.0,1,06071
+1410308,3.0,34.00695,-117.53438,229,0,United States,California,Riverside,-8.0,1,06065
+1412582,7.4,33.978878,-118.265625,47,0,United States,California,Los Angeles,-8.0,1,06037
+1412604,1.5,33.978878,-117.64687,188,0,United States,California,San Bernardino,-8.0,1,06071
+1412613,7.3,33.978878,-117.39375,269,0,United States,California,Riverside,-8.0,1,06065
+1412615,7.0,33.978878,-117.3375,310,0,United States,California,Riverside,-8.0,1,06065
+1414904,1.0,33.95081,-117.64687,168,0,United States,California,San Bernardino,-8.0,1,06071
+1417183,1.7,33.922737,-118.2375,29,0,United States,California,Los Angeles,-8.0,1,06037
+1417187,1.1,33.922737,-118.125,34,0,United States,California,Los Angeles,-8.0,1,06037
+1417190,9.3,33.922737,-118.04063,42,0,United States,California,Los Angeles,-8.0,1,06037
+1417194,1.2,33.922737,-117.92812,99,0,United States,California,Orange,-8.0,1,06059
+1417227,3.8,33.922737,-117.0,787,0,United States,California,Riverside,-8.0,1,06065
+1417241,2.5,33.922737,-116.60625,395,0,United States,California,Riverside,-8.0,1,06065
+1417243,4.0,33.922737,-116.55,265,0,United States,California,Riverside,-8.0,1,06065
+1417244,2.3,33.922737,-116.52187,255,0,United States,California,Riverside,-8.0,1,06065
+1419490,2.0,33.89467,-118.04063,24,0,United States,California,Los Angeles,-8.0,1,06037
+1419491,1.1,33.89467,-118.0125,38,0,United States,California,Los Angeles,-8.0,1,06037
+1419495,4.3,33.89467,-117.9,145,0,United States,California,Orange,-8.0,1,06059
+1419516,2.4,33.89467,-117.30937,541,0,United States,California,Riverside,-8.0,1,06065
+1419517,1.5,33.89467,-117.28125,481,0,United States,California,Riverside,-8.0,1,06065
+1419543,4.0,33.89467,-116.55,207,0,United States,California,Riverside,-8.0,1,06065
+1421792,1.2,33.866596,-117.984375,28,0,United States,California,Orange,-8.0,1,06059
+1421795,2.9,33.866596,-117.9,57,0,United States,California,Orange,-8.0,1,06059
+1421819,3.4,33.866596,-117.225,450,0,United States,California,Riverside,-8.0,1,06065
+1424109,1.5,33.838528,-117.50625,319,0,United States,California,Riverside,-8.0,1,06065
+1426394,2.1,33.810455,-117.92812,40,0,United States,California,Orange,-8.0,1,06059
+1426426,5.5,33.810455,-117.02812,452,0,United States,California,Riverside,-8.0,1,06065
+1426484,563.4,33.810455,-115.39687,209,0,United States,California,Riverside,-8.0,1,06065
+1426485,150.0,33.810455,-115.36875,198,0,United States,California,Riverside,-8.0,1,06065
+1428687,4.5,33.782387,-118.125,17,0,United States,California,Los Angeles,-8.0,1,06037
+1428689,10.0,33.782387,-118.06875,6,0,United States,California,Orange,-8.0,1,06059
+1428690,10.0,33.782387,-118.04063,8,0,United States,California,Orange,-8.0,1,06059
+1430982,1.0,33.754314,-118.265625,1,1,United States,nan,nan,-8.0,1,
+1431020,3.4,33.754314,-117.19688,432,0,United States,California,Riverside,-8.0,1,06065
+1431026,1.0,33.754314,-117.02812,461,0,United States,California,Riverside,-8.0,1,06065
+1431030,2.0,33.754314,-116.91563,523,0,United States,California,Riverside,-8.0,1,06065
+1431085,450.0,33.754314,-115.36875,191,0,United States,California,Riverside,-8.0,1,06065
+1433282,1.0,33.726246,-118.265625,0,1,United States,nan,nan,-8.0,1,
+1433324,1.3,33.726246,-117.08437,569,0,United States,California,Riverside,-8.0,1,06065
+1433327,21.0,33.726246,-117.0,471,0,United States,California,Riverside,-8.0,1,06065
+1433385,500.0,33.726246,-115.36875,220,0,United States,California,Riverside,-8.0,1,06065
+1435619,1.6,33.698174,-117.225,467,0,United States,California,Riverside,-8.0,1,06065
+1435685,457.0,33.698174,-115.36875,286,0,United States,California,Riverside,-8.0,1,06065
+1435687,463.0,33.698174,-115.3125,242,0,United States,California,Riverside,-8.0,1,06065
+1435706,364.0,33.698174,-114.77812,172,0,United States,California,Riverside,-8.0,1,06065
+1435707,270.6,33.698174,-114.75,152,0,United States,California,Riverside,-8.0,1,06065
+1437895,3.1,33.670105,-117.9,19,0,United States,California,Orange,-8.0,1,06059
+1437913,1.0,33.670105,-117.39375,416,0,United States,California,Riverside,-8.0,1,06065
+1438006,137.4,33.670105,-114.77812,174,0,United States,California,Riverside,-8.0,1,06065
+1438007,109.8,33.670105,-114.75,147,0,United States,California,Riverside,-8.0,1,06065
+1438008,131.2,33.670105,-114.72188,131,0,United States,California,Riverside,-8.0,1,06065
+1438010,1.2,33.670105,-114.66563,124,0,United States,California,Riverside,-8.0,1,06065
+1440307,136.8,33.642033,-114.75,142,0,United States,California,Riverside,-8.0,1,06065
+1440309,223.6,33.642033,-114.69375,119,0,United States,California,Riverside,-8.0,1,06065
+1442609,20.0,33.613964,-114.69375,102,0,United States,California,Riverside,-8.0,1,06065
+1444907,21.0,33.58589,-114.75,119,0,United States,California,Riverside,-8.0,1,06065
+1444913,3.0,33.58589,-114.58125,80,0,United States,California,Riverside,-8.0,1,06065
+1447140,3.4,33.557823,-116.63438,1242,0,United States,California,Riverside,-8.0,1,06065
+1447201,9.0,33.557823,-114.91875,140,0,United States,California,Riverside,-8.0,1,06065
+1447202,1.0,33.557823,-114.890625,144,0,United States,California,Riverside,-8.0,1,06065
+1447207,300.0,33.557823,-114.75,116,0,United States,California,Riverside,-8.0,1,06065
+1449421,4.1,33.529755,-117.16875,324,0,United States,California,Riverside,-8.0,1,06065
+1463371,150.0,33.361332,-112.95,294,0,United States,Arizona,Maricopa,-7.0,1,04013
+1463375,160.0,33.361332,-112.8375,282,0,United States,Arizona,Maricopa,-7.0,1,04013
+1465672,152.5,33.33326,-112.921875,273,0,United States,Arizona,Maricopa,-7.0,1,04013
+1465673,170.0,33.33326,-112.89375,267,0,United States,Arizona,Maricopa,-7.0,1,04013
+1465676,150.0,33.33326,-112.80937,261,0,United States,Arizona,Maricopa,-7.0,1,04013
+1467850,26.0,33.30519,-116.35313,202,0,United States,California,San Diego,-8.0,1,06073
+1470125,3.0,33.27712,-117.05625,383,0,United States,California,San Diego,-8.0,1,06073
+1470150,6.3,33.27712,-116.35313,177,0,United States,California,San Diego,-8.0,1,06073
+1472426,2.3,33.24905,-117.02812,449,0,United States,California,San Diego,-8.0,1,06073
+1474716,6.0,33.22098,-117.30937,87,0,United States,California,San Diego,-8.0,1,06073
+1474721,2.4,33.22098,-117.16875,402,0,United States,California,San Diego,-8.0,1,06073
+1474727,7.5,33.22098,-117.0,444,0,United States,California,San Diego,-8.0,1,06073
+1477018,1.8,33.19291,-117.25313,98,0,United States,California,San Diego,-8.0,1,06073
+1481666,70.0,33.13677,-115.90312,-9,0,United States,California,Imperial,-8.0,1,06025
+1486259,50.0,33.08063,-116.1,25,0,United States,California,San Diego,-8.0,1,06073
+1486281,163.2,33.08063,-115.48125,-46,0,United States,California,Imperial,-8.0,1,06025
+1490831,7.0,33.02449,-116.8875,427,0,United States,California,San Diego,-8.0,1,06073
+1490832,4.3,33.02449,-116.859375,448,0,United States,California,San Diego,-8.0,1,06073
+1493251,179.0,32.99642,-113.5125,172,0,United States,Arizona,Yuma,-7.0,1,04027
+1495552,647.7,32.96835,-113.484375,156,0,United States,Arizona,Yuma,-7.0,1,04027
+1497719,1.1,32.94028,-117.225,30,0,United States,California,San Diego,-8.0,1,06073
+1497852,200.0,32.94028,-113.484375,140,0,United States,Arizona,Yuma,-7.0,1,04027
+1500023,1.0,32.91221,-117.1125,170,0,United States,California,San Diego,-8.0,1,06073
+1502319,1.0,32.88414,-117.225,107,0,United States,California,San Diego,-8.0,1,06073
+1506922,1.7,32.828,-117.140625,122,0,United States,California,San Diego,-8.0,1,06073
+1506927,4.0,32.828,-117.0,125,0,United States,California,San Diego,-8.0,1,06073
+1509224,1.1,32.79993,-117.08437,70,0,United States,California,San Diego,-8.0,1,06073
+1511525,0.7999999999999999,32.77186,-117.05625,137,0,United States,California,San Diego,-8.0,1,06073
+1511570,148.7,32.77186,-115.79063,3,0,United States,California,Imperial,-8.0,1,06025
+1513826,1.2,32.74379,-117.02812,141,0,United States,California,San Diego,-8.0,1,06073
+1513829,1.4,32.74379,-116.94375,134,0,United States,California,San Diego,-8.0,1,06073
+1513872,147.4,32.74379,-115.734375,-9,0,United States,California,Imperial,-8.0,1,06025
+1516120,4.8,32.71572,-117.19688,0,1,United States,nan,nan,-8.0,1,
+1518474,100.0,32.68765,-115.67812,-4,0,United States,California,Imperial,-8.0,1,06025
+1518475,174.8,32.68765,-115.65,-4,0,United States,California,Imperial,-8.0,1,06025
+1518476,106.7,32.68765,-115.62187,-4,0,United States,California,Imperial,-8.0,1,06025
+1518478,252.3,32.68765,-115.56563,-1,0,United States,California,Imperial,-8.0,1,06025
+1520775,128.9,32.65958,-115.65,-2,0,United States,California,Imperial,-8.0,1,06025
+1520776,153.5,32.65958,-115.62187,-1,0,United States,California,Imperial,-8.0,1,06025
+1520777,199.89999999999998,32.65958,-115.59375,0,0,United States,California,Imperial,-8.0,1,06025
+1523024,1.3,32.63151,-117.08437,19,0,United States,California,San Diego,-8.0,1,06073
+1523058,20.0,32.63151,-116.12813,957,0,United States,California,San Diego,-8.0,1,06073
+1525330,2.9,32.60344,-116.91563,212,0,United States,California,San Diego,-8.0,1,06073
+1527627,1.1,32.57537,-117.0,140,0,United States,California,San Diego,-8.0,1,06073
+1527629,4.6,32.57537,-116.94375,176,0,United States,California,San Diego,-8.0,1,06073

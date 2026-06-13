@@ -1,0 +1,52 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code,ba_code,ba_number
+819308,140.0,39.81,-91.3,206,United States,Illinois,Adams,-6,17001,MISO_0004,0004
+835658,5.0,41.21,-90.58,234,United States,Illinois,Mercer,-6,17131,MISO_0004,0004
+841424,150.0,40.37,-90.34,196,United States,Illinois,Fulton,-6,17057,MISO_0004,0004
+841434,3.5,39.97,-90.34,161,United States,Illinois,Cass,-6,17017,MISO_0004,0004
+846131,4.3,41.85,-90.14,187,United States,Illinois,Whiteside,-6,17195,MISO_0004,0004
+846200,5.0,39.09,-90.14,199,United States,Illinois,Macoupin,-6,17117,MISO_0004,0004
+847058,2.3,41.85,-90.1,188,United States,Illinois,Whiteside,-6,17195,MISO_0004,0004
+848067,5.0,38.61,-90.06,132,United States,Illinois,Saint Clair,-6,17163,MISO_0004,0004
+848989,2.5,38.85,-90.02,153,United States,Illinois,Madison,-6,17119,MISO_0004,0004
+849824,4.0,42.49,-89.98,304,United States,Illinois,Jo Daviess,-6,17085,MISO_0004,0004
+853610,5.0,38.57,-89.82,136,United States,Illinois,Saint Clair,-6,17163,MISO_0004,0004
+855434,50.0,40.17,-89.74,175,United States,Illinois,Mason,-6,17125,MISO_0004,0004
+856353,4.9,40.81,-89.7,208,United States,Illinois,Peoria,-6,17143,MISO_0004,0004
+857293,2.0,40.61,-89.66,164,United States,Illinois,Peoria,-6,17143,MISO_0004,0004
+859169,1.0,40.69,-89.58,153,United States,Illinois,Peoria,-6,17143,MISO_0004,0004
+860121,2.0,40.37,-89.54,180,United States,Illinois,Tazewell,-6,17179,MISO_0004,0004
+861037,5.0,41.57,-89.5,264,United States,Illinois,Bureau,-6,17011,MISO_0004,0004
+861040,5.0,41.45,-89.5,213,United States,Illinois,Bureau,-6,17011,MISO_0004,0004
+862044,5.0,39.13,-89.46,192,United States,Illinois,Montgomery,-6,17135,MISO_0004,0004
+864862,1.1,39.53,-89.34,184,United States,Illinois,Christian,-6,17021,MISO_0004,0004
+865727,5.0,42.33,-89.3,233,United States,Illinois,Winnebago,-6,17201,MISO_0004,0004
+865762,35.0,40.93,-89.3,208,United States,Illinois,Marshall,-6,17123,MISO_0004,0004
+865789,2.0,39.85,-89.3,181,United States,Illinois,Sangamon,-6,17167,MISO_0004,0004
+866697,10.8,40.93,-89.26,218,United States,Illinois,Marshall,-6,17123,MISO_0004,0004
+866755,2.0,38.61,-89.26,139,United States,Illinois,Clinton,-6,17027,MISO_0004,0004
+868629,50.0,38.61,-89.18,148,United States,Illinois,Clinton,-6,17027,MISO_0004,0004
+868636,5.0,38.33,-89.18,167,United States,Illinois,Washington,-6,17189,MISO_0004,0004
+869473,4.6,42.25,-89.14,241,United States,Illinois,Winnebago,-6,17201,MISO_0004,0004
+869567,2.0,38.49,-89.14,154,United States,Illinois,Marion,-6,17121,MISO_0004,0004
+870496,1.0,38.65,-89.1,157,United States,Illinois,Marion,-6,17121,MISO_0004,0004
+871382,5.0,40.49,-89.06,247,United States,Illinois,McLean,-6,17113,MISO_0004,0004
+871383,5.0,40.45,-89.06,236,United States,Illinois,McLean,-6,17113,MISO_0004,0004
+871449,2.0,37.81,-89.06,126,United States,Illinois,Williamson,-6,17199,MISO_0004,0004
+871450,2.0,37.77,-89.06,137,United States,Illinois,Williamson,-6,17199,MISO_0004,0004
+872338,250.0,39.53,-89.02,191,United States,Illinois,Shelby,-6,17173,MISO_0004,0004
+873281,99.0,38.65,-88.98,170,United States,Illinois,Marion,-6,17121,MISO_0004,0004
+874113,12.5,42.25,-88.94,229,United States,Illinois,Boone,-6,17007,MISO_0004,0004
+875057,3.9,41.33,-88.9,159,United States,Illinois,La Salle,-6,17099,MISO_0004,0004
+875092,2.0,39.93,-88.9,209,United States,Illinois,Macon,-6,17115,MISO_0004,0004
+876897,3.6,41.41,-88.82,189,United States,Illinois,La Salle,-6,17099,MISO_0004,0004
+881449,2.0,41.17,-88.62,203,United States,Illinois,La Salle,-6,17099,MISO_0004,0004
+885117,150.0,37.85,-88.46,112,United States,Illinois,Saline,-6,17165,MISO_0004,0004
+885967,99.0,39.53,-88.42,204,United States,Illinois,Coles,-6,17029,MISO_0004,0004
+888683,150.0,38.01,-88.3,134,United States,Illinois,White,-6,17193,MISO_0004,0004
+889552,52.0,38.93,-88.26,165,United States,Illinois,Jasper,-6,17079,MISO_0004,0004
+893941,150.0,40.01,-88.06,207,United States,Illinois,Champaign,-6,17019,MISO_0004,0004
+895671,4.5,40.77,-87.98,195,United States,Illinois,Iroquois,-6,17075,MISO_0004,0004
+895702,2.0,39.53,-87.98,215,United States,Illinois,Coles,-6,17029,MISO_0004,0004
+901768,2.0,39.61,-87.7,221,United States,Illinois,Edgar,-6,17045,MISO_0004,0004
+901769,4.0,39.57,-87.7,220,United States,Illinois,Edgar,-6,17045,MISO_0004,0004
+902627,4.0,39.89,-87.66,213,United States,Illinois,Vermilion,-6,17183,MISO_0004,0004

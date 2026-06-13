@@ -1,0 +1,9 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+120571,3.0,42.17,-123.62,509,United States,Oregon,Josephine,-8,41033
+120572,2.3,42.13,-123.62,422,United States,Oregon,Josephine,-8,41033
+124830,2.3,44.93,-123.3,113,United States,Oregon,Polk,-8,41053
+125424,2.5,42.97,-123.26,463,United States,Oregon,Douglas,-8,41019
+146071,2.3,42.29,-121.82,1292,United States,Oregon,Klamath,-8,41035
+147885,1.4,42.17,-121.7,1254,United States,Oregon,Klamath,-8,41035
+160151,55.9,44.25,-120.9,990,United States,Oregon,Crook,-8,41013
+175713,80.0,46.53,-119.94,511,United States,Washington,Yakima,-8,53077

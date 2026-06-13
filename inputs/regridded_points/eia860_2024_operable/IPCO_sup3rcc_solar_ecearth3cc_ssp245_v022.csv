@@ -1,0 +1,24 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code
+534000,15.0,44.70164,-117.75938,1152,0,United States,Oregon,Baker,-8.0,1,41001
+552384,2.8,44.47708,-118.20937,1174,0,United States,Oregon,Baker,-8.0,1,41001
+577711,3.0,44.16831,-117.45,789,0,United States,Oregon,Malheur,-7.0,1,41045
+580027,9.0,44.14024,-117.0,730,0,United States,Oregon,Malheur,-7.0,1,41045
+582326,3.0,44.11217,-117.02812,752,0,United States,Oregon,Malheur,-7.0,1,41045
+589227,3.0,44.02796,-117.0,663,0,United States,Oregon,Malheur,-7.0,1,41045
+591523,4.5,43.99989,-117.1125,669,0,United States,Oregon,Malheur,-7.0,1,41045
+593818,10.0,43.97182,-117.25313,686,0,United States,Oregon,Malheur,-7.0,1,41045
+596113,6.0,43.94375,-117.39375,710,0,United States,Oregon,Malheur,-7.0,1,41045
+596124,3.0,43.94375,-117.08437,791,0,United States,Oregon,Malheur,-7.0,1,41045
+596127,10.0,43.94375,-117.0,662,0,United States,Oregon,Malheur,-7.0,1,41045
+607625,10.0,43.8034,-117.05625,670,0,United States,Oregon,Malheur,-7.0,1,41045
+635252,20.0,43.46656,-116.296875,869,0,United States,Idaho,Ada,-7.0,1,16001
+637551,40.0,43.43849,-116.325,853,0,United States,Idaho,Ada,-7.0,1,16001
+649064,20.0,43.29814,-115.95937,971,0,United States,Idaho,Elmore,-7.0,1,16039
+655947,20.0,43.21393,-116.4375,922,0,United States,Idaho,Owyhee,-7.0,1,16073
+662871,20.0,43.12972,-115.7625,966,0,United States,Idaho,Elmore,-7.0,1,16039
+674359,80.0,42.98937,-116.1,724,0,United States,Idaho,Owyhee,-7.0,1,16073
+681292,40.0,42.90516,-115.171875,901,0,United States,Idaho,Elmore,-7.0,1,16039
+688278,40.0,42.82095,-112.75313,1347,0,United States,Idaho,Power,-7.0,1,16077
+711219,1.6,42.54025,-114.4125,1165,0,United States,Idaho,Twin Falls,-7.0,1,16083
+738812,100.0,42.20341,-114.609375,1517,0,United States,Idaho,Twin Falls,-7.0,1,16083
+741112,120.0,42.17534,-114.609375,1684,0,United States,Idaho,Twin Falls,-7.0,1,16083

@@ -1,0 +1,5 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code
+1005368,100.0,38.94728,-121.47188,21,0,United States,California,Sutter,-8.0,1,06101
+1021470,344.0,38.75079,-121.41563,26,0,United States,California,Placer,-8.0,1,06061
+1433473,400.0,33.726246,-112.89375,537,0,United States,Arizona,Maricopa,-7.0,1,04013
+1566978,235.0,32.09818,-109.94063,1314,0,United States,Arizona,Cochise,-7.0,1,04003

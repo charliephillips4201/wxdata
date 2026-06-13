@@ -1,0 +1,5 @@
+wtk_gid,wtk_nameplate,wtk_lat,wtk_lon,wtk_elevation,wtk_offshore,wtk_country,wtk_state,wtk_county,wtk_timezone,wtk_county_FIPS_Code
+444100,10.0,35.13722,-114.07501,1005,0,United States,Arizona,Mohave,-7,04015
+523016,99.2,35.42141,-112.26547,1886,0,United States,Arizona,Coconino,-7,04005
+577744,454.2,34.684177,-110.81079,1891,0,United States,Arizona,Coconino,-7,04005
+604082,65.1,34.611126,-110.18381,1768,0,United States,Arizona,Navajo,-7,04017

@@ -1,0 +1,25 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code,ba_code,ba_number
+701520,295.1,46.41,-96.82,288,United States,North Dakota,Richland,-6,38077,MISO_0001,0001
+703390,1.0,46.65,-96.74,279,United States,Minnesota,Clay,-6,27027,MISO_0001,0001
+712722,1.0,44.01,-96.34,501,United States,Minnesota,Pipestone,-6,27117,MISO_0001,0001
+722642,1.0,43.97,-95.9,507,United States,Minnesota,Murray,-6,27101,MISO_0001,0001
+725273,1.0,44.81,-95.78,323,United States,Minnesota,Yellow Medicine,-6,27173,MISO_0001,0001
+727029,1.0,44.97,-95.7,305,United States,Minnesota,Chippewa,-6,27023,MISO_0001,0001
+732264,1.0,44.77,-95.46,301,United States,Minnesota,Renville,-6,27129,MISO_0001,0001
+738308,1.0,44.93,-95.18,334,United States,Minnesota,Kandiyohi,-6,27067,MISO_0001,0001
+739104,50.0,47.53,-95.14,444,United States,Minnesota,Beltrami,-6,27007,MISO_0001,0001
+740030,1.0,44.81,-95.1,327,United States,Minnesota,Renville,-6,27129,MISO_0001,0001
+744305,1.0,44.53,-94.9,272,United States,Minnesota,Renville,-6,27129,MISO_0001,0001
+750190,1.0,45.61,-94.62,378,United States,Minnesota,Stearns,-6,27145,MISO_0001,0001
+761583,1.0,45.61,-94.06,321,United States,Minnesota,Benton,-6,27009,MISO_0001,0001
+762396,250.0,45.45,-94.02,300,United States,Minnesota,Sherburne,-6,27141,MISO_0001,0001
+762397,1.0,45.41,-94.02,293,United States,Minnesota,Sherburne,-6,27141,MISO_0001,0001
+762412,0.9,44.81,-94.02,299,United States,Minnesota,McLeod,-6,27085,MISO_0001,0001
+765638,237.1,45.37,-93.86,291,United States,Minnesota,Sherburne,-6,27141,MISO_0001,0001
+778734,1.0,44.49,-93.22,303,United States,Minnesota,Dakota,-6,27037,MISO_0001,0001
+780385,1.0,44.41,-93.14,333,United States,Minnesota,Rice,-6,27131,MISO_0001,0001
+786168,1.0,45.49,-92.86,271,United States,Minnesota,Chisago,-6,27025,MISO_0001,0001
+789527,1.0,44.05,-92.7,372,United States,Minnesota,Dodge,-6,27039,MISO_0001,0001
+803569,1.0,44.37,-92.02,210,United States,Minnesota,Wabasha,-6,27157,MISO_0001,0001
+803570,1.0,44.33,-92.02,274,United States,Minnesota,Wabasha,-6,27157,MISO_0001,0001
+804404,1.0,44.33,-91.98,207,United States,Minnesota,Wabasha,-6,27157,MISO_0001,0001

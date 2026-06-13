@@ -1,0 +1,21 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+1321184,265.5,35.10168,-101.33437,1032,0,United States,Texas,Armstrong,-6.0,1,48011
+1355648,150.0,34.68063,-102.34688,1167,0,United States,Texas,Castro,-6.0,1,48069
+1369458,288.0,34.51221,-102.06563,1128,0,United States,Texas,Castro,-6.0,1,48069
+1426984,150.0,33.810455,-101.33437,950,0,United States,Texas,Crosby,-6.0,1,48107
+1433880,150.0,33.726246,-101.44688,953,0,United States,Texas,Crosby,-6.0,1,48107
+1477646,301.0,33.19291,-99.59062,453,0,United States,Texas,Haskell,-6.0,1,48207
+1477658,350.2,33.19291,-99.25313,437,0,United States,Texas,Throckmorton,-6.0,1,48447
+1523596,311.0,32.63151,-100.99687,699,0,United States,Texas,Scurry,-6.0,1,48415
+1523678,152.0,32.63151,-98.69063,440,0,United States,Texas,Stephens,-6.0,1,48429
+1539763,256.0,32.43502,-99.1125,465,0,United States,Texas,Eastland,-6.0,1,48133
+1551261,148.0,32.29467,-99.16875,519,0,United States,Texas,Callahan,-6.0,1,48059
+1553560,114.9,32.2666,-99.19688,539,0,United States,Texas,Callahan,-6.0,1,48059
+1592564,140.0,31.789408,-101.89687,831,0,United States,Texas,Midland,-6.0,1,48329
+1594872,162.1,31.761337,-101.671875,824,0,United States,Texas,Glasscock,-6.0,1,48173
+1606403,180.0,31.620985,-100.8,695,0,United States,Texas,Tom Green,-6.0,1,48451
+1624890,196.8,31.396423,-98.35313,497,0,United States,Texas,Mills,-6.0,1,48333
+1661574,223.9,30.9473,-101.61562,847,0,United States,Texas,Crockett,-6.0,1,48105
+1813570,163.2,29.094679,-96.10313,23,0,United States,Texas,Wharton,-6.0,1,48481
+1887120,239.6,28.19643,-97.50938,26,0,United States,Texas,Refugio,-6.0,1,48391
+2025117,301.0,26.512222,-97.59375,6,0,United States,Texas,Willacy,-6.0,1,48489

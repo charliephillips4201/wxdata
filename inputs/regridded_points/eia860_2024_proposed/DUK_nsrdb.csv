@@ -1,0 +1,25 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+971129,200.0,32.57,-84.34,170,United States,Georgia,Taylor,-5,13269
+1019882,40.8,34.65,-82.02,191,United States,South Carolina,Laurens,-5,45059
+1022313,70.0,35.45,-81.9,293,United States,North Carolina,Rutherford,-5,37161
+1028130,75.0,33.89,-81.62,180,United States,South Carolina,Saluda,-5,45081
+1031507,28.9,35.41,-81.46,282,United States,North Carolina,Cleveland,-5,37045
+1041342,73.0,35.37,-81.02,217,United States,North Carolina,Gaston,-5,37071
+1043173,2.0,35.41,-80.94,230,United States,North Carolina,Mecklenburg,-5,37119
+1048555,10.0,35.97,-80.7,267,United States,North Carolina,Iredell,-5,37097
+1051285,22.0,36.25,-80.58,286,United States,North Carolina,Yadkin,-5,37197
+1051295,30.0,35.85,-80.58,231,United States,North Carolina,Davie,-5,37059
+1052202,7.5,35.97,-80.54,223,United States,North Carolina,Davie,-5,37059
+1054007,5.0,35.97,-80.46,248,United States,North Carolina,Davie,-5,37059
+1061279,34.5,36.33,-80.14,235,United States,North Carolina,Stokes,-5,37169
+1061297,55.0,35.61,-80.14,203,United States,North Carolina,Davidson,-5,37057
+1062245,80.0,35.61,-80.1,223,United States,North Carolina,Davidson,-5,37057
+1072709,40.0,36.05,-79.66,209,United States,North Carolina,Guilford,-5,37081
+1074645,200.0,33.33,-79.58,16,United States,South Carolina,Georgetown,-5,45043
+1076500,50.0,33.33,-79.5,16,United States,South Carolina,Georgetown,-5,45043
+1080071,34.9,36.17,-79.34,201,United States,North Carolina,Alamance,-5,37001
+1084731,80.0,36.49,-79.14,154,United States,North Carolina,Person,-5,37145
+1104035,5.0,35.29,-78.38,47,United States,North Carolina,Johnston,-5,37101
+1106213,73.0,35.61,-78.3,68,United States,North Carolina,Johnston,-5,37101
+1110667,80.0,35.13,-78.14,46,United States,North Carolina,Duplin,-5,37061
+1141674,80.0,35.05,-77.14,9,United States,North Carolina,Jones,-5,37103

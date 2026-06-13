@@ -1,0 +1,23 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code,ba_code,ba_number
+652158,3.0,43.27007,-93.62813,384,0,United States,Iowa,Winnebago,-6.0,1,19189,MISO_0035,0035
+652187,0.8,43.27007,-92.8125,355,0,United States,Iowa,Mitchell,-6.0,1,19131,MISO_0035,0035
+698173,7.0,42.70867,-93.20625,350,0,United States,Iowa,Franklin,-6.0,1,19069,MISO_0035,0035
+700532,1.3,42.6806,-91.546875,367,0,United States,Iowa,Clayton,-6.0,1,19043,MISO_0035,0035
+709641,100.0,42.56832,-94.10625,343,0,United States,Iowa,Webster,-6.0,1,19187,MISO_0035,0035
+712003,3.0,42.54025,-92.3625,273,0,United States,Iowa,Black Hawk,-6.0,1,19013,MISO_0035,0035
+716600,1.5,42.48411,-92.44688,294,0,United States,Iowa,Black Hawk,-6.0,1,19013,MISO_0035,0035
+716659,3.8,42.48411,-90.7875,278,0,United States,Iowa,Dubuque,-6.0,1,19061,MISO_0035,0035
+727961,4.0,42.34376,-96.35625,330,0,United States,Iowa,Woodbury,-6.0,1,19193,MISO_0035,0035
+753385,2.6,42.03499,-92.86875,269,0,United States,Iowa,Marshall,-6.0,1,19127,MISO_0035,0035
+755658,2.0,42.00692,-93.62813,279,0,United States,Iowa,Story,-6.0,1,19169,MISO_0035,0035
+790232,3.0,41.58587,-91.546875,206,0,United States,Iowa,Johnson,-6.0,1,19103,MISO_0035,0035
+790250,1.8,41.58587,-91.04063,208,0,United States,Iowa,Muscatine,-6.0,1,19139,MISO_0035,0035
+799335,25.0,41.47359,-94.275,366,0,United States,Iowa,Adair,-6.0,1,19001,MISO_0035,0035
+824745,100.0,41.16482,-91.18125,177,0,United States,Iowa,Louisa,-6.0,1,19115,MISO_0035,0035
+859200,1.6,40.743767,-92.44688,257,0,United States,Iowa,Davis,-6.0,1,19051,MISO_0035,0035
+1006407,10.0,38.94728,-92.25,245,0,United States,Missouri,Boone,-6.0,1,29019,MISO_0035,0035
+1011036,5.7,38.89114,-91.43437,272,0,United States,Missouri,Montgomery,-6.0,1,29139,MISO_0035,0035
+1015663,4.5,38.835,-90.675,132,0,United States,Missouri,Saint Charles,-6.0,1,29183,MISO_0035,0035
+1031778,2.6,38.63851,-90.25313,152,0,United States,Missouri,Saint Louis,-6.0,1,29189,MISO_0035,0035
+1103072,2.5,37.76834,-90.421875,300,0,United States,Missouri,Saint Francois,-6.0,1,29187,MISO_0035,0035
+1139904,1.2,37.319218,-89.52187,113,0,United States,Missouri,Cape Girardeau,-6.0,1,29031,MISO_0035,0035

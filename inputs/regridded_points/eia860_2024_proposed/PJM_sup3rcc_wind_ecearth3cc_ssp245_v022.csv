@@ -1,0 +1,10 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+820444,297.0,41.22096,-82.77187,239,0,United States,Ohio,Huron,-5.0,1,39077
+834182,140.3,41.05254,-84.515625,222,0,United States,Ohio,Paulding,-5.0,1,39125
+843224,3.0,40.940258,-88.95937,207,0,United States,Illinois,La Salle,-6.0,1,17099
+850196,180.0,40.85605,-86.93437,208,0,United States,Indiana,White,-5.0,1,18181
+861616,400.0,40.715694,-89.18437,225,0,United States,Illinois,Woodford,-6.0,1,17203
+864290,114.0,40.687626,-78.66563,619,0,United States,Pennsylvania,Cambria,-5.0,1,42021
+887054,200.0,40.40692,-85.30312,278,0,United States,Indiana,Blackford,-5.0,1,18009
+953982,54.9,39.59289,-78.890625,824,0,United States,Maryland,Allegany,-5.0,1,24001
+1108053,78.0,37.7122,-79.70625,773,0,United States,Virginia,Botetourt,-5.0,1,51023

@@ -1,0 +1,10 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+783420,108.3,41.67008,-89.07188,273,0,United States,Illinois,Lee,-6.0,1,17103
+799723,4.5,41.47359,-83.3625,191,0,United States,Ohio,Sandusky,-5.0,1,39143
+834182,150.0,41.05254,-84.515625,222,0,United States,Ohio,Paulding,-5.0,1,39125
+836314,135.0,41.02447,-89.24062,214,0,United States,Illinois,Marshall,-6.0,1,17123
+838587,105.5,40.9964,-90.0,214,0,United States,Illinois,Knox,-6.0,1,17095
+859706,87.6,40.743767,-78.21562,514,0,United States,Pennsylvania,Centre,-5.0,1,42027
+861616,400.0,40.715694,-89.18437,225,0,United States,Illinois,Woodford,-6.0,1,17203
+905321,200.5,40.18236,-89.04375,229,0,United States,Illinois,De Witt,-6.0,1,17039
+1179311,72.0,36.84202,-80.8875,671,0,United States,Virginia,Wythe,-5.0,1,51197

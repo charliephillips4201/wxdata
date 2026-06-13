@@ -1,0 +1,19 @@
+# Validation-only county-weather config for strict BCHRRR/NSRDB load inputs.
+# Writes new raw county-weather H5 files under wxdata_validation.
+dry_run: true
+local_data_root: "C:/wxdata_local/wxdata_validation"
+
+weather:
+  hsds_profile: private
+  overwrite: true
+  gid_chunk_size: 100
+
+county_weather:
+  sources:
+    - source: bchrrr
+      year_range: [2019, 2023]
+      hsds_profile: private
+
+    - source: nsrdb
+      year_range: [2019, 2023]
+      hsds_profile: private

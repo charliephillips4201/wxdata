@@ -1,0 +1,29 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code
+1406946,40.0,34.06309,-82.71562,153,0,United States,Georgia,Elbert,-5.0,1,13105
+1409157,3.0,34.03502,-85.21875,288,0,United States,Georgia,Polk,-5.0,1,13233
+1420727,38.0,33.89467,-83.25,222,0,United States,Georgia,Clarke,-5.0,1,13059
+1464447,80.0,33.361332,-82.6875,142,0,United States,Georgia,Warren,-5.0,1,13301
+1469068,3.0,33.30519,-82.09688,125,0,United States,Georgia,Richmond,-5.0,1,13245
+1473665,70.0,33.24905,-82.18125,120,0,United States,Georgia,Burke,-5.0,1,13033
+1482871,40.0,33.13677,-82.0125,58,0,United States,Georgia,Burke,-5.0,1,13033
+1487426,3.5,33.08063,-83.27812,105,0,United States,Georgia,Baldwin,-5.0,1,13009
+1498890,3.0,32.94028,-84.29063,213,0,United States,Georgia,Upson,-5.0,1,13293
+1508157,260.0,32.828,-82.40625,87,0,United States,Georgia,Jefferson,-5.0,1,13163
+1514954,80.0,32.74379,-85.30312,225,0,United States,Alabama,Chambers,-6.0,1,01017
+1528606,1.5,32.57537,-89.46562,103,0,United States,Mississippi,Scott,-6.0,1,28123
+1538057,150.0,32.46309,-82.40625,69,0,United States,Georgia,Emanuel,-5.0,1,13107
+1544978,6.0,32.37888,-81.81563,70,0,United States,Georgia,Bulloch,-5.0,1,13031
+1558618,100.0,32.21046,-86.31563,74,0,United States,Alabama,Montgomery,-6.0,1,01101
+1561052,80.0,32.18239,-82.546875,91,0,United States,Georgia,Montgomery,-5.0,1,13209
+1565682,1.9,32.12625,-81.703125,29,0,United States,Georgia,Bryan,-5.0,1,13029
+1570267,3.0,32.07011,-82.125,63,0,United States,Georgia,Tattnall,-5.0,1,13267
+1572493,1.8,32.04204,-84.20625,123,0,United States,Georgia,Sumter,-5.0,1,13261
+1576927,78.5,31.9859,-88.875,92,0,United States,Mississippi,Clarke,-6.0,1,28023
+1586299,65.0,31.87362,-84.0375,91,0,United States,Georgia,Lee,-5.0,1,13177
+1586300,60.0,31.87362,-84.00938,80,0,United States,Georgia,Lee,-5.0,1,13177
+1600144,107.0,31.705196,-82.77187,87,0,United States,Georgia,Jeff Davis,-5.0,1,13161
+1620866,118.0,31.452562,-82.15312,41,0,United States,Georgia,Pierce,-5.0,1,13229
+1625449,80.0,31.396423,-82.63125,53,0,United States,Georgia,Coffee,-5.0,1,13069
+1634546,85.1,31.284142,-85.52812,101,0,United States,Alabama,Dale,-6.0,1,01045
+1657508,80.0,31.00344,-86.59688,70,0,United States,Alabama,Covington,-6.0,1,01039
+1703405,78.5,30.44204,-89.49375,9,0,United States,Mississippi,Hancock,-6.0,1,28045

@@ -1,0 +1,16 @@
+# Copy this file to configs/local.yaml and fill in machine-specific values.
+# configs/local.yaml is ignored by Git so secrets do not get published.
+local_data_root: "C:/wxdata_local/wxdata"
+api_keys:
+  eia: "paste-your-eia-api-key-here"
+  hsds: "paste-your-hsds-api-key-here"
+hsds:
+  profile: public
+  public:
+    endpoint: "https://developer.nlr.gov/api/hsds"
+  private:
+    endpoint: "http://localhost:5101"
+    username: ""
+    password: ""
+    bucket: ""
+notes: "Copy to configs/local.yaml or .wxdata.local.yaml. Do not commit the local file."

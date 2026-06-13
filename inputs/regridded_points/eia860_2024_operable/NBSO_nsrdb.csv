@@ -1,0 +1,5 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+1403189,4.0,44.29,-69.1,73,United States,Maine,Waldo,-5,23027
+1418136,4.0,47.25,-68.62,213,Canada,New Brunswick,Madawaska,-5,
+1419378,5.0,47.29,-68.58,200,Canada,New Brunswick,Madawaska,-4,
+1437752,4.9,44.73,-67.98,66,United States,Maine,Washington,-5,23029

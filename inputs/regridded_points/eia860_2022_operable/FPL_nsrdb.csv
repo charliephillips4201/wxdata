@@ -1,0 +1,47 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+1002732,74.5,30.29,-82.86,48,United States,Florida,Suwannee,-5,12121
+1005220,74.5,30.29,-82.74,35,United States,Florida,Columbia,-5,12023
+1013483,74.5,27.61,-82.34,16,United States,Florida,Manatee,-5,12081
+1014239,74.5,29.97,-82.3,37,United States,Florida,Union,-5,12125
+1015117,74.5,27.61,-82.26,30,United States,Florida,Manatee,-5,12081
+1015877,74.5,30.25,-82.22,43,United States,Florida,Baker,-5,12003
+1016702,74.5,30.29,-82.18,42,United States,Florida,Baker,-5,12003
+1016770,74.5,27.57,-82.18,35,United States,Florida,Manatee,-5,12081
+1018422,74.5,27.45,-82.1,27,United States,Florida,Manatee,-5,12081
+1019185,74.5,29.65,-82.06,46,United States,Florida,Alachua,-5,12001
+1022437,74.5,30.49,-81.9,29,United States,Florida,Nassau,-5,12089
+1022455,74.5,29.77,-81.9,34,United States,Florida,Putnam,-5,12107
+1023284,74.5,29.61,-81.86,31,United States,Florida,Putnam,-5,12107
+1024163,248.5,27.33,-81.82,20,United States,Florida,Desoto,-5,12027
+1024985,74.5,27.33,-81.78,28,United States,Florida,Desoto,-5,12027
+1025822,149.0,26.85,-81.74,13,United States,Florida,Charlotte,-5,12015
+1026573,74.5,29.89,-81.7,39,United States,Florida,Clay,-5,12019
+1032511,74.5,29.77,-81.42,17,United States,Florida,Saint Johns,-5,12109
+1032593,74.5,26.49,-81.42,16,United States,Florida,Collier,-5,12021
+1034333,74.5,26.69,-81.34,12,United States,Florida,Hendry,-5,12051
+1038846,74.5,26.69,-81.14,12,United States,Florida,Hendry,-5,12051
+1039667,74.5,29.09,-81.1,15,United States,Florida,Volusia,-5,12127
+1040564,1.6,29.17,-81.06,12,United States,Florida,Volusia,-5,12127
+1040634,74.5,26.37,-81.06,18,United States,Florida,Hendry,-5,12051
+1041532,74.5,26.41,-81.02,13,United States,Florida,Hendry,-5,12051
+1046895,74.5,27.65,-80.78,15,United States,Florida,Indian River,-5,12061
+1047799,74.5,27.61,-80.74,11,United States,Florida,Indian River,-5,12061
+1047809,74.5,27.21,-80.74,11,United States,Florida,Okeechobee,-5,12093
+1048680,10.0,28.45,-80.7,5,United States,Florida,Brevard,-5,12009
+1049588,74.5,28.53,-80.66,6,United States,Florida,Brevard,-5,12009
+1049612,74.5,27.57,-80.66,11,United States,Florida,Indian River,-5,12061
+1050515,74.5,27.85,-80.62,12,United States,Florida,Brevard,-5,12009
+1051430,74.5,27.61,-80.58,11,United States,Florida,Indian River,-5,12061
+1051431,74.5,27.57,-80.58,10,United States,Florida,Indian River,-5,12061
+1052331,74.5,27.85,-80.54,11,United States,Florida,Brevard,-5,12009
+1052337,74.5,27.61,-80.54,12,United States,Florida,Indian River,-5,12061
+1052339,74.5,27.53,-80.54,9,United States,Florida,Saint Lucie,-5,12111
+1052346,149.0,27.25,-80.54,12,United States,Florida,Saint Lucie,-5,12111
+1053293,74.5,25.65,-80.5,8,United States,Florida,Miami-Dade,-5,12086
+1054140,74.5,27.49,-80.46,11,United States,Florida,Saint Lucie,-5,12111
+1054151,74.5,27.05,-80.46,13,United States,Florida,Martin,-5,12085
+1055977,1.0,25.81,-80.38,9,United States,Florida,Miami-Dade,-5,12086
+1055978,1.6,25.77,-80.38,8,United States,Florida,Miami-Dade,-5,12086
+1056849,74.5,26.77,-80.34,13,United States,Florida,Palm Beach,-5,12099
+1057727,74.5,26.77,-80.3,14,United States,Florida,Palm Beach,-5,12099
+1057746,1.1,26.01,-80.3,9,United States,Florida,Broward,-5,12011

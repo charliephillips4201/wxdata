@@ -1,0 +1,8 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+1003427,1.9,35.89,-82.82,623,United States,North Carolina,Madison,-5,37115
+1008376,5.0,35.65,-82.58,655,United States,North Carolina,Buncombe,-5,37021
+1008378,1.5,35.57,-82.58,640,United States,North Carolina,Buncombe,-5,37021
+1085730,5.0,35.73,-79.1,117,United States,North Carolina,Chatham,-5,37037
+1105132,5.0,35.01,-78.34,46,United States,North Carolina,Sampson,-5,37163
+1115254,5.0,35.45,-77.98,42,United States,North Carolina,Wayne,-5,37191
+1139144,5.0,34.85,-77.22,9,United States,North Carolina,Onslow,-5,37133

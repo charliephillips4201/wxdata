@@ -1,0 +1,22 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code,ba_code,ba_number
+771565,1.0,36.37,-93.58,371,United States,Arkansas,Carroll,-6,05015,MISO_8910,8910
+792254,1.0,34.65,-92.58,150,United States,Arkansas,Saline,-6,05125,MISO_8910,8910
+793107,2.0,33.61,-92.54,69,United States,Arkansas,Calhoun,-6,05013,MISO_8910,8910
+805523,1.0,33.25,-91.94,54,United States,Arkansas,Ashley,-6,05003,MISO_8910,8910
+808047,1.0,34.09,-91.82,57,United States,Arkansas,Lincoln,-6,05079,MISO_8910,8910
+810605,100.0,35.25,-91.7,72,United States,Arkansas,White,-6,05145,MISO_8910,8910
+815897,81.0,34.45,-91.46,63,United States,Arkansas,Arkansas,-6,05001,MISO_8910,8910
+818578,100.0,33.49,-91.34,41,United States,Arkansas,Chicot,-6,05017,MISO_8910,8910
+818654,50.0,30.45,-91.34,15,United States,Louisiana,West Baton Rouge,-6,22121,MISO_8910,8910
+821195,1.0,35.61,-91.22,71,United States,Arkansas,Jackson,-6,05067,MISO_8910,8910
+830215,1.0,35.05,-90.82,83,United States,Arkansas,Saint Francis,-6,05123,MISO_8910,8910
+830217,1.0,34.97,-90.82,68,United States,Arkansas,Saint Francis,-6,05123,MISO_8910,8910
+833869,1.0,36.41,-90.66,89,United States,Arkansas,Clay,-6,05021,MISO_8910,8910
+835790,1.0,35.93,-90.58,112,United States,Arkansas,Craighead,-6,05031,MISO_8910,8910
+836803,100.0,33.77,-90.54,41,United States,Mississippi,Sunflower,-6,28133,MISO_8910,8910
+845470,50.0,30.77,-90.18,72,United States,Louisiana,Washington,-6,22117,MISO_8910,8910
+846371,1.2,32.25,-90.14,96,United States,Mississippi,Rankin,-6,28121,MISO_8910,8910
+849210,3.0,30.01,-90.02,4,United States,Louisiana,Orleans,-6,22071,MISO_8910,8910
+849211,1.5,29.97,-90.02,4,United States,Louisiana,Orleans,-6,22071,MISO_8910,8910
+851977,20.0,30.01,-89.9,3,United States,Louisiana,Orleans,-6,22071,MISO_8910,8910
+861291,52.0,31.41,-89.5,99,United States,Mississippi,Lamar,-6,28073,MISO_8910,8910

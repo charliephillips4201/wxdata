@@ -1,0 +1,52 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code
+587430,128.0,44.056034,-102.85313,920,0,United States,South Dakota,Pennington,-7.0,1,46103
+753221,8.5,42.03499,-97.48125,477,0,United States,Nebraska,Madison,-6.0,1,31119
+777998,3.1,41.72622,-112.19063,1324,0,United States,Utah,Box Elder,-7.0,1,49003
+819405,3.4,41.22096,-111.99375,1320,0,United States,Utah,Weber,-7.0,1,49057
+828605,1.3,41.108677,-111.99375,1445,0,United States,Utah,Davis,-7.0,1,49011
+835762,150.0,41.024467,-104.765625,1896,0,United States,Wyoming,Laramie,-7.0,1,56021
+854108,1.0,40.799908,-106.28438,2459,0,United States,Colorado,Jackson,-7.0,1,08057
+865720,1.5,40.659557,-103.13438,1193,0,United States,Colorado,Logan,-7.0,1,08075
+868016,2.5,40.631485,-103.24687,1224,0,United States,Colorado,Logan,-7.0,1,08075
+868019,2.0,40.631485,-103.1625,1211,0,United States,Colorado,Logan,-7.0,1,08075
+870316,5.0,40.603416,-103.24687,1210,0,United States,Colorado,Logan,-7.0,1,08075
+872557,7.1,40.575344,-104.90625,1561,0,United States,Colorado,Weld,-7.0,1,08123
+879449,1.5,40.491135,-105.13125,1603,0,United States,Colorado,Larimer,-7.0,1,08069
+886358,4.0,40.406925,-104.87813,1526,0,United States,Colorado,Weld,-7.0,1,08123
+888670,4.5,40.378857,-104.54063,1403,0,United States,Colorado,Weld,-7.0,1,08123
+893256,5.0,40.322716,-104.93437,1478,0,United States,Colorado,Weld,-7.0,1,08123
+893262,3.9,40.322716,-104.765625,1440,0,United States,Colorado,Weld,-7.0,1,08123
+895561,1.5,40.294643,-104.79375,1447,0,United States,Colorado,Weld,-7.0,1,08123
+897860,2.0,40.266575,-104.82188,1454,0,United States,Colorado,Weld,-7.0,1,08123
+897901,5.0,40.266575,-103.66875,1294,0,United States,Colorado,Morgan,-7.0,1,08087
+900153,7.8,40.238503,-105.01875,1547,0,United States,Colorado,Weld,-7.0,1,08123
+900159,2.0,40.238503,-104.85,1455,0,United States,Colorado,Weld,-7.0,1,08123
+900162,4.0,40.238503,-104.765625,1483,0,United States,Colorado,Weld,-7.0,1,08123
+911675,6.0,40.098152,-104.4,1463,0,United States,Colorado,Weld,-7.0,1,08123
+920856,1.8,39.985874,-104.93437,1554,0,United States,Colorado,Adams,-7.0,1,08001
+923124,1.0,39.9578,-105.83437,2634,0,United States,Colorado,Grand,-7.0,1,08049
+925331,4.0,39.929733,-108.45,1971,0,United States,Colorado,Rio Blanco,-7.0,1,08103
+941562,5.0,39.733242,-104.765625,1664,0,United States,Colorado,Arapahoe,-7.0,1,08005
+948469,1.5,39.649033,-104.56875,1789,0,United States,Colorado,Arapahoe,-7.0,1,08005
+957554,2.0,39.53675,-107.80312,1654,0,United States,Colorado,Garfield,-7.0,1,08045
+966744,3.0,39.424473,-108.08437,1576,0,United States,Colorado,Garfield,-7.0,1,08045
+980587,5.0,39.25605,-106.875,2341,0,United States,Colorado,Pitkin,-7.0,1,08097
+994332,2.0,39.08763,-108.421875,1431,0,United States,Colorado,Mesa,-7.0,1,08077
+1003680,35.0,38.97535,-104.25938,2077,0,United States,Colorado,El Paso,-7.0,1,08041
+1005961,5.5,38.94728,-104.79375,1983,0,United States,Colorado,El Paso,-7.0,1,08041
+1019763,2.0,38.77886,-104.7375,1812,0,United States,Colorado,El Paso,-7.0,1,08041
+1024361,2.0,38.72272,-104.79375,1798,0,United States,Colorado,El Paso,-7.0,1,08041
+1031266,60.0,38.638508,-104.65312,1666,0,United States,Colorado,El Paso,-7.0,1,08041
+1033565,10.0,38.61044,-104.68125,1641,0,United States,Colorado,El Paso,-7.0,1,08041
+1051669,5.0,38.38588,-113.00625,1514,0,United States,Utah,Beaver,-7.0,1,49001
+1058869,1.0,38.30167,-104.56875,1462,0,United States,Colorado,Pueblo,-7.0,1,08101
+1065465,2.0,38.217457,-113.11875,1534,0,United States,Utah,Beaver,-7.0,1,49001
+1065798,2.0,38.217457,-103.75313,1315,0,United States,Colorado,Crowley,-7.0,1,08025
+1070367,12.3,38.16132,-104.625,1502,0,United States,Colorado,Pueblo,-7.0,1,08101
+1084204,1.5,37.992897,-103.58437,1252,0,United States,Colorado,Otero,-7.0,1,08089
+1132422,1.6,37.403427,-105.890625,2300,0,United States,Colorado,Alamosa,-7.0,1,08003
+1134625,5.0,37.375355,-108.61875,1890,0,United States,Colorado,Montezuma,-7.0,1,08083
+1134628,2.2,37.375355,-108.53438,1883,0,United States,Colorado,Montezuma,-7.0,1,08083
+1141526,2.0,37.291145,-108.59062,1881,0,United States,Colorado,Montezuma,-7.0,1,08083
+1155352,1.7,37.122726,-107.859375,1972,0,United States,Colorado,La Plata,-7.0,1,08067
+1208367,30.6,36.47711,-104.625,1800,0,United States,New Mexico,Colfax,-7.0,1,35007

@@ -1,0 +1,54 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code
+1662121,74.5,30.9473,-86.23125,87,0,United States,Florida,Walton,-6.0,1,12131
+1664382,74.5,30.91923,-87.328125,74,0,United States,Florida,Escambia,-6.0,1,12033
+1664384,74.5,30.91923,-87.27187,9,0,United States,Florida,Santa Rosa,-6.0,1,12113
+1666720,74.5,30.89116,-86.25938,71,0,United States,Florida,Walton,-6.0,1,12131
+1669022,74.5,30.86309,-86.203125,69,0,United States,Florida,Walton,-6.0,1,12131
+1678178,74.5,30.75081,-87.44063,32,0,United States,Florida,Escambia,-6.0,1,12033
+1678262,74.5,30.75081,-85.078125,42,0,United States,Florida,Jackson,-6.0,1,12063
+1685101,74.5,30.6666,-86.79375,21,0,United States,Florida,Santa Rosa,-6.0,1,12113
+1685174,74.5,30.6666,-84.74062,66,0,United States,Florida,Gadsden,-5.0,1,12039
+1687396,149.0,30.63853,-86.93437,41,0,United States,Florida,Santa Rosa,-6.0,1,12113
+1692063,74.5,30.58239,-85.05,40,0,United States,Florida,Calhoun,-6.0,1,12013
+1696775,74.5,30.52625,-81.9,24,0,United States,Florida,Nassau,-5.0,1,12089
+1698959,74.5,30.49818,-85.1625,9,0,United States,Florida,Calhoun,-6.0,1,12013
+1703555,149.0,30.44204,-85.275,51,0,United States,Florida,Calhoun,-6.0,1,12013
+1705814,74.5,30.41397,-86.42812,0,1,United States,nan,nan,-6.0,1,
+1705849,149.0,30.41397,-85.44375,36,0,United States,Florida,Bay,-6.0,1,12005
+1708155,74.5,30.3859,-85.275,31,0,United States,Florida,Calhoun,-6.0,1,12013
+1708224,149.0,30.3859,-83.33437,29,0,United States,Florida,Madison,-5.0,1,12079
+1715165,74.5,30.30169,-82.18125,42,0,United States,Florida,Baker,-5.0,1,12003
+1726652,74.5,30.16134,-82.546875,59,0,United States,Florida,Columbia,-5.0,1,12023
+1749680,74.5,29.88064,-81.75938,30,0,United States,Florida,Clay,-5.0,1,12019
+1749683,74.5,29.88064,-81.675,23,0,United States,Florida,Clay,-5.0,1,12019
+1758879,74.5,29.76836,-81.7875,29,0,United States,Florida,Putnam,-5.0,1,12107
+1761182,74.9,29.74029,-81.703125,14,0,United States,Florida,Putnam,-5.0,1,12107
+1915318,74.5,27.85959,-80.69063,8,0,United States,Florida,Brevard,-5.0,1,12009
+1915319,74.5,27.85959,-80.6625,8,0,United States,Florida,Brevard,-5.0,1,12009
+1933714,74.5,27.63503,-80.80312,14,0,United States,Florida,Okeechobee,-5.0,1,12093
+1938262,74.5,27.57889,-82.265625,35,0,United States,Florida,Manatee,-5.0,1,12081
+1938320,74.5,27.57889,-80.63438,9,0,United States,Florida,Indian River,-5.0,1,12061
+1942922,74.5,27.52275,-80.578125,9,0,United States,Florida,Saint Lucie,-5.0,1,12111
+1945216,149.0,27.49468,-80.74687,11,0,United States,Florida,Okeechobee,-5.0,1,12093
+1949769,74.5,27.43854,-82.06875,25,0,United States,Florida,Manatee,-5.0,1,12081
+1949814,74.5,27.43854,-80.80312,20,0,United States,Florida,Okeechobee,-5.0,1,12093
+1952068,74.5,27.41047,-82.09688,22,0,United States,Florida,Manatee,-5.0,1,12081
+1961280,74.5,27.29819,-81.75938,27,0,United States,Florida,Desoto,-5.0,1,12027
+1961323,74.5,27.29819,-80.55,9,0,United States,Florida,Saint Lucie,-5.0,1,12111
+1963614,74.5,27.27012,-80.80312,12,0,United States,Florida,Okeechobee,-5.0,1,12093
+1965919,74.5,27.24205,-80.6625,18,0,United States,Florida,Saint Lucie,-5.0,1,12111
+1965922,74.5,27.24205,-80.578125,9,0,United States,Florida,Saint Lucie,-5.0,1,12111
+1979677,223.5,27.07363,-81.84375,14,0,United States,Florida,Desoto,-5.0,1,12027
+1979682,74.5,27.07363,-81.703125,16,0,United States,Florida,Desoto,-5.0,1,12027
+1979729,74.5,27.07363,-80.38125,8,0,United States,Florida,Martin,-5.0,1,12085
+1982029,74.5,27.04556,-80.38125,9,0,United States,Florida,Martin,-5.0,1,12085
+1984279,74.5,27.01749,-81.7875,9,0,United States,Florida,Charlotte,-5.0,1,12015
+1984324,74.5,27.01749,-80.52187,10,0,United States,Florida,Martin,-5.0,1,12085
+2002730,74.5,26.792927,-80.35313,8,0,United States,Florida,Palm Beach,-5.0,1,12099
+2005000,74.5,26.764856,-81.19688,7,0,United States,Florida,Hendry,-5.0,1,12051
+2005028,74.5,26.764856,-80.40938,5,0,United States,Florida,Palm Beach,-5.0,1,12099
+2007300,74.5,26.736786,-81.19688,7,0,United States,Florida,Hendry,-5.0,1,12051
+2027990,74.5,26.484152,-81.47813,11,0,United States,Florida,Collier,-5.0,1,12021
+2034905,74.5,26.39994,-81.05625,11,0,United States,Florida,Hendry,-5.0,1,12051
+2037206,74.5,26.37187,-81.02812,9,0,United States,Florida,Hendry,-5.0,1,12051
+2106223,149.0,25.52977,-80.55,3,0,United States,Florida,Miami-Dade,-5.0,1,12086

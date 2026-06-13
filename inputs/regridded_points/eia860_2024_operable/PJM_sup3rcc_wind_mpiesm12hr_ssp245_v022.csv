@@ -1,0 +1,105 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+421065,100.5,42.43307,-89.8875,308,0,United States,Illinois,Stephenson,-6.0,1,17177
+447641,90.0,41.872036,-77.6625,703,0,United States,Pennsylvania,Potter,-5.0,1,42105
+452592,217.5,41.759827,-88.875,268,0,United States,Illinois,De Kalb,-6.0,1,17037
+452913,100.5,41.759827,-76.8375,724,0,United States,Pennsylvania,Bradford,-5.0,1,42015
+454337,76.2,41.722424,-89.0625,276,0,United States,Illinois,Lee,-6.0,1,17103
+456087,217.8,41.685024,-89.0625,295,0,United States,Illinois,Lee,-6.0,1,17103
+457832,5.0,41.64762,-89.25,282,0,United States,Illinois,Lee,-6.0,1,17103
+457834,80.0,41.64762,-89.175,273,0,United States,Illinois,Lee,-6.0,1,17103
+459574,194.3,41.610218,-89.55,201,0,United States,Illinois,Lee,-6.0,1,17103
+459577,239.4,41.610218,-89.4375,251,0,United States,Illinois,Lee,-6.0,1,17103
+459789,1.0,41.610218,-81.4875,198,0,United States,Ohio,Lake,-5.0,1,39085
+461538,2.5,41.572815,-81.525,189,0,United States,Ohio,Cuyahoga,-5.0,1,39035
+463408,69.0,41.53541,-77.025,658,0,United States,Pennsylvania,Lycoming,-5.0,1,42081
+463450,64.5,41.53541,-75.45,498,0,United States,Pennsylvania,Lackawanna,-5.0,1,42069
+464823,212.0,41.498013,-89.5875,248,0,United States,Illinois,Bureau,-6.0,1,17011
+466739,4.5,41.46061,-83.3625,191,0,United States,Ohio,Sandusky,-5.0,1,39143
+468684,140.8,41.423206,-76.05,295,0,United States,Pennsylvania,Wyoming,-5.0,1,42131
+470229,7.2,41.385803,-83.7375,206,0,United States,Ohio,Wood,-5.0,1,39173
+475312,105.5,41.273598,-90.0,242,0,United States,Illinois,Henry,-6.0,1,17073
+477073,53.0,41.236195,-89.5875,275,0,United States,Illinois,Bureau,-6.0,1,17011
+477074,72.0,41.236195,-89.55,265,0,United States,Illinois,Bureau,-6.0,1,17011
+477097,210.0,41.236195,-88.6875,214,0,United States,Illinois,La Salle,-6.0,1,17099
+477442,24.0,41.236195,-75.75,535,0,United States,Pennsylvania,Luzerne,-5.0,1,42079
+478809,200.0,41.19879,-90.1125,244,0,United States,Illinois,Henry,-6.0,1,17073
+478823,79.0,41.19879,-89.5875,259,0,United States,Illinois,Bureau,-6.0,1,17011
+478956,4.5,41.19879,-84.6,221,0,United States,Ohio,Paulding,-5.0,1,39125
+480599,106.0,41.16139,-88.6125,203,0,United States,Illinois,La Salle,-6.0,1,17099
+482351,200.0,41.123985,-88.5375,202,0,United States,Illinois,Grundy,-6.0,1,17063
+482452,225.89999999999998,41.123985,-84.75,226,0,United States,Ohio,Paulding,-5.0,1,39125
+484072,150.0,41.086586,-89.625,256,0,United States,Illinois,Marshall,-6.0,1,17123
+484231,6.0,41.086586,-83.6625,252,0,United States,Ohio,Hancock,-5.0,1,39063
+484232,9.0,41.086586,-83.625,252,0,United States,Ohio,Hancock,-5.0,1,39063
+485839,150.0,41.049183,-88.9875,202,0,United States,Illinois,La Salle,-6.0,1,17099
+487602,300.0,41.01178,-88.5,213,0,United States,Illinois,Livingston,-6.0,1,17105
+487614,175.0,41.01178,-88.05,211,0,United States,Illinois,Kankakee,-6.0,1,17091
+487701,99.0,41.01178,-84.7875,233,0,United States,Ohio,Paulding,-5.0,1,39125
+487706,109.5,41.01178,-84.6,226,0,United States,Ohio,Paulding,-5.0,1,39125
+487721,1.5,41.01178,-84.0375,226,0,United States,Ohio,Putnam,-5.0,1,39137
+489360,184.0,40.974377,-88.2,223,0,United States,Illinois,Ford,-6.0,1,17053
+491207,302.0,40.936974,-84.5625,230,0,United States,Ohio,Van Wert,-5.0,1,39161
+492839,200.0,40.899574,-88.9875,218,0,United States,Illinois,Woodford,-6.0,1,17203
+492957,4.5,40.899574,-84.5625,232,0,United States,Ohio,Van Wert,-5.0,1,39161
+494932,26.0,40.86217,-76.125,554,0,United States,Pennsylvania,Schuylkill,-5.0,1,42107
+496681,102.0,40.824768,-76.1625,403,0,United States,Pennsylvania,Schuylkill,-5.0,1,42107
+498229,66.0,40.787365,-83.7375,285,0,United States,Ohio,Hardin,-5.0,1,39065
+500126,87.6,40.74996,-78.225,514,0,United States,Pennsylvania,Centre,-5.0,1,42027
+501597,205.2,40.712563,-88.6875,224,0,United States,Illinois,McLean,-6.0,1,17113
+501641,100.0,40.712563,-87.0375,222,0,United States,Indiana,White,-5.0,1,18181
+501743,1.5,40.712563,-83.2125,273,0,United States,Ohio,Wyandot,-5.0,1,39175
+501874,50.0,40.712563,-78.3,573,0,United States,Pennsylvania,Blair,-5.0,1,42013
+503355,250.0,40.67516,-88.3875,223,0,United States,Illinois,Livingston,-6.0,1,17105
+503391,105.7,40.67516,-87.0375,223,0,United States,Indiana,White,-5.0,1,18181
+505132,150.0,40.637756,-87.375,246,0,United States,Indiana,Benton,-5.0,1,18007
+505141,102.3,40.637756,-87.0375,221,0,United States,Indiana,White,-5.0,1,18181
+505144,199.7,40.637756,-86.925,221,0,United States,Indiana,White,-5.0,1,18181
+505363,30.0,40.637756,-78.7125,581,0,United States,Pennsylvania,Cambria,-5.0,1,42021
+505486,1.5,40.637756,-74.1,46,0,United States,New York,Richmond,-5.0,1,36085
+506883,588.3,40.600353,-87.3375,250,0,United States,Indiana,Benton,-5.0,1,18007
+506891,103.5,40.600353,-87.0375,222,0,United States,Indiana,White,-5.0,1,18181
+506994,4.5,40.600353,-83.175,281,0,United States,Ohio,Marion,-5.0,1,39101
+508729,249.8,40.56295,-83.7375,327,0,United States,Ohio,Hardin,-5.0,1,39065
+510619,38.0,40.52555,-78.4875,659,0,United States,Pennsylvania,Blair,-5.0,1,42013
+512094,424.70000000000005,40.488148,-88.8,251,0,United States,Illinois,McLean,-6.0,1,17113
+513975,3.4,40.450745,-83.8875,307,0,United States,Ohio,Logan,-5.0,1,39091
+514118,75.0,40.450745,-78.525,739,0,United States,Pennsylvania,Blair,-5.0,1,42013
+517442,130.0,40.37594,-85.125,297,0,United States,Indiana,Jay,-5.0,1,18075
+517617,80.0,40.37594,-78.5625,757,0,United States,Pennsylvania,Blair,-5.0,1,42013
+519173,200.0,40.338535,-85.8375,266,0,United States,Indiana,Madison,-5.0,1,18095
+520946,119.7,40.301136,-84.975,309,0,United States,Indiana,Randolph,-5.0,1,18135
+521114,137.5,40.301136,-78.675,802,0,United States,Pennsylvania,Cambria,-5.0,1,42021
+526087,200.5,40.188927,-89.0625,238,0,United States,Illinois,De Witt,-6.0,1,17039
+529706,4.5,40.114124,-84.6,317,0,United States,Ohio,Darke,-5.0,1,39037
+531445,200.0,40.07672,-85.0125,366,0,United States,Indiana,Randolph,-5.0,1,18135
+531609,29.4,40.07672,-78.8625,736,0,United States,Pennsylvania,Somerset,-5.0,1,42111
+533079,185.0,40.039318,-89.3625,180,0,United States,Illinois,Logan,-6.0,1,17107
+533190,200.0,40.039318,-85.2,351,0,United States,Indiana,Randolph,-5.0,1,18135
+533360,52.5,40.039318,-78.825,739,0,United States,Pennsylvania,Somerset,-5.0,1,42111
+534837,278.0,40.001915,-89.0625,195,0,United States,Illinois,Macon,-6.0,1,17115
+536855,9.0,39.96451,-79.0125,787,0,United States,Pennsylvania,Somerset,-5.0,1,42111
+536923,3.2,39.96451,-76.4625,70,0,United States,Pennsylvania,Lancaster,-5.0,1,42071
+538334,65.0,39.927113,-89.175,182,0,United States,Illinois,Logan,-6.0,1,17107
+538595,15.0,39.927113,-79.3875,705,0,United States,Pennsylvania,Fayette,-5.0,1,42051
+540358,37.8,39.88971,-78.9,808,0,United States,Pennsylvania,Somerset,-5.0,1,42111
+542102,34.5,39.852306,-79.125,768,0,United States,Pennsylvania,Somerset,-5.0,1,42111
+545605,30.0,39.7775,-79.0125,842,0,United States,Pennsylvania,Somerset,-5.0,1,42111
+545609,139.4,39.7775,-78.8625,669,0,United States,Pennsylvania,Somerset,-5.0,1,42111
+547336,50.4,39.7401,-79.725,833,0,United States,Pennsylvania,Fayette,-5.0,1,42051
+547350,39.9,39.7401,-79.2,889,0,United States,Pennsylvania,Somerset,-5.0,1,42111
+552605,40.0,39.62789,-79.0125,814,0,United States,Maryland,Garrett,-5.0,1,24023
+561355,53.7,39.44088,-79.0125,392,0,United States,West Virginia,Mineral,-5.0,1,54057
+563098,100.0,39.403477,-79.275,828,0,United States,Maryland,Garrett,-5.0,1,24023
+564852,115.0,39.366074,-79.125,724,0,United States,West Virginia,Mineral,-5.0,1,54057
+564977,7.5,39.366074,-74.4375,0,1,United States,nan,nan,-5.0,1,
+568344,10.0,39.29127,-79.425,902,0,United States,Maryland,Garrett,-5.0,1,24023
+570093,40.0,39.25387,-79.4625,866,0,United States,Maryland,Garrett,-5.0,1,24023
+571850,264.0,39.216465,-79.2,956,0,United States,West Virginia,Grant,-5.0,1,54023
+571852,103.0,39.216465,-79.125,599,0,United States,West Virginia,Grant,-5.0,1,54023
+573591,66.0,39.17906,-79.5375,1007,0,United States,West Virginia,Tucker,-5.0,1,54093
+582332,97.6,38.99205,-79.875,714,0,United States,West Virginia,Randolph,-5.0,1,54083
+592958,2.0,38.767635,-75.15,5,0,United States,Delaware,Sussex,-5.0,1,10005
+624312,56.2,38.094395,-80.625,1003,0,United States,West Virginia,Greenbrier,-5.0,1,54025
+624316,100.5,38.094395,-80.475,1152,0,United States,West Virginia,Greenbrier,-5.0,1,54025
+708424,208.0,36.29908,-76.425,4,0,United States,North Carolina,Perquimans,-5.0,1,37143
+715419,189.0,36.149467,-76.6125,7,0,United States,North Carolina,Chowan,-5.0,1,37041

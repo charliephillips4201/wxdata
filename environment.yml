@@ -1,0 +1,22 @@
+name: wxdata
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pandas
+  - numpy
+  - scipy
+  - h5py
+  - h5pyd
+  - geopandas
+  - contextily
+  - pyyaml
+  - requests
+  - matplotlib
+  - "setuptools<81"
+  - pytest
+  - ruff
+  - pip:
+      - "tell==1.3.0"
+      - "NREL-reV"

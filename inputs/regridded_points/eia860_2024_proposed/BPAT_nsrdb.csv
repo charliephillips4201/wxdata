@@ -1,0 +1,12 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+156388,1000.0,45.17,-121.14,482,United States,Oregon,Wasco,-8,41065
+160110,160.0,45.89,-120.9,709,United States,Washington,Klickitat,-8,53039
+160126,800.0,45.25,-120.9,666,United States,Oregon,Sherman,-8,41055
+160128,103.0,45.17,-120.9,710,United States,Oregon,Wasco,-8,41065
+161432,400.0,43.33,-120.82,1339,United States,Oregon,Lake,-8,41037
+175056,80.0,46.53,-119.98,561,United States,Washington,Yakima,-8,53077
+177689,1200.0,46.33,-119.82,443,United States,Washington,Benton,-8,53005
+178359,120.0,45.81,-119.78,139,United States,Oregon,Morrow,-8,41049
+181688,1200.0,45.61,-119.58,326,United States,Oregon,Morrow,-8,41049
+189649,300.0,45.57,-119.1,600,United States,Oregon,Umatilla,-8,41059
+211386,300.0,46.49,-117.82,515,United States,Washington,Garfield,-8,53023

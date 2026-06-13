@@ -1,0 +1,4 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+313361,260.0,33.25,-112.54,328,United States,Arizona,Maricopa,-7,04013
+334180,300.0,32.85,-111.58,449,United States,Arizona,Pinal,-7,04021
+335926,88.0,32.89,-111.5,443,United States,Arizona,Pinal,-7,04021

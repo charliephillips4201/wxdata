@@ -1,0 +1,50 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code,ba_code,ba_number
+703390,1.0,46.65,-96.74,279,United States,Minnesota,Clay,-6,27027,MISO_0001,0001
+719017,49.9,46.29,-96.06,377,United States,Minnesota,Otter Tail,-6,27111,MISO_0001,0001
+723528,1.0,43.97,-95.86,530,United States,Minnesota,Murray,-6,27101,MISO_0001,0001
+725273,1.0,44.81,-95.78,323,United States,Minnesota,Yellow Medicine,-6,27173,MISO_0001,0001
+729659,1.0,44.61,-95.58,320,United States,Minnesota,Yellow Medicine,-6,27173,MISO_0001,0001
+731390,1.0,44.97,-95.5,316,United States,Minnesota,Chippewa,-6,27023,MISO_0001,0001
+733993,1.0,44.93,-95.38,319,United States,Minnesota,Chippewa,-6,27023,MISO_0001,0001
+734861,0.9,44.77,-95.34,320,United States,Minnesota,Renville,-6,27129,MISO_0001,0001
+734864,1.0,44.65,-95.34,298,United States,Minnesota,Redwood,-6,27127,MISO_0001,0001
+737450,1.0,44.81,-95.22,325,United States,Minnesota,Renville,-6,27129,MISO_0001,0001
+740895,2.0,44.49,-95.06,319,United States,Minnesota,Redwood,-6,27127,MISO_0001,0001
+744305,1.0,44.53,-94.9,272,United States,Minnesota,Renville,-6,27129,MISO_0001,0001
+745126,1.0,45.61,-94.86,386,United States,Minnesota,Stearns,-6,27145,MISO_0001,0001
+747674,1.0,45.13,-94.74,366,United States,Minnesota,Meeker,-6,27093,MISO_0001,0001
+750190,1.0,45.61,-94.62,378,United States,Minnesota,Stearns,-6,27145,MISO_0001,0001
+751063,1.0,44.33,-94.58,303,United States,Minnesota,Brown,-6,27015,MISO_0001,0001
+751896,1.0,44.45,-94.54,310,United States,Minnesota,Nicollet,-6,27103,MISO_0001,0001
+755109,15.2,46.33,-94.38,365,United States,Minnesota,Cass,-6,27021,MISO_0001,0001
+755131,1.0,45.45,-94.38,367,United States,Minnesota,Stearns,-6,27145,MISO_0001,0001
+755937,1.0,45.49,-94.34,337,United States,Minnesota,Stearns,-6,27145,MISO_0001,0001
+756774,1.0,44.25,-94.3,300,United States,Minnesota,Nicollet,-6,27103,MISO_0001,0001
+758382,1.0,44.53,-94.22,298,United States,Minnesota,Sibley,-6,27143,MISO_0001,0001
+761600,1.0,44.93,-94.06,308,United States,Minnesota,McLeod,-6,27085,MISO_0001,0001
+762397,1.0,45.41,-94.02,293,United States,Minnesota,Sherburne,-6,27141,MISO_0001,0001
+762412,1.0,44.81,-94.02,299,United States,Minnesota,McLeod,-6,27085,MISO_0001,0001
+763234,2.0,44.25,-93.98,266,United States,Minnesota,Le Sueur,-6,27079,MISO_0001,0001
+766462,1.0,44.89,-93.82,300,United States,Minnesota,Carver,-6,27019,MISO_0001,0001
+771343,1.0,45.25,-93.58,274,United States,Minnesota,Wright,-6,27171,MISO_0001,0001
+771363,1.0,44.45,-93.58,325,United States,Minnesota,Le Sueur,-6,27079,MISO_0001,0001
+772188,1.0,44.09,-93.54,347,United States,Minnesota,Waseca,-6,27161,MISO_0001,0001
+773008,1.0,43.97,-93.5,345,United States,Minnesota,Waseca,-6,27161,MISO_0001,0001
+777099,1.0,44.13,-93.3,340,United States,Minnesota,Steele,-6,27147,MISO_0001,0001
+779565,1.0,44.21,-93.18,360,United States,Minnesota,Rice,-6,27131,MISO_0001,0001
+780385,1.0,44.41,-93.14,333,United States,Minnesota,Rice,-6,27131,MISO_0001,0001
+782856,1.0,44.89,-93.02,240,United States,Minnesota,Washington,-6,27163,MISO_0001,0001
+782867,45.0,44.45,-93.02,295,United States,Minnesota,Goodhue,-6,27049,MISO_0001,0001
+785337,1.0,45.49,-92.9,271,United States,Minnesota,Chisago,-6,27025,MISO_0001,0001
+786168,2.0,45.49,-92.86,271,United States,Minnesota,Chisago,-6,27025,MISO_0001,0001
+787001,1.0,45.41,-92.82,277,United States,Minnesota,Chisago,-6,27025,MISO_0001,0001
+787832,1.0,45.41,-92.78,286,United States,Minnesota,Chisago,-6,27025,MISO_0001,0001
+789493,1.0,45.41,-92.7,283,United States,Minnesota,Chisago,-6,27025,MISO_0001,0001
+789527,1.0,44.05,-92.7,372,United States,Minnesota,Dodge,-6,27039,MISO_0001,0001
+792011,1.0,44.37,-92.58,344,United States,Minnesota,Goodhue,-6,27049,MISO_0001,0001
+792017,1.0,44.13,-92.58,331,United States,Minnesota,Olmsted,-6,27109,MISO_0001,0001
+792840,1.0,44.29,-92.54,314,United States,Minnesota,Wabasha,-6,27157,MISO_0001,0001
+796144,1.0,44.25,-92.38,311,United States,Minnesota,Wabasha,-6,27157,MISO_0001,0001
+803569,1.0,44.37,-92.02,210,United States,Minnesota,Wabasha,-6,27157,MISO_0001,0001
+804404,1.0,44.33,-91.98,207,United States,Minnesota,Wabasha,-6,27157,MISO_0001,0001
+805252,1.0,44.09,-91.94,339,United States,Minnesota,Winona,-6,27169,MISO_0001,0001

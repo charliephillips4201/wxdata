@@ -1,0 +1,22 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code,ba_code,ba_number
+801782,3.0,41.44552,-90.140625,196,0,United States,Illinois,Henry,-6.0,1,17073,MISO_0004,0004
+813300,8.4,41.30517,-89.63438,268,0,United States,Illinois,Bureau,-6.0,1,17011,MISO_0004,0004
+820177,119.0,41.22096,-90.28125,241,0,United States,Illinois,Henry,-6.0,1,17073,MISO_0004,0004
+820181,81.0,41.22096,-90.16875,246,0,United States,Illinois,Henry,-6.0,1,17073,MISO_0004,0004
+840920,93.0,40.96833,-89.07188,224,0,United States,Illinois,Marshall,-6.0,1,17123,MISO_0004,0004
+863973,150.4,40.687626,-87.58125,212,0,United States,Illinois,Iroquois,-6.0,1,17075,MISO_0004,0004
+870821,150.0,40.603413,-89.04375,240,0,United States,Illinois,McLean,-6.0,1,17113,MISO_0004,0004
+873060,150.0,40.575344,-90.75938,234,0,United States,Illinois,McDonough,-6.0,1,17109,MISO_0004,0004
+875422,1.7,40.54727,-89.015625,268,0,United States,Illinois,McLean,-6.0,1,17113,MISO_0004,0004
+875446,121.3,40.54727,-88.34062,254,0,United States,Illinois,Ford,-6.0,1,17053,MISO_0004,0004
+882357,150.4,40.463062,-88.03125,241,0,United States,Illinois,Ford,-6.0,1,17053,MISO_0004,0004
+886965,98.0,40.40692,-87.80625,230,0,United States,Illinois,Vermilion,-6.0,1,17183,MISO_0004,0004
+889208,100.5,40.37885,-89.40938,199,0,United States,Illinois,Tazewell,-6.0,1,17179,MISO_0004,0004
+898398,185.0,40.26657,-89.69063,181,0,United States,Illinois,Mason,-6.0,1,17125,MISO_0004,0004
+903062,217.0,40.21043,-87.890625,221,0,United States,Illinois,Vermilion,-6.0,1,17183,MISO_0004,0004
+912249,0.1,40.09815,-88.25625,235,0,United States,Illinois,Champaign,-6.0,1,17019,MISO_0004,0004
+914512,202.0,40.07008,-89.296875,191,0,United States,Illinois,Logan,-6.0,1,17107,MISO_0004,0004
+921362,1.5,39.98587,-90.703125,201,0,United States,Illinois,Brown,-6.0,1,17009,MISO_0004,0004
+932956,202.0,39.84552,-88.05937,212,0,United States,Illinois,Douglas,-6.0,1,17041,MISO_0004,0004
+935189,302.0,39.81745,-89.94375,194,0,United States,Illinois,Sangamon,-6.0,1,17167,MISO_0004,0004
+951257,1.7,39.62096,-90.84375,242,0,United States,Illinois,Pike,-6.0,1,17149,MISO_0004,0004

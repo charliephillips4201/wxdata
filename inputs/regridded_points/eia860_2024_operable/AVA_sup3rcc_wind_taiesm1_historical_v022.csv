@@ -1,0 +1,4 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+161440,105.3,47.139267,-117.35,814,0,United States,Washington,Whitman,-8.0,1,53075
+167916,144.0,46.950787,-118.55,518,0,United States,Washington,Adams,-8.0,1,53001
+173363,100.0,46.8,-106.2,898,0,United States,Montana,Rosebud,-7.0,1,30087

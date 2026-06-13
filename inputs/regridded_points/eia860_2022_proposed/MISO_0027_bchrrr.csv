@@ -1,0 +1,5 @@
+bchrrr_gid,bchrrr_nameplate,bchrrr_lat,bchrrr_lon,bchrrr_elevation,bchrrr_offshore,bchrrr_country,bchrrr_state,bchrrr_county,bchrrr_timezone,bchrrr_county_FIPS_Code,ba_code,ba_number
+1562671,91.6,42.94289,-90.441315,337,0,United States,Wisconsin,Grant,-6,55043,MISO_0027,0027
+1831692,200.0,43.223103,-84.63403,230,0,United States,Michigan,Gratiot,-5,26057,MISO_0027,0027
+1842707,225.0,43.45432,-84.32941,202,0,United States,Michigan,Saginaw,-5,26145,MISO_0027,0027
+1899221,112.1,43.930447,-82.8714,212,0,United States,Michigan,Huron,-5,26063,MISO_0027,0027

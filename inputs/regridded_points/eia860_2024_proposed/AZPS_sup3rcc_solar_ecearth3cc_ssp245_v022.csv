@@ -1,0 +1,21 @@
+sup3rcc_solar_gid,sup3rcc_solar_nameplate,sup3rcc_solar_lat,sup3rcc_solar_lon,sup3rcc_solar_elevation,sup3rcc_solar_offshore,sup3rcc_solar_country,sup3rcc_solar_state,sup3rcc_solar_county,sup3rcc_solar_timezone,sup3rcc_solar_eez,sup3rcc_solar_county_FIPS_Code
+1189730,400.0,36.70167,-111.29063,1720,0,United States,Arizona,Coconino,-7.0,1,04005
+1277109,1000.0,35.63501,-111.88125,1986,0,United States,Arizona,Coconino,-7.0,1,04005
+1330071,475.0,34.9894,-110.1375,1586,0,United States,Arizona,Navajo,-7.0,1,04017
+1415041,300.0,33.95081,-113.79375,437,0,United States,Arizona,La Paz,-7.0,1,04012
+1444950,500.09999999999997,33.58589,-113.54063,424,0,United States,Arizona,La Paz,-7.0,1,04012
+1444980,200.0,33.58589,-112.69688,424,0,United States,Arizona,Maricopa,-7.0,1,04013
+1451867,300.0,33.501682,-113.0625,379,0,United States,Arizona,Maricopa,-7.0,1,04013
+1454165,300.0,33.473614,-113.11875,343,0,United States,Arizona,Maricopa,-7.0,1,04013
+1456464,150.0,33.44554,-113.14687,341,0,United States,Arizona,Maricopa,-7.0,1,04013
+1458807,0.1,33.417473,-111.9375,361,0,United States,Arizona,Maricopa,-7.0,1,04013
+1463377,300.0,33.361332,-112.78125,276,0,United States,Arizona,Maricopa,-7.0,1,04013
+1465673,127.0,33.33326,-112.89375,267,0,United States,Arizona,Maricopa,-7.0,1,04013
+1479527,300.0,33.16484,-111.375,521,0,United States,Arizona,Pinal,-7.0,1,04021
+1500149,168.0,32.91221,-113.56875,130,0,United States,Arizona,Yuma,-7.0,1,04027
+1514020,100.0,32.74379,-111.57188,472,0,United States,Arizona,Pinal,-7.0,1,04021
+1516318,250.0,32.71572,-111.62813,474,0,United States,Arizona,Pinal,-7.0,1,04021
+1523118,70.0,32.63151,-114.44063,115,0,United States,Arizona,Yuma,-7.0,1,04027
+1530012,500.0,32.5473,-114.609375,58,0,United States,Arizona,Yuma,-7.0,1,04027
+1534730,170.0,32.49116,-111.29063,580,0,United States,Arizona,Pima,-7.0,1,04019
+1571582,300.0,32.04204,-109.828125,1273,0,United States,Arizona,Cochise,-7.0,1,04003

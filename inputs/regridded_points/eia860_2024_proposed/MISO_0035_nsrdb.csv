@@ -1,0 +1,13 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code,ba_code,ba_number
+755240,1.4,41.09,-94.38,395,United States,Iowa,Union,-6,19175,MISO_0035,0035
+788754,5.0,41.73,-92.74,306,United States,Iowa,Poweshiek,-6,19157,MISO_0035,0035
+792116,250.0,40.17,-92.58,294,United States,Missouri,Adair,-6,29001,MISO_0035,0035
+805380,250.0,38.97,-91.94,266,United States,Missouri,Callaway,-6,29027,MISO_0035,0035
+807062,50.0,39.17,-91.86,236,United States,Missouri,Audrain,-6,29007,MISO_0035,0035
+807945,200.0,38.17,-91.82,270,United States,Missouri,Maries,-6,29125,MISO_0035,0035
+813067,100.0,42.29,-91.58,285,United States,Iowa,Linn,-6,19113,MISO_0035,0035
+814014,60.0,39.37,-91.54,227,United States,Missouri,Ralls,-6,29173,MISO_0035,0035
+823728,24.0,41.37,-91.1,166,United States,Iowa,Muscatine,-6,19139,MISO_0035,0035
+829200,167.2,39.01,-90.86,192,United States,Missouri,Lincoln,-6,29113,MISO_0035,0035
+844246,1.3,41.81,-90.22,184,United States,Iowa,Clinton,-6,19045,MISO_0035,0035
+857382,100.0,37.05,-89.66,97,United States,Missouri,Scott,-6,29201,MISO_0035,0035

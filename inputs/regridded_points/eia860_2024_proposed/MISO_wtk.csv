@@ -1,0 +1,17 @@
+wtk_gid,wtk_nameplate,wtk_lat,wtk_lon,wtk_elevation,wtk_offshore,wtk_country,wtk_state,wtk_county,wtk_timezone,wtk_county_FIPS_Code,miso_lrz
+1126832,250.0,46.21294,-99.59509,666,0,United States,North Dakota,McIntosh,-6,38051,LRZ1
+1323544,400.0,44.143578,-95.39014,411,0,United States,Minnesota,Cottonwood,-6,27033,LRZ1
+1325863,214.3,40.62874,-95.376434,337,0,United States,Iowa,Fremont,-6,19071,LRZ3
+1434967,183.0,36.271755,-93.41049,590,0,United States,Arkansas,Carroll,-6,05015,LRZ8
+1440312,230.7,44.01055,-92.95703,390,0,United States,Minnesota,Dodge,-6,27039,LRZ1
+1555179,54.4,39.61459,-90.88559,248,0,United States,Illinois,Pike,-6,17149,LRZ4
+1562671,67.2,42.94289,-90.441315,337,0,United States,Wisconsin,Grant,-6,55043,LRZ2
+1580519,144.0,35.246685,-90.753265,110,0,United States,Arkansas,Cross,-6,05037,LRZ8
+1603955,200.0,39.507435,-89.93173,207,0,United States,Illinois,Macoupin,-6,17117,LRZ4
+1621218,202.5,40.05993,-89.53665,181,0,United States,Illinois,Logan,-6,17107,LRZ4
+1634837,178.0,40.986076,-89.1658,220,0,United States,Illinois,Marshall,-6,17123,LRZ4
+1667859,300.0,40.183746,-88.597595,218,0,United States,Illinois,Piatt,-6,17147,LRZ4
+1692093,300.0,39.613415,-88.183044,208,0,United States,Illinois,Coles,-6,17029,LRZ4
+1735340,200.1,40.761448,-87.14731,226,0,United States,Indiana,Jasper,-6,18073,LRZ6
+1736517,200.2,40.519608,-87.15805,216,0,United States,Indiana,Benton,-5,18007,LRZ6
+1812535,200.0,42.824524,-85.147095,266,0,United States,Michigan,Ionia,-5,26067,LRZ7

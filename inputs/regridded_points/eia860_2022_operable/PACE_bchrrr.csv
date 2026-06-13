@@ -1,0 +1,30 @@
+bchrrr_gid,bchrrr_nameplate,bchrrr_lat,bchrrr_lon,bchrrr_elevation,bchrrr_offshore,bchrrr_country,bchrrr_state,bchrrr_county,bchrrr_timezone,bchrrr_county_FIPS_Code
+573182,3.2,40.49338,-112.37576,1488,0,United States,Utah,Tooele,-7,49045
+582091,22.5,42.69178,-112.764435,1840,0,United States,Idaho,Power,-7,16077
+583070,22.5,42.732044,-112.75018,1747,0,United States,Idaho,Power,-7,16077
+599508,18.9,40.06546,-111.5925,2422,0,United States,Utah,Utah,-7,49049
+625025,64.5,43.42228,-111.82648,1789,0,United States,Idaho,Bonneville,-7,16019
+625027,124.5,43.458786,-111.83655,1772,0,United States,Idaho,Bonneville,-7,16019
+626977,119.7,43.520855,-111.80133,1686,0,United States,Idaho,Bonneville,-7,16019
+652142,80.0,41.255722,-110.54642,2339,0,United States,Wyoming,Uinta,-7,56041
+652144,144.0,41.292255,-110.55536,2278,0,United States,Wyoming,Uinta,-7,56041
+655059,61.0,41.28404,-110.47795,2152,0,United States,Wyoming,Uinta,-7,56041
+668362,62.1,37.880447,-109.36069,2192,0,United States,Utah,San Juan,-7,49037
+753789,239.8,45.16936,-108.69644,1421,0,United States,Montana,Carbon,-7,30009
+816994,146.2,41.913837,-106.38371,2065,0,United States,Wyoming,Carbon,-7,56007
+818046,250.9,41.934673,-106.36217,2064,0,United States,Wyoming,Carbon,-7,56007
+822258,41.4,41.630825,-106.209,2412,0,United States,Wyoming,Carbon,-7,56007
+825470,503.2,42.17263,-106.22687,2092,0,United States,Wyoming,Carbon,-7,56007
+827573,50.0,41.716316,-106.098175,2144,0,United States,Wyoming,Carbon,-7,56007
+827591,129.5,42.048252,-106.15488,2081,0,United States,Wyoming,Carbon,-7,56007
+830762,122.1,41.667988,-106.014755,2187,0,United States,Wyoming,Albany,-7,56001
+830828,17.0,42.88557,-106.22385,1576,0,United States,Wyoming,Natrona,-7,56025
+831830,35.2,41.725624,-105.99936,2147,0,United States,Wyoming,Albany,-7,56001
+841535,99.0,43.019753,-105.99083,1701,0,United States,Wyoming,Converse,-7,56009
+844745,80.0,42.73124,-105.86499,2093,0,United States,Wyoming,Converse,-7,56009
+847991,165.6,43.015083,-105.836136,1679,0,United States,Wyoming,Converse,-7,56009
+847993,115.8,43.052013,-105.84238,1732,0,United States,Wyoming,Converse,-7,56009
+849064,200.0,42.925007,-105.79535,1587,0,United States,Wyoming,Converse,-7,56009
+858780,133.0,43.07454,-105.58954,1684,0,United States,Wyoming,Converse,-7,56009
+863109,200.0,43.02795,-105.47931,1608,0,United States,Wyoming,Converse,-7,56009
+867441,200.0,42.962772,-105.3663,1638,0,United States,Wyoming,Converse,-7,56009

@@ -1,0 +1,10 @@
+wtk_gid,wtk_nameplate,wtk_lat,wtk_lon,wtk_elevation,wtk_offshore,wtk_country,wtk_state,wtk_county,wtk_timezone,wtk_county_FIPS_Code
+1636053,400.0,40.707035,-89.17273,208,0,United States,Illinois,Woodford,-6,17203
+1644667,3.0,40.936245,-88.97409,216,0,United States,Illinois,La Salle,-6,17099
+1744855,180.0,40.85556,-86.93591,205,0,United States,Indiana,White,-5,18181
+1824852,200.0,40.403286,-85.30954,276,0,United States,Indiana,Blackford,-5,18009
+1855672,140.3,41.04845,-84.49838,221,0,United States,Ohio,Paulding,-5,39125
+1928899,297.0,41.20286,-82.769714,239,0,United States,Ohio,Huron,-5,39077
+2092876,78.0,37.709614,-79.70871,640,0,United States,Virginia,Botetourt,-5,51023
+2103038,114.0,40.6986,-78.66681,540,0,United States,Pennsylvania,Cambria,-5,42021
+2107421,54.9,39.59574,-78.88272,589,0,United States,Maryland,Allegany,-5,24001

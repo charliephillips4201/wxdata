@@ -1,0 +1,7 @@
+nsrdb_gid,nsrdb_nameplate,nsrdb_lat,nsrdb_lon,nsrdb_elevation,nsrdb_country,nsrdb_state,nsrdb_county,nsrdb_timezone,nsrdb_county_FIPS_Code
+877919,200.0,37.09,-88.78,117,United States,Kentucky,McCracken,-6,21145
+893138,86.0,37.01,-88.1,138,United States,Kentucky,Lyon,-6,21143
+931322,200.0,37.69,-86.26,221,United States,Kentucky,Breckinridge,-6,21027
+951719,120.0,37.61,-85.26,248,United States,Kentucky,Marion,-5,21155
+970137,80.0,38.29,-84.38,266,United States,Kentucky,Harrison,-5,21097
+1006699,20.0,36.93,-82.66,695,United States,Virginia,Wise,-5,51195

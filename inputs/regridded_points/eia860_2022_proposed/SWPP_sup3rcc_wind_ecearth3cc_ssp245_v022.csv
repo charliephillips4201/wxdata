@@ -1,0 +1,15 @@
+sup3rcc_wind_gid,sup3rcc_wind_nameplate,sup3rcc_wind_lat,sup3rcc_wind_lon,sup3rcc_wind_elevation,sup3rcc_wind_offshore,sup3rcc_wind_country,sup3rcc_wind_state,sup3rcc_wind_county,sup3rcc_wind_timezone,sup3rcc_wind_eez,sup3rcc_wind_county_FIPS_Code
+559974,200.0,44.39287,-98.80312,565,0,United States,South Dakota,Hand,-6.0,1,46059
+755605,258.0,42.00692,-95.11875,430,0,United States,Iowa,Crawford,-6.0,1,19047
+764713,396.3,41.89464,-97.70625,528,0,United States,Nebraska,Madison,-6.0,1,31119
+764761,75.0,41.89464,-96.35625,413,0,United States,Nebraska,Burt,-6.0,1,31021
+934923,643.4,39.81745,-97.425,477,0,United States,Kansas,Republic,-6.0,1,20157
+971718,201.6,39.36833,-97.56563,462,0,United States,Kansas,Cloud,-6.0,1,20029
+1063736,200.0,38.24553,-97.05937,426,0,United States,Kansas,Marion,-6.0,1,20115
+1167235,169.2,36.982372,-97.0875,351,0,United States,Oklahoma,Kay,-6.0,1,40071
+1199303,358.0,36.58939,-100.8,887,0,United States,Oklahoma,Beaver,-6.0,1,40007
+1208541,250.0,36.47711,-99.73125,714,0,United States,Oklahoma,Ellis,-6.0,1,40045
+1247717,201.5,35.99992,-97.59375,317,0,United States,Oklahoma,Logan,-6.0,1,40083
+1305163,301.7,35.29817,-99.1125,572,0,United States,Oklahoma,Washita,-6.0,1,40149
+1332793,99.5,34.96133,-98.26875,442,0,United States,Oklahoma,Caddo,-6.0,1,40015
+1332796,201.5,34.96133,-98.18437,404,0,United States,Oklahoma,Caddo,-6.0,1,40015
