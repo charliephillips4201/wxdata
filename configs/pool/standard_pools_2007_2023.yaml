@@ -1,0 +1,90 @@
+dry_run: true
+net_load_config: ../net_load/all_bas_2007_2023.yaml
+output_root: C:/wxdata_local/wxdata/pooled_scenario_metrics
+
+pools:
+  - region_code: MISO_SUBREGION_SUM
+    members:
+      - MISO_0001
+      - MISO_0004
+      - MISO_0006
+      - MISO_0027
+      - MISO_0035
+      - MISO_8910
+
+  - region_code: MISO_NCA
+    members:
+      - MISO_0001
+      - MISO_0004
+      - MISO_0006
+      - MISO_0027
+      - MISO_0035
+
+  - region_code: MISO_SA
+    members:
+      - MISO_8910
+
+  - region_code: WECC
+    members:
+      - AVA
+      - AZPS
+      - BANC
+      - BPAT
+      - CHPD
+      - CISO
+      - DOPD
+      - EPE
+      - GCPD
+      - IID
+      - IPCO
+      - LDWP
+      - NEVP
+      - NWMT
+      - PACE
+      - PACW
+      - PGE
+      - PNM
+      - PSCO
+      - PSEI
+      - SCL
+      - SRP
+      - TEPC
+      - TIDC
+      - TPWR
+      - WACM
+      - WALC
+      - WAUW
+      - AVRN
+      - GRIS
+      - GWA
+      - WWA
+
+  - region_code: ROE
+    members:
+      - AEC
+      - AECI
+      - CPLE
+      - DUK
+      - FMPP
+      - FPC
+      - FPL
+      - GVL
+      - HST
+      - ISNE
+      - JEA
+      - LGEE
+      - NSB
+      - NYIS
+      - PJM
+      - SC
+      - SCEG
+      - SEC
+      - SOCO
+      - SPA
+      - SWPP
+      - TAL
+      - TEC
+      - TVA
+      - CPLW
+      - NBSO
+      - SEPA

@@ -16,6 +16,7 @@ the paper data-availability statement.
 | reV | Renewable capacity-factor simulation and aggregation workflow. | Used by wxdata weighted CF pipeline. |
 | PySAM | SAM technology models for wind/solar generation. | Used by reV/wxdata CF simulation steps. |
 | TELL | Load-model feature and forecast workflow. | Used by load forecast notebooks and wxdata load outputs. |
+| GCAM-USA | Annual state electricity demand scenarios used to scale raw state load. | Packaged in `data/source_inputs/gcam_usa/`; state scaling uses rows where `param == "elecFinalBySecTWh"` and `region == "USA"`. |
 | HSDS | Remote access layer for gridded weather/resource datasets. | Reconstruction notebooks use HSDS when notebook-local H5 outputs are absent, then compare reconstructed outputs to packaged archive targets. |
 | Net-load loss assumptions | Scalar wind/solar loss assumptions applied during net-load scenario building. | Packaged in `data/source_inputs/net_load_loss_assumptions/`; reference weighted CF files remain no-scalar-loss profiles. |
 

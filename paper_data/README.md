@@ -37,23 +37,37 @@ as `temp`, `q`, `wind`, or `rh` should be regenerated before publication.
 Then build the Zenodo upload bundles:
 
 ```powershell
-python scripts/build_paper_release_archives.py --output-dir ../wxdata_zenodo_release/paper_data_2007_2023 --overwrite
+python scripts/build_paper_release_archives.py --config configs/net_load/all_bas_2007_2023.yaml --output-dir ../wxdata_zenodo_release/paper_data_2007_2023 --overwrite
 ```
 
-This writes seven ZIP bundles plus `zip_checksums_sha256.csv` under
-`../wxdata_zenodo_release/paper_data_2007_2023/`.
+This writes one ZIP set for the configured bundle plus
+`zip_checksums_sha256.csv` under
+`../wxdata_zenodo_release/paper_data_2007_2023/`. Future-climate bundles use
+the same packaging schema but should be built as separate local/private bundles
+unless they are intentionally added to a public release.
+
+State hourly products, when included in a bundle, are stored as Parquet files.
+BA hourly products and manifests remain CSV.
 
 ## Layout
 
 ```text
 paper_data/
   data/
-    ba_load_2007_2023/
-    ba_weather_2007_2023/
-    ba_wind_cf_2007_2023/
-    ba_solar_cf_2007_2023/
-    ba_net_load_scenarios_2007_2023/
+    wtk_bchrrr_nsrdb_2007_2023/
+      ba_load/
+      ba_weather/
+      ba_wind_cf/
+      ba_solar_cf/
+      ba_scenario_metrics/
+      pooled_scenario_metrics/
+      state_load/
+      state_wind_cf/
+      state_solar_cf/
+      state_scenario_metrics/
+      state_pooled_scenario_metrics/
     source_inputs/
+      gcam_usa/
       eia860_2024_raw/
       eia860_2024_filtered/
       eia860_2024_regridded_points/
@@ -71,11 +85,18 @@ paper_data/
       load_actuals_cleaned_inventory.csv
       renewable_actuals/
   manifests/
-    dataset_manifest.csv
-    source_file_manifest.csv
-    checksums_sha256.csv
-    package_validation_report.csv
-    eia860_2024_operable_capacity_manifest.csv
+    dataset_manifest_wtk_bchrrr_nsrdb_2007_2023.csv
+    source_file_manifest_wtk_bchrrr_nsrdb_2007_2023.csv
+    checksums_sha256_wtk_bchrrr_nsrdb_2007_2023.csv
+    package_validation_report_wtk_bchrrr_nsrdb_2007_2023.csv
+    eia860_2024_operable_capacity_manifest_wtk_bchrrr_nsrdb_2007_2023.csv
+    ba_scenario_metric_metadata_manifest_wtk_bchrrr_nsrdb_2007_2023.csv
+    ba_scenario_metric_metadata_manifest_validation_wtk_bchrrr_nsrdb_2007_2023.csv
+    pooled_region_capacity_manifest_wtk_bchrrr_nsrdb_2007_2023.csv
+    pooled_region_scenario_metric_metadata_manifest_wtk_bchrrr_nsrdb_2007_2023.csv
+    state_scenario_metric_metadata_manifest_<source_bundle>_<period>.csv
+    state_load_scaling_manifest_<source_bundle>_<period>.csv
+    state_pool_members_manifest_<source_bundle>_<period>.csv
     eia860_2022_operable_capacity_manifest.csv
   notebooks/
   DATA_DICTIONARY.md
@@ -87,14 +108,16 @@ paper_data/
 ## Notebook Guide
 
 The notebooks are grouped by the paper data flow. See `notebooks/README.md` for
-a fuller per-notebook guide.
+a fuller per-notebook guide, the operational and notebook-only process-flow
+diagrams, the MISO subregion handling notes, and the BA coverage/type table.
 
 ## How To Run The Notebooks
 
 After downloading from Zenodo, unzip the bundles so they merge into one
 `paper_data/` folder. Open Jupyter from `paper_data/notebooks`; the public
 notebooks expect to be run from that folder and read packaged inputs from
-`../data`.
+`../data/wtk_bchrrr_nsrdb_2007_2023` plus shared source inputs from
+`../data/source_inputs`.
 
 Most notebooks use packaged data only by default. Core offline notebooks require
 `pandas`, `numpy`, `matplotlib`, `scipy`, `h5py`, `geopandas`, `openpyxl`, and
@@ -106,9 +129,10 @@ a configured `wxdata` environment, `h5pyd`, HSDS credentials, network access, an
 for renewable CF generation, `NREL-reV`/PySAM. TELL execution cells may also
 require `tell` and an EIA API key.
 
-Notebook-generated scratch outputs are written to `paper_data/notebook_outputs/`
-when notebooks are run locally. These files are reproducible run products and
-are not part of the Zenodo source-data bundles.
+Notebook-generated scratch outputs are written under
+`paper_data/notebook_outputs/wtk_bchrrr_nsrdb_2007_2023/` when notebooks are run
+locally. These files are reproducible run products and are not part of the
+Zenodo source-data bundles.
 
 Load forecast pipeline:
 
@@ -140,15 +164,20 @@ Wind/solar CF pipeline:
 
 Net load and scenario pipeline:
 
-1. `notebooks/miso_2023_net_load_scenarios.ipynb` reconstructs a small MISO
-   2023 net-load example from packaged load, reference CF, loss assumptions, and
-   capacity data.
-2. `notebooks/isolated_ba_risk_analysis.ipynb` reproduces isolated-BA risk
-   summaries and event-duration figures.
-3. `notebooks/pairwise_pooling_heatmap.ipynb` reproduces pairwise pooling
+1. `notebooks/ba_scenario_metrics_generation.ipynb` reconstructs a selected
+   BA scenario-metrics table from packaged load, reference CF, loss
+   assumptions, and capacity metadata. MISO is the default worked example, and a
+   plotting appendix compares MISO scenario net load with 2022 EIA actuals.
+2. `notebooks/pooled_region_scenario_metrics_generation.ipynb` builds
+   pooled-region scenario metrics from packaged BA scenario-metrics inputs, with
+   `MISO_SUBREGION_SUM` as the default packaged pooled example.
+3. `notebooks/ba_stress_event_catalog.ipynb` builds BA stress event
+   catalogs, then derives monthly event-count and risk-hour figures from those
+   catalogs.
+4. `notebooks/pairwise_pooling_heatmap.ipynb` reproduces pairwise pooling
    heatmaps for avoided shortfall energy and hours.
-4. `notebooks/anchor_pooling_paths.ipynb` reproduces anchor-BA pooling path
-   plots, including the ERCOT path analysis.
+5. `notebooks/reference_ba_coalition_paths.ipynb` reproduces reference-BA
+   coalition path plots, including the ERCOT path analysis.
 
 All public notebook copies are written to run from the extracted Zenodo package.
 Notebook-generated scratch outputs are written under
@@ -160,8 +189,10 @@ Notebook-generated scratch outputs are written under
   period as 2007-2023.
 - Confirm public notebooks have no personal paths or credential-like text.
 - Run the package script with `--execute`.
-- Review `manifests/package_validation_report.csv` for failures.
-- Build release ZIPs with `scripts/build_paper_release_archives.py`.
+- Review `manifests/package_validation_report_wtk_bchrrr_nsrdb_2007_2023.csv`
+  for failures.
+- Build release ZIPs with
+  `scripts/build_paper_release_archives.py --config configs/net_load/all_bas_2007_2023.yaml`.
 - Verify `manifests/paper_crosswalk.csv` or `paper_crosswalk.csv` has no core
   result depending on unarchived 2024-2059 data.
 - Upload the archive to Zenodo using CC-BY-4.0 and record the DOI in the paper.

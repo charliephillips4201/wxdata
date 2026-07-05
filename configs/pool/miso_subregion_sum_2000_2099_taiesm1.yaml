@@ -1,0 +1,13 @@
+dry_run: true
+net_load_config: ../net_load/all_tell_bas_2000_2099_taiesm1.yaml
+output_root: C:/wxdata_local/wxdata/pooled_scenario_metrics
+
+pools:
+  - region_code: MISO_SUBREGION_SUM
+    members:
+      - MISO_0001
+      - MISO_0004
+      - MISO_0006
+      - MISO_0027
+      - MISO_0035
+      - MISO_8910

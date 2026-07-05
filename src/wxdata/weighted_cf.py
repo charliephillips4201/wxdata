@@ -7,14 +7,16 @@ these by whatever wind/solar MW mix they are testing.
 from __future__ import annotations
 
 from dataclasses import replace
+from functools import lru_cache
 from pathlib import Path
 
 import h5py
 import numpy as np
 import pandas as pd
 
-from wxdata.artifacts import site_cf_h5_path, weighted_cf_output_path
+from wxdata.artifacts import generator_set_label, site_cf_h5_path, weighted_cf_output_path
 from wxdata.config import WxDataConfig
+from wxdata.miso import miso_site_map_path, miso_source_key, read_miso_site_map
 from wxdata.sources import SourceSelection, selections_for_year
 from wxdata.time import is_feb29
 
@@ -64,6 +66,51 @@ def _subset_for_ba(h5_file: h5py.File, ba_code: str) -> np.ndarray:
     return codes == ba_code.upper()
 
 
+@lru_cache(maxsize=None)
+def _cached_miso_site_map(path: str) -> pd.DataFrame:
+    return read_miso_site_map(Path(path))
+
+
+def _subset_for_miso_subregion(
+    h5_file: h5py.File,
+    config: WxDataConfig,
+    selection: SourceSelection,
+    *,
+    kind: str,
+    ba_code: str,
+) -> np.ndarray:
+    if "gids" not in h5_file:
+        raise KeyError(
+            f"Cannot build {ba_code} weighted CF because the total MISO site CF H5 "
+            "does not contain gids for the reviewed subregion workbook join."
+        )
+
+    source = _source_for_kind(selection, kind)
+    source_key = miso_source_key(source, selection, kind=kind)
+    map_path = miso_site_map_path(config)
+    site_map = _cached_miso_site_map(str(map_path))
+    subset = site_map[
+        (site_map["generator_set"] == generator_set_label(config))
+        & (site_map["source_key"] == source_key)
+    ].copy()
+    if subset.empty:
+        raise ValueError(f"No MISO renewable subregion rows for {generator_set_label(config)} {source_key}.")
+
+    subset = subset.drop_duplicates(subset=["gid"], keep="last")
+    gids = pd.Series(np.asarray(h5_file["gids"][:], dtype="int64"), name="gid")
+    joined = pd.DataFrame({"gid": gids}).merge(
+        subset[["gid", "ba_code"]],
+        on="gid",
+        how="left",
+        sort=False,
+    )
+    missing = joined["ba_code"].fillna("").astype(str).str.strip().eq("")
+    if missing.any():
+        sample = ", ".join(str(value) for value in gids.loc[missing].head(5).tolist())
+        raise ValueError(f"{map_path} is missing MISO renewable subregion rows for {source_key} gids: {sample}")
+    return joined["ba_code"].astype(str).str.strip().str.upper().eq(ba_code.upper()).to_numpy(dtype=bool)
+
+
 def _cf_dataset_from_h5(h5_file: h5py.File, kind: str) -> str:
     preferred = f"{kind}_cf"
     if preferred in h5_file:
@@ -93,7 +140,14 @@ def _cf_dataset_from_h5(h5_file: h5py.File, kind: str) -> str:
     raise KeyError(f"No site-level {kind} CF dataset found.")
 
 
-def weighted_cf_frame(cf_path: Path, *, kind: str, ba_code: str | None = None) -> pd.DataFrame:
+def weighted_cf_frame(
+    cf_path: Path,
+    *,
+    kind: str,
+    ba_code: str | None = None,
+    config: WxDataConfig | None = None,
+    selection: SourceSelection | None = None,
+) -> pd.DataFrame:
     """Return hourly BA-level weighted CF for one technology."""
 
     if not cf_path.exists():
@@ -104,7 +158,10 @@ def weighted_cf_frame(cf_path: Path, *, kind: str, ba_code: str | None = None) -
         weights = _weights(h5_file)
         cf_matrix = np.asarray(h5_file[dataset_name][:], dtype=float)
         if ba_code:
-            keep = _subset_for_ba(h5_file, ba_code)
+            if ba_code.upper().startswith("MISO_") and config is not None and selection is not None:
+                keep = _subset_for_miso_subregion(h5_file, config, selection, kind=kind, ba_code=ba_code)
+            else:
+                keep = _subset_for_ba(h5_file, ba_code)
             weights = weights[keep]
             cf_matrix = cf_matrix[:, keep]
     weighted_cf = _weighted_average(cf_matrix, weights)
@@ -162,8 +219,15 @@ def write_weighted_cf_csv(config: WxDataConfig, selection: SourceSelection, *, k
     """Write one BA-level weighted CF CSV for wind or solar."""
 
     source = _source_for_kind(selection, kind)
-    cf_h5 = site_cf_h5_path(_miso_parent_config(config), selection, kind=kind, source=source)
-    frame = weighted_cf_frame(cf_h5, kind=kind, ba_code=_subregion_ba_code(config))
+    parent_config = _miso_parent_config(config)
+    cf_h5 = site_cf_h5_path(parent_config, selection, kind=kind, source=source)
+    frame = weighted_cf_frame(
+        cf_h5,
+        kind=kind,
+        ba_code=_subregion_ba_code(config),
+        config=parent_config,
+        selection=selection,
+    )
     out_path = weighted_cf_output_path(config, selection, kind=kind)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     frame.loc[:, ["time_utc", f"{kind}_cf"]].to_csv(out_path, index=False)

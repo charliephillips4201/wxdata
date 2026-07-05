@@ -53,6 +53,7 @@ data.
 | BA weather | CSV | Write CSV text; pandas reads numeric columns as `float64`. |
 | BA weighted CF | CSV | Write CSV text; pandas reads numeric columns as `float64`. |
 | BA load | CSV | Write CSV text; pandas reads numeric columns as `float64`. |
+| State hourly products | Parquet | Write long state load, CF, scenario-metric, and pooled scenario-metric tables as compressed Parquet. |
 
 This is deliberate. The hourly weather and CF arrays are the large files, so
 `float32` keeps downloads and local storage manageable. Latitude and longitude
@@ -62,7 +63,9 @@ are small metadata arrays used to identify or map points, so keeping them as
 Aggregation and modeling code should use normal pandas/NumPy defaults
 (`float64`) unless a specific H5 write step is intentionally storing a large
 hourly array as `float32`. Final BA-level products remain CSV files because
-they are meant to be easy to inspect and use in notebooks.
+they are meant to be easy to inspect and use in notebooks. Full-period state
+products are wider and much larger because they include GCAM load cases, so
+state hourly products use Parquet while state manifests remain CSV.
 
 Validation comparisons use current wxdata schemas only. Do not rename legacy
 columns or compare shared subsets to make old files pass; a schema mismatch is
@@ -94,6 +97,10 @@ other. Filenames use role labels instead of double-underscore source joins:
 | site CF | `{local_data_root}/site_cf/{hsds_relative_parent}/{generator_set}/{cf_dataset}/{BA_CODE}_{wind\|solar}_{source_label}_{year}.h5` |
 | weighted CF | `{local_data_root}/ba_cf/{hsds_relative_parent}/{generator_set}/{cf_dataset}/{BA_CODE}_{wind\|solar}_{source_label}_{year}.csv` |
 | load forecast | `{local_data_root}/ba_load/{hsds_relative_parent\|mixed/source_label}/{BA_CODE}_{load_source_label}_{year}.csv` |
+| state load | `{local_data_root}/state_load/mixed/{source_bundle}/{STATE}_{source_bundle}_{start_year}_{end_year}_load.parquet` |
+| state wind/solar CF | `{local_data_root}/state_{wind\|solar}_cf/mixed/{source_bundle}/{generator_set}/{cf_dataset}/{STATE}_{source_bundle}_{start_year}_{end_year}_{wind\|solar}_cf.parquet` |
+| state scenario metrics | `{local_data_root}/state_scenario_metrics/mixed/{source_bundle}/{generator_set}/{model_case}/{STATE}_{source_bundle}_{start_year}_{end_year}_scenario_metrics.parquet` |
+| state pooled scenario metrics | `{local_data_root}/state_pooled_scenario_metrics/mixed/{source_bundle}/{generator_set}/{model_case}/{POOL}_{load_case}_{source_bundle}_{start_year}_{end_year}_scenario_metrics.parquet` |
 | TELL work files | `{local_data_root}/tell/{BA_CODE}/{tell_region}/...` |
 | TELL load models | `{local_data_root}/load_models/{BA_CODE}/{tell_region}/...` |
 
@@ -139,13 +146,23 @@ MISO has both direct total-BA products and six direct subregion products. The
 pipeline does not save a summed-subregion MISO output; that comparison belongs
 in analysis notebooks or validation reports.
 
+State load construction uses the same county-to-BA mapping plus static
+`pop_2020` population shares to allocate BA/subregion load to states and DC.
+For MISO state load, only the six explicit MISO subregion codes are valid
+inputs; total `MISO` and `MISO_SUBREGION_SUM` are excluded. State load outputs
+keep raw load as `load_mw__raw` and GCAM-USA scaled load cases as
+`load_mw__gcam_*`. State scenario metrics keep the corresponding
+`net_load_mw__raw` and `net_load_mw__gcam_*` columns wide instead of expanding
+load cases into extra scenario rows.
+
 Only total MISO regridded input files may carry a starter `miso_lrz` column.
-The reviewed runtime source for renewable MISO subregions is the XLSX workbook
-under `inputs/miso_subregions/`. That workbook has one row per
+The reviewed runtime source for renewable MISO subregions is the XLSX spreadsheet
+under `inputs/miso_subregions/`. That spreadsheet has one row per
 `generator_set`, `source_key`, and `gid`, including separate rows for each
-Sup3RCC model/version/scenario. If the MISO Market shapefile misses a point,
-the workbook can be edited manually and normal wxdata commands will use the
-edited labels without extra CLI arguments.
+Sup3RCC model/version/scenario. It maps each total-MISO renewable `gid` to
+`miso_lrz`, `ba_code`, and `ba_number`. If the MISO Market shapefile misses a
+point, the spreadsheet can be edited manually and normal wxdata commands will
+use the edited BA-code assignments without extra CLI arguments.
 
 For Sup3RCC, the registry supplies compact model/version labels because
 different Sup3RCC runs can use different grids. Regridded input filenames

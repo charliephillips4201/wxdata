@@ -211,15 +211,59 @@ def read_regridded_mapping(
     )
 
 
-def _complete_weather_h5(path: Path, variable_map: dict[str, tuple[str, ...]]) -> bool:
+def _complete_weather_h5(
+    path: Path,
+    variable_map: dict[str, tuple[str, ...]],
+    *,
+    mapping: RegriddedMapping | None = None,
+    source: str | None = None,
+    kind: str | None = None,
+) -> bool:
     if not path.exists():
         return False
     try:
         with h5py.File(path, "r") as h5_file:
             required = {"time_utc", "gids", "nameplate_mw", *variable_map.keys()}
-            return required.issubset(set(h5_file.keys()))
+            if not required.issubset(set(h5_file.keys())):
+                return False
+            if mapping is not None and source is not None:
+                return _h5_matches_regridded_mapping(h5_file, mapping, source=source, kind=kind)
+            return True
     except OSError:
         return False
+
+
+def _h5_matches_regridded_mapping(
+    h5_file: h5py.File,
+    mapping: RegriddedMapping,
+    *,
+    source: str,
+    kind: str | None,
+) -> bool:
+    """Return whether an existing site-weather H5 matches the selected static mapping."""
+
+    if "gids" not in h5_file or "nameplate_mw" not in h5_file:
+        return False
+    if not np.array_equal(np.asarray(h5_file["gids"][:], dtype="int64"), mapping.gids.astype("int64")):
+        return False
+    if not np.allclose(
+        np.asarray(h5_file["nameplate_mw"][:], dtype=float),
+        mapping.nameplate_mw.astype(float),
+        rtol=0.0,
+        atol=1e-3,
+    ):
+        return False
+    meta = _mapping_meta_frame(mapping, source, kind=kind)
+    for key in ("latitude", "longitude"):
+        if key not in h5_file or key not in meta:
+            continue
+        expected = pd.to_numeric(meta[key], errors="coerce").to_numpy(dtype=float)
+        if np.isnan(expected).all():
+            continue
+        observed = np.asarray(h5_file[key][:], dtype=float)
+        if not np.allclose(observed, expected, rtol=0.0, atol=1e-5, equal_nan=True):
+            return False
+    return True
 
 
 def _read_meta(
@@ -392,7 +436,7 @@ def download_site_weather_h5(
         "error": "",
     }
     if out_path.exists() and not overwrite:
-        if _complete_weather_h5(out_path, variable_map):
+        if _complete_weather_h5(out_path, variable_map, mapping=mapping, source=source, kind=kind):
             row["status"] = "exists"
             return row
         row["status"] = "repairing_partial"
@@ -582,15 +626,7 @@ def planned_site_weather_downloads(
                         selection,
                         kind=kind,
                     )
-                    if output_h5.exists():
-                        if overwrite:
-                            action = "overwrite"
-                        elif _complete_weather_h5(output_h5, variable_map):
-                            action = "skip existing"
-                        else:
-                            action = "repair partial"
-                    else:
-                        action = "download"
+                    mapping = None
                     gids: int | str = ""
                     mapping_status = "missing"
                     if mapping_path.exists():
@@ -602,6 +638,15 @@ def planned_site_weather_downloads(
                         )
                         gids = len(mapping.gids)
                         mapping_status = "ok"
+                    if output_h5.exists():
+                        if overwrite:
+                            action = "overwrite"
+                        elif _complete_weather_h5(output_h5, variable_map, mapping=mapping, source=source, kind=kind):
+                            action = "skip existing"
+                        else:
+                            action = "repair partial"
+                    else:
+                        action = "download"
                     rows.append(
                         {
                             "region_code": target_config.region_code,

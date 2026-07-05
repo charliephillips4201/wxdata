@@ -32,8 +32,22 @@ load:
   training_weather_source: bchrrr_nsrdb
   tell_training_years: [2019, 2020, 2021, 2022, 2023]
   load_outlier_same_hour_deviation_fraction: 0.4
-  engineered_features: high
-  base_x_variables: [temperature_2m, specifichumidity_2m, windspeed_10m, ghi, Population]
+  x_variables:
+    - temperature_2m
+    - windspeed_10m
+    - ghi
+    - Population
+    - Hour_sin
+    - Hour_cos
+    - DOY_sin
+    - DOY_cos
+    - DOW_sin
+    - DOW_cos
+    - IsHoliday
+    - CoolDegC
+    - HeatDegC
+    - temperature_2m_roll_mean_24h
+    - temperature_2m_roll_mean_72h
   start_time: "2019-01-01 00:00:00"
   mlp_selection: rolling
   mlp_validation_fraction: 0.10

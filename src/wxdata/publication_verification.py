@@ -574,16 +574,16 @@ def compute_renewable_metrics(actual: pd.Series, modeled: pd.Series) -> dict[str
 def compute_load_metrics(actual: pd.Series, modeled: pd.Series) -> dict[str, float | int]:
     actual_arr, modeled_arr = clean_metric_arrays(actual, modeled)
     if actual_arr.size == 0:
-        return {"RMS_ABS": np.nan, "RMS_NOR": np.nan, "MAPE": np.nan, "R2": np.nan, "n_obs": 0}
+        return {"RMS_ABS": np.nan, "RMS_NORM": np.nan, "MAPE": np.nan, "R2": np.nan, "n_obs": 0}
     rms_abs = float(np.sqrt(np.mean((modeled_arr - actual_arr) ** 2)))
     mean_actual = float(np.mean(actual_arr))
-    rms_nor = float(rms_abs / mean_actual) if mean_actual != 0 else np.nan
+    rms_norm = float(rms_abs / mean_actual) if mean_actual != 0 else np.nan
     nonzero = actual_arr != 0
     mape = float(np.mean(np.abs((actual_arr[nonzero] - modeled_arr[nonzero]) / actual_arr[nonzero]))) if np.any(nonzero) else np.nan
     ss_res = float(np.sum((actual_arr - modeled_arr) ** 2))
     ss_tot = float(np.sum((actual_arr - np.mean(actual_arr)) ** 2))
     r2 = float(1.0 - ss_res / ss_tot) if ss_tot > 0 else np.nan
-    return {"RMS_ABS": rms_abs, "RMS_NOR": rms_nor, "MAPE": mape, "R2": r2, "n_obs": int(actual_arr.size)}
+    return {"RMS_ABS": rms_abs, "RMS_NORM": rms_norm, "MAPE": mape, "R2": r2, "n_obs": int(actual_arr.size)}
 
 
 def compute_bias_and_rmse_pct(actual: pd.Series, modeled: pd.Series) -> dict[str, float | int]:
@@ -736,7 +736,7 @@ def _annotation_text(technology: str, metrics: dict[str, float | int]) -> str:
             f"R2 = {float(metrics['R2']):.3f}"
         )
     return (
-        f"RMS_NOR = {float(metrics['RMS_NOR']):.3f}\n"
+        f"RMS_NORM = {float(metrics['RMS_NORM']):.3f}\n"
         f"MAPE = {100.0 * float(metrics['MAPE']):.1f}%\n"
         f"R2 = {float(metrics['R2']):.3f}"
     )

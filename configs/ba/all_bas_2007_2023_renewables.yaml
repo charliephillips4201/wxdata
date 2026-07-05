@@ -4,8 +4,14 @@ dry_run: true
 local_data_root: "C:/wxdata_local/wxdata"
 
 batch:
-  label: ALL_BAS_2007_2059_RENEWABLES
-  region_codes: county_mapping
+  label: ALL_BAS_2007_2023_RENEWABLES
+  region_codes:
+    source: regridded_points
+    generator_set: eia860_2024_operable
+    patterns:
+      - "*_wtk.csv"
+      - "*_bchrrr.csv"
+      - "*_nsrdb.csv"
   include_miso_total: true
   include_miso_subregions: false
 
@@ -21,12 +27,6 @@ forecast_cases:
       wind_source: bchrrr
       solar_source: nsrdb
       load_weather_source: bchrrr_nsrdb
-    - year_range: [2024, 2059]
-      scenario: ssp585
-      wind_source: sup3rcc
-      solar_source: sup3rcc
-      load_weather_source: sup3rcc
-      climate_model: conus_mriesm20_ssp585_r1i1p1f1
 
 weather:
   site_hsds_profile: public

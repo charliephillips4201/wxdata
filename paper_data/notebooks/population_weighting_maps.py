@@ -8,6 +8,22 @@ import numpy as np
 import pandas as pd
 
 
+def _import_contextily():
+    """Import contextily without relying on the Windows certificate store."""
+
+    import ssl
+
+    import certifi
+    from geopy.geocoders import options as geopy_options
+
+    if geopy_options.default_ssl_context is None:
+        geopy_options.default_ssl_context = ssl.create_default_context(cafile=certifi.where())
+
+    import contextily as ctx
+
+    return ctx
+
+
 def clean_county_fips(value: object) -> str:
     """Return a 5-character county FIPS string from CSV values like 27001.0."""
 
@@ -200,12 +216,12 @@ def plot_ba_county_population_map(
 ) -> pd.DataFrame:
     """Plot county population weights for one BA and save the figure."""
 
-    import contextily as ctx
     import geopandas as gpd
     import matplotlib.colors as colors
     import matplotlib.pyplot as plt
     from shapely.geometry import box
 
+    ctx = _import_contextily()
     output_path = Path(output_path)
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
@@ -407,12 +423,12 @@ def plot_arthur_block_population_centroid_map(
 ) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Plot Arthur County block polygons and the weighted centroid."""
 
-    import contextily as ctx
     import geopandas as gpd
     import matplotlib.colors as colors
     import matplotlib.pyplot as plt
     from shapely.geometry import box
 
+    ctx = _import_contextily()
     output_path = Path(output_path)
     output_path.parent.mkdir(parents=True, exist_ok=True)
 

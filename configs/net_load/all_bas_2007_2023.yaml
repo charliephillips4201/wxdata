@@ -1,17 +1,18 @@
 dry_run: true
 local_data_root: C:/wxdata_local/wxdata
-output_root: C:/wxdata_local/wxdata/net_load_scenarios
+output_root: C:/wxdata_local/wxdata/scenario_metrics
 source_bundle: wtk_bchrrr_nsrdb
 start_year: 2007
 end_year: 2023
 generator_set: eia860_2024_operable
+renewable_model_case: standard_no_losses
 wind_cf_dataset: wind_gen_standard_no_losses_2
 solar_cf_dataset: i_pvwattsv8_single_axis_backtracking_no_losses
 wind_loss_pct: 0
 solar_loss_pct: 0
 
 bas:
-  include: [ALL_WITH_LOAD]
+  include: [ALL_WITH_LOAD, ALL_RESOURCE_ONLY_RENEWABLE]
   exclude: []
 
 source_windows:
@@ -38,7 +39,7 @@ scenarios:
   split_wind_shares: [0.0, 0.25, 0.5, 0.75, 1.0]
 
 miso:
-  include_subregion_sum: true
+  include_subregion_sum: false
   subregions: [MISO_0001, MISO_0004, MISO_0006, MISO_0027, MISO_0035, MISO_8910]
   mapping_workbook: inputs/miso_subregions/eia860_2024_operable_miso_subregions.xlsx
   stop_on_capacity_mismatch: true

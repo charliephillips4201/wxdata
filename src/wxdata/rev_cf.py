@@ -27,9 +27,10 @@ def _time_index(h5_file: h5py.File) -> pd.DatetimeIndex:
 
 def _time_mask_for_kind(h5_file: h5py.File, kind: str) -> np.ndarray:
     time_index = _time_index(h5_file)
+    keep = ~((time_index.month == 2) & (time_index.day == 29))
     if kind == "solar":
-        return np.asarray(time_index.minute == 0, dtype=bool)
-    return np.ones(len(time_index), dtype=bool)
+        keep = keep & (time_index.minute == 0)
+    return np.asarray(keep, dtype=bool)
 
 
 def _to_celsius(temp: np.ndarray) -> np.ndarray:
@@ -119,7 +120,9 @@ def _rev_wind_cf(
 ) -> np.ndarray:
     from reV.SAM.generation import WindPower
 
-    time_index = _time_index(h5_file)
+    full_time_index = _time_index(h5_file)
+    keep = _time_mask_for_kind(h5_file, "wind")
+    time_index = full_time_index[keep]
     out = []
     n_sites = int(h5_file["gids"].shape[0])
     interval = _progress_interval(n_sites)
@@ -127,10 +130,10 @@ def _rev_wind_cf(
     for site in range(n_sites):
         resource = pd.DataFrame(
             {
-                "windspeed": np.asarray(h5_file["windspeed_100m"][:, site], dtype=np.float32),
-                "winddirection": np.asarray(h5_file["winddirection_100m"][:, site], dtype=np.float32),
-                "temperature": _to_celsius(h5_file["temperature_2m"][:, site]),
-                "pressure": _to_atm(h5_file["pressure_0m"][:, site]),
+                "windspeed": np.asarray(h5_file["windspeed_100m"][:, site], dtype=np.float32)[keep],
+                "winddirection": np.asarray(h5_file["winddirection_100m"][:, site], dtype=np.float32)[keep],
+                "temperature": _to_celsius(h5_file["temperature_2m"][:, site])[keep],
+                "pressure": _to_atm(h5_file["pressure_0m"][:, site])[keep],
             },
             index=time_index,
         )
@@ -251,14 +254,42 @@ def _site_cf_matrix(
     )
 
 
-def _complete_site_cf_h5(path: Path, dataset_name: str) -> bool:
+def _complete_site_cf_h5(path: Path, dataset_name: str, *, weather_path: Path | None = None) -> bool:
     if not path.exists():
+        return False
+    if weather_path is not None and not weather_path.exists():
         return False
     try:
         with h5py.File(path, "r") as h5_file:
-            return {"time_utc", "gids", "nameplate_mw", dataset_name}.issubset(h5_file.keys())
+            required = {"time_utc", "gids", "nameplate_mw", dataset_name}
+            if not required.issubset(h5_file.keys()):
+                return False
+            if weather_path is not None and not _site_cf_matches_weather_h5(h5_file, weather_path):
+                return False
+            time_index = _time_index(h5_file)
+            return not bool(((time_index.month == 2) & (time_index.day == 29)).any())
     except OSError:
         return False
+
+
+def _site_cf_matches_weather_h5(cf_h5: h5py.File, weather_path: Path) -> bool:
+    """Return whether an existing site-CF H5 still matches its source weather H5."""
+
+    try:
+        with h5py.File(weather_path, "r") as weather_h5:
+            for key in ("gids", "nameplate_mw", "latitude", "longitude"):
+                if key not in weather_h5 or key not in cf_h5:
+                    continue
+                weather_values = np.asarray(weather_h5[key][:])
+                cf_values = np.asarray(cf_h5[key][:])
+                if np.issubdtype(weather_values.dtype, np.number) and np.issubdtype(cf_values.dtype, np.number):
+                    if not np.allclose(cf_values.astype(float), weather_values.astype(float), rtol=0.0, atol=1e-5, equal_nan=True):
+                        return False
+                elif not np.array_equal(cf_values, weather_values):
+                    return False
+    except OSError:
+        return False
+    return True
 
 
 def _site_cf_summary(path: Path, dataset_name: str) -> dict[str, object]:
@@ -368,7 +399,7 @@ def planned_site_cf(
                         climate_model=selection.climate_model,
                     )
                     cf_path = site_cf_h5_path(target_config, selection, kind=kind, source=source)
-                    if _complete_site_cf_h5(cf_path, dataset_name):
+                    if _complete_site_cf_h5(cf_path, dataset_name, weather_path=weather_path):
                         action = "skip existing"
                     elif not weather_path.exists():
                         action = "missing weather"
@@ -448,7 +479,7 @@ def compute_site_cf_for_selection(
         total = task_total or task_index
         started = time.perf_counter()
         try:
-            if _complete_site_cf_h5(cf_path, dataset_name):
+            if _complete_site_cf_h5(cf_path, dataset_name, weather_path=weather_path):
                 row["status"] = "exists"
                 print(
                     f"[site-cf] {task_index}/{total} EXISTS {label} "

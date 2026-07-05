@@ -7,6 +7,7 @@ from typing import Iterable
 
 import h5py
 import pandas as pd
+import pyarrow.parquet as pq
 
 
 def comma_join(values: object) -> str:
@@ -79,7 +80,7 @@ def print_written_manifest(manifest_path: Path, *, label: str) -> None:
         frame = pd.read_csv(manifest_path)
     except Exception:
         return
-    output_columns = [column for column in ("output_csv", "output_h5") if column in frame.columns]
+    output_columns = [column for column in ("output_csv", "output_h5", "output_parquet", "output_path") if column in frame.columns]
     for output_column in output_columns:
         for raw_path in frame[output_column].dropna().astype(str).drop_duplicates():
             if not raw_path:
@@ -98,6 +99,8 @@ def print_file_summary(path: Path) -> None:
         _print_csv_summary(path)
     elif suffix in {".h5", ".hdf5"}:
         _print_h5_summary(path)
+    elif suffix == ".parquet":
+        _print_parquet_summary(path)
     else:
         print(f"  Wrote: {path}")
 
@@ -156,6 +159,19 @@ def _print_h5_summary(path: Path) -> None:
             print(f"    Sites: {sites}")
         if timesteps is not None:
             print(f"    Timesteps: {timesteps}")
+    except Exception as exc:
+        print(f"  Wrote: {path}")
+        print(f"    Summary unavailable: {exc}")
+
+
+def _print_parquet_summary(path: Path) -> None:
+    try:
+        metadata = pq.read_metadata(path)
+        columns = pq.read_schema(path).names
+        print(f"  Wrote: {path}")
+        print("    Format: parquet")
+        print(f"    Rows: {metadata.num_rows:,}")
+        print(f"    Columns: {', '.join(columns)}")
     except Exception as exc:
         print(f"  Wrote: {path}")
         print(f"    Summary unavailable: {exc}")

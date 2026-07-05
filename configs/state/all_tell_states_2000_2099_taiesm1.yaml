@@ -1,0 +1,18 @@
+dry_run: true
+net_load_config: ../net_load/all_tell_bas_2000_2099_taiesm1.yaml
+local_data_root: C:/wxdata_local/wxdata
+paper_data_root: "{repo_root}/paper_data"
+county_mapping: "{repo_root}/inputs/county_mapping/ba_service_territory_2019.csv"
+population: "{repo_root}/inputs/population/county_populations_2000_to_2020.csv"
+gcam_data_dir: "{repo_root}/paper_data/data/source_inputs/gcam_usa"
+
+states:
+  include: [ALL]
+  include_dc: true
+  exclude: []
+
+pool:
+  include: true
+  region_code: US_STATES
+  load_cases: [ALL]
+  strict_all_50_plus_dc: false

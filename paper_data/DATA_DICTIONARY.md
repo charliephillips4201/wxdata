@@ -9,15 +9,25 @@ renewable CF series. Net-load files with renewable generation follow the same
 no-leap CF calendar; zero-renewable BA fallbacks may retain the full load
 calendar.
 
+State hourly products are stored as Parquet files because the full-period state
+tables include raw load plus eight GCAM load cases. BA hourly products remain
+CSV.
+
 ## Products
 
 | Product | Folder | Core columns | Units |
 | --- | --- | --- | --- |
-| BA load | `data/ba_load_2007_2023` | `time_utc`, `load_mw` | MW |
-| BA weather | `data/ba_weather_2007_2023` | `time_utc`, `temperature_2m`, `specifichumidity_2m`, `windspeed_10m`, `ghi`, `relativehumidity_2m`, `pressure_0m` | C, kg/kg, m/s, W/m2, %, Pa |
-| BA wind CF | `data/ba_wind_cf_2007_2023` | `time_utc`, `wind_cf` | capacity factor |
-| BA solar CF | `data/ba_solar_cf_2007_2023` | `time_utc`, `solar_cf` | capacity factor |
-| BA net load | `data/ba_net_load_scenarios_2007_2023` | `time_utc`, `scenario`, `load_mw`, `wind_cf`, `solar_cf`, `wind_mw`, `solar_mw`, `net_load_mw`, `renew_cf_equiv` | mixed |
+| BA load | `data/{source_bundle}_{period}/ba_load` | `time_utc`, `load_mw` | MW |
+| BA weather | `data/{source_bundle}_{period}/ba_weather` | `time_utc`, `temperature_2m`, `specifichumidity_2m`, `windspeed_10m`, `ghi`, `relativehumidity_2m`, `pressure_0m` | C, kg/kg, m/s, W/m2, %, Pa |
+| BA wind CF | `data/{source_bundle}_{period}/ba_wind_cf` | `time_utc`, `wind_cf` | capacity factor |
+| BA solar CF | `data/{source_bundle}_{period}/ba_solar_cf` | `time_utc`, `solar_cf` | capacity factor |
+| BA scenario metrics | `data/{source_bundle}_{period}/ba_scenario_metrics` | always: `time_utc`, `scenario`; when meaningful: `load_mw`, `wind_cf`, `solar_cf`, `wind_mw`, `solar_mw`, `net_load_mw`, `renew_cf_equiv` | mixed |
+| Pooled-region scenario metrics | `data/{source_bundle}_{period}/pooled_scenario_metrics` | `time_utc`, `scenario`, `load_mw`, `wind_cf`, `solar_cf`, `wind_mw`, `solar_mw`, `net_load_mw`, `renew_cf_equiv` | mixed |
+| State load | `data/{source_bundle}_{period}/state_load` | `time_utc`, `load_mw__raw`, `load_mw__gcam_*` | MW |
+| State wind CF | `data/{source_bundle}_{period}/state_wind_cf` | `time_utc`, `wind_cf` | capacity factor |
+| State solar CF | `data/{source_bundle}_{period}/state_solar_cf` | `time_utc`, `solar_cf` | capacity factor |
+| State scenario metrics | `data/{source_bundle}_{period}/state_scenario_metrics` | `time_utc`, `scenario`, `wind_cf`, `solar_cf`, `wind_mw`, `solar_mw`, `renew_cf_equiv`, `load_mw__raw`, `net_load_mw__raw`, `load_mw__gcam_*`, `net_load_mw__gcam_*` | mixed |
+| State pooled scenario metrics | `data/{source_bundle}_{period}/state_pooled_scenario_metrics` | `time_utc`, `scenario`, `load_mw`, `wind_cf`, `solar_cf`, `wind_mw`, `solar_mw`, `net_load_mw`, `renew_cf_equiv` | mixed |
 
 The BA wind and solar CF products are no-scalar-loss reference
 resource-availability profiles. Scalar loss assumptions are applied only when
@@ -83,7 +93,7 @@ provides `specifichumidity_2m` directly. NSRDB provides `ghi`.
 Packaged files follow:
 
 ```text
-{BA}_{source_bundle}_2007_2023_{product_suffix}.csv
+{BA_or_POOL}_{source_bundle}_{period}_{product_suffix}.csv
 ```
 
 The historical source bundle is `wtk_bchrrr_nsrdb`: WTK supports 2007-2014 wind
@@ -101,5 +111,6 @@ checks or document any additional intentional missing-value handling.
 ## BA Identifiers
 
 BA codes follow the wxdata balancing authority mapping. `MISO_SUBREGION_SUM` is
-an analysis aggregate of MISO subregion outputs; it has net-load/load products
-but no physical BA weather product.
+a pooled-region analysis aggregate of the six MISO subregion outputs. It lives
+under `pooled_scenario_metrics`, not the BA product folders, and has no physical
+BA weather product.

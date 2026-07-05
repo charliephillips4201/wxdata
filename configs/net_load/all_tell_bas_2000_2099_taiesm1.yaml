@@ -1,0 +1,48 @@
+dry_run: true
+local_data_root: C:/wxdata_local/wxdata
+output_root: C:/wxdata_local/wxdata/scenario_metrics
+source_bundle: taiesm1_historical_ssp245_v022
+start_year: 2000
+end_year: 2099
+generator_set: eia860_2024_operable
+renewable_model_case: standard_no_losses
+wind_cf_dataset: wind_gen_standard_no_losses_2
+solar_cf_dataset: i_pvwattsv8_single_axis_backtracking_no_losses
+wind_loss_pct: 0
+solar_loss_pct: 0
+
+bas:
+  include: [ALL_WITH_LOAD, ALL_RESOURCE_ONLY_RENEWABLE]
+  exclude: []
+
+source_windows:
+  - years: [2000, 2014]
+    load_source: sup3rcc
+    wind_source: sup3rcc_wind
+    solar_source: sup3rcc_solar
+    wind_cf_dataset: wind_gen_standard_no_losses_2
+    solar_cf_dataset: i_pvwattsv8_single_axis_backtracking_no_losses
+    climate_model: conus_taiesm1_historical_r1i1p1f1/v0.2.2
+    source_label: taiesm1_historical_v022
+
+  - years: [2015, 2099]
+    load_source: sup3rcc
+    wind_source: sup3rcc_wind
+    solar_source: sup3rcc_solar
+    wind_cf_dataset: wind_gen_standard_no_losses_2
+    solar_cf_dataset: i_pvwattsv8_single_axis_backtracking_no_losses
+    climate_model: conus_taiesm1_ssp245_r1i1p1f1/v0.2.2
+    source_label: taiesm1_ssp245_v022
+
+ba_losses: {}
+
+scenarios:
+  include_eia860_operable: true
+  split_wind_shares: [0.0, 0.25, 0.5, 0.75, 1.0]
+
+miso:
+  include_subregion_sum: false
+  subregions: [MISO_0001, MISO_0004, MISO_0006, MISO_0027, MISO_0035, MISO_8910]
+  mapping_workbook: inputs/miso_subregions/eia860_2024_operable_miso_subregions.xlsx
+  stop_on_capacity_mismatch: true
+  capacity_tolerance_mw: 0.001

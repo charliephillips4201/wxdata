@@ -8,39 +8,41 @@ import hashlib
 from pathlib import Path
 import zipfile
 
+import yaml
 
-BUNDLES: dict[str, tuple[str, ...]] = {
-    "wxdata_paper_docs_manifests_notebooks_2007_2023.zip": (
-        "README.md",
-        "DATA_DICTIONARY.md",
-        "SCENARIO_DICTIONARY.md",
-        "SOURCES.md",
-        "paper_crosswalk.csv",
-        "manifests",
-        "notebooks",
-    ),
-    "ba_load_2007_2023.zip": ("data/ba_load_2007_2023",),
-    "ba_weather_2007_2023.zip": ("data/ba_weather_2007_2023",),
-    "ba_wind_cf_2007_2023.zip": ("data/ba_wind_cf_2007_2023",),
-    "ba_solar_cf_2007_2023.zip": ("data/ba_solar_cf_2007_2023",),
-    "ba_net_load_scenarios_2007_2023.zip": ("data/ba_net_load_scenarios_2007_2023",),
-    "source_inputs_and_provenance_2007_2023.zip": ("data/source_inputs",),
-}
+DEFAULT_CONFIG = "configs/net_load/all_bas_2007_2023.yaml"
 
-REQUIRED_MANIFESTS = (
-    "dataset_manifest.csv",
-    "source_file_manifest.csv",
-    "checksums_sha256.csv",
-    "package_validation_report.csv",
-    "eia860_2024_operable_capacity_manifest.csv",
-    "eia860_2022_operable_capacity_manifest.csv",
-)
+
+class ReleaseContext:
+    """Bundle identity derived from the net-load config."""
+
+    def __init__(self, config_path: Path) -> None:
+        with config_path.open("r", encoding="utf-8") as handle:
+            raw = yaml.safe_load(handle) or {}
+        self.config_path = config_path
+        self.source_bundle = str(raw.get("source_bundle") or "wtk_bchrrr_nsrdb")
+        self.start_year = int(raw.get("start_year") or 2007)
+        self.end_year = int(raw.get("end_year") or 2023)
+        self.generator_set = str(raw.get("generator_set") or "eia860_2024_operable")
+
+    @property
+    def period_label(self) -> str:
+        return f"{self.start_year}_{self.end_year}"
+
+    @property
+    def bundle_label(self) -> str:
+        return f"{self.source_bundle}_{self.period_label}"
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--config",
+        default=DEFAULT_CONFIG,
+        help="Net-load config that defines source_bundle, period, and generator set.",
+    )
     parser.add_argument("--paper-data-root", default="paper_data")
-    parser.add_argument("--output-dir", default="release/paper_data_2007_2023")
+    parser.add_argument("--output-dir")
     parser.add_argument(
         "--compression",
         choices=("deflated", "stored"),
@@ -55,13 +57,15 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
+    context = ReleaseContext(Path(args.config).resolve())
     paper_data_root = Path(args.paper_data_root).resolve()
-    output_dir = Path(args.output_dir).resolve()
-    validate_package_inputs(paper_data_root)
+    output_dir = Path(args.output_dir or Path("release") / context.bundle_label).resolve()
+    bundles = bundle_specs(context, paper_data_root)
+    validate_package_inputs(paper_data_root, context, bundles)
     output_dir.mkdir(parents=True, exist_ok=True)
 
     rows: list[dict[str, object]] = []
-    for zip_name, members in BUNDLES.items():
+    for zip_name, members in bundles.items():
         zip_path = output_dir / zip_name
         if zip_path.exists() and not args.overwrite:
             raise SystemExit(f"{zip_path} already exists. Add --overwrite to replace it.")
@@ -86,22 +90,101 @@ def main(argv: list[str] | None = None) -> int:
     validation_path = output_dir / "release_validation_report.csv"
     write_csv(validation_path, release_validation_rows(output_dir, rows))
 
-    print(f"Wrote {len(BUNDLES)} ZIP bundle(s) to {output_dir}")
+    print(f"Wrote {len(bundles)} ZIP bundle(s) to {output_dir}")
     print(f"Wrote ZIP checksums to {checksum_path}")
     print(f"Wrote release validation report to {validation_path}")
     return 0
 
 
-def validate_package_inputs(paper_data_root: Path) -> None:
+def bundle_specs(context: ReleaseContext, paper_data_root: Path) -> dict[str, tuple[str, ...]]:
+    bundle_data = f"data/{context.bundle_label}"
+    specs: dict[str, tuple[str, ...]] = {
+        f"wxdata_paper_docs_manifests_notebooks_{context.bundle_label}.zip": (
+            "README.md",
+            "DATA_DICTIONARY.md",
+            "SCENARIO_DICTIONARY.md",
+            "SOURCES.md",
+            "paper_crosswalk.csv",
+            "manifests",
+            "notebooks",
+        ),
+        f"ba_load_{context.bundle_label}.zip": (f"{bundle_data}/ba_load",),
+        f"ba_weather_{context.bundle_label}.zip": (f"{bundle_data}/ba_weather",),
+        f"ba_wind_cf_{context.bundle_label}.zip": (f"{bundle_data}/ba_wind_cf",),
+        f"ba_solar_cf_{context.bundle_label}.zip": (f"{bundle_data}/ba_solar_cf",),
+        f"ba_scenario_metrics_{context.bundle_label}.zip": (f"{bundle_data}/ba_scenario_metrics",),
+        f"pooled_scenario_metrics_{context.bundle_label}.zip": (
+            f"{bundle_data}/pooled_scenario_metrics",
+        ),
+        f"state_load_{context.bundle_label}.zip": (f"{bundle_data}/state_load",),
+        f"state_wind_cf_{context.bundle_label}.zip": (f"{bundle_data}/state_wind_cf",),
+        f"state_solar_cf_{context.bundle_label}.zip": (f"{bundle_data}/state_solar_cf",),
+        f"state_scenario_metrics_{context.bundle_label}.zip": (f"{bundle_data}/state_scenario_metrics",),
+        f"state_pooled_scenario_metrics_{context.bundle_label}.zip": (
+            f"{bundle_data}/state_pooled_scenario_metrics",
+        ),
+        f"source_inputs_and_provenance_{context.bundle_label}.zip": ("data/source_inputs",),
+    }
+    pooled_dir = paper_data_root / bundle_data / "pooled_scenario_metrics"
+    if not pooled_dir.exists():
+        specs.pop(f"pooled_scenario_metrics_{context.bundle_label}.zip")
+    for product in (
+        "state_load",
+        "state_wind_cf",
+        "state_solar_cf",
+        "state_scenario_metrics",
+        "state_pooled_scenario_metrics",
+    ):
+        if not (paper_data_root / bundle_data / product).exists():
+            specs.pop(f"{product}_{context.bundle_label}.zip")
+    return specs
+
+
+def required_manifests(context: ReleaseContext, paper_data_root: Path) -> tuple[str, ...]:
+    names = [
+        f"dataset_manifest_{context.bundle_label}.csv",
+        f"source_file_manifest_{context.bundle_label}.csv",
+        f"checksums_sha256_{context.bundle_label}.csv",
+        f"package_validation_report_{context.bundle_label}.csv",
+        f"{context.generator_set}_capacity_manifest_{context.bundle_label}.csv",
+        f"ba_scenario_metric_metadata_manifest_{context.bundle_label}.csv",
+        f"ba_scenario_metric_metadata_manifest_validation_{context.bundle_label}.csv",
+        "eia860_2022_operable_capacity_manifest.csv",
+    ]
+    pooled_dir = paper_data_root / "data" / context.bundle_label / "pooled_scenario_metrics"
+    if pooled_dir.exists():
+        names.extend(
+            [
+                f"pooled_region_capacity_manifest_{context.bundle_label}.csv",
+                f"pooled_region_scenario_metric_metadata_manifest_{context.bundle_label}.csv",
+            ]
+        )
+    state_dir = paper_data_root / "data" / context.bundle_label / "state_scenario_metrics"
+    if state_dir.exists():
+        names.extend(
+            [
+                f"state_scenario_metric_metadata_manifest_{context.bundle_label}.csv",
+                f"state_load_scaling_manifest_{context.bundle_label}.csv",
+                f"state_pool_members_manifest_{context.bundle_label}.csv",
+            ]
+        )
+    return tuple(names)
+
+
+def validate_package_inputs(
+    paper_data_root: Path,
+    context: ReleaseContext,
+    bundles: dict[str, tuple[str, ...]],
+) -> None:
     if not paper_data_root.exists():
         raise SystemExit(f"Missing package root: {paper_data_root}")
     missing: list[Path] = []
-    for zip_name, members in BUNDLES.items():
+    for zip_name, members in bundles.items():
         for member in members:
             path = paper_data_root / member
             if not path.exists():
                 missing.append(path)
-    for manifest in REQUIRED_MANIFESTS:
+    for manifest in required_manifests(context, paper_data_root):
         path = paper_data_root / "manifests" / manifest
         if not path.exists():
             missing.append(path)
@@ -149,9 +232,9 @@ def release_validation_rows(output_dir: Path, checksum_rows: list[dict[str, obje
     rows.append(
         {
             "check": "expected_zip_count",
-            "status": "pass" if len(zip_files) == len(BUNDLES) else "fail",
+            "status": "pass" if len(zip_files) == len(checksum_rows) else "fail",
             "observed": len(zip_files),
-            "expected": len(BUNDLES),
+            "expected": len(checksum_rows),
             "details": "|".join(zip_files),
         }
     )

@@ -1,7 +1,8 @@
 dry_run: true
 local_data_root: C:/wxdata_local/wxdata
-output_root: C:/wxdata_local/wxdata/net_load_scenarios
+output_root: C:/wxdata_local/wxdata/scenario_metrics
 generator_set: eia860_2024_operable
+renewable_model_case: standard_no_losses
 wind_loss_pct: 0
 solar_loss_pct: 0
 

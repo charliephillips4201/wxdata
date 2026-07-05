@@ -25,6 +25,7 @@ from wxdata.config import (
     parse_bool,
     resolve_path,
 )
+from wxdata.miso import read_miso_site_map
 
 
 DEFAULT_BAS_WITH_LOAD = (
@@ -97,8 +98,19 @@ DEFAULT_MISO_SUBREGIONS = (
     "MISO_0035",
     "MISO_8910",
 )
+DEFAULT_RESOURCE_ONLY_RENEWABLE_BAS = (
+    "AVRN",
+    "CPLW",
+    "GRIS",
+    "GWA",
+    "HECO",
+    "NBSO",
+    "SEPA",
+    "WWA",
+)
 DEFAULT_CAPACITY_TOLERANCE_MW = 1e-3
-OUTPUT_COLUMNS = (
+CSV_TIME_FORMAT = "%Y-%m-%dT%H:%M:%SZ"
+SCENARIO_METRIC_COLUMNS = (
     "time_utc",
     "scenario",
     "load_mw",
@@ -199,6 +211,7 @@ class NetLoadConfig:
     stop_on_capacity_mismatch: bool
     capacity_tolerance_mw: float
     dry_run: bool
+    renewable_model_case_override: str | None = None
 
 
 @dataclass(frozen=True)
@@ -236,7 +249,7 @@ def load_net_load_config(path: str | Path) -> NetLoadConfig:
         local_data_root=local_data_root,
         repo_root=repo_root,
         inputs_root=inputs_root,
-        default=local_data_root / "net_load_scenarios",
+        default=local_data_root / "scenario_metrics",
     )
     start_year, end_year, years = _parse_period_selection(data)
     source_windows = tuple(_parse_source_window(entry) for entry in _required_list(data, "source_windows"))
@@ -292,13 +305,18 @@ def load_net_load_config(path: str | Path) -> NetLoadConfig:
         stop_on_capacity_mismatch=parse_bool(miso.get("stop_on_capacity_mismatch"), default=True),
         capacity_tolerance_mw=float(miso.get("capacity_tolerance_mw", DEFAULT_CAPACITY_TOLERANCE_MW)),
         dry_run=parse_bool(data.get("dry_run"), default=False),
+        renewable_model_case_override=(
+            safe_slug(str(data["renewable_model_case"]))
+            if data.get("renewable_model_case")
+            else None
+        ),
     )
     _validate_source_windows_cover_years(config)
     return config
 
 
 def net_load_manifest_path(config: NetLoadConfig, *, years: set[int] | None = None) -> Path:
-    """Return the manifest path for net-load outputs."""
+    """Return the manifest path for scenario-metric outputs."""
 
     selected = _selected_years(config, years)
     return _period_case_paths(config, selected)["build_manifest_path"]
@@ -309,7 +327,7 @@ def planned_net_load_builds(
     *,
     years: set[int] | None = None,
 ) -> list[dict[str, object]]:
-    """Return a dry-run plan for configured net-load builds."""
+    """Return a dry-run plan for configured scenario-metric builds."""
 
     rows: list[dict[str, object]] = []
     selected = _selected_years(config, years)
@@ -334,7 +352,7 @@ def planned_net_load_builds(
                 )
         rows.append(
             {
-                "label": f"{ba} net load {selected[0]}-{selected[-1]}",
+                "label": f"{ba} scenario metrics {selected[0]}-{selected[-1]}",
                 "region_code": ba,
                 "ba": ba,
                 "start_year": selected[0],
@@ -349,7 +367,7 @@ def planned_net_load_builds(
                 "output_csv": str(output_path),
                 "scenario_manifest": str(paths["scenario_manifest_path"]),
                 "build_manifest": str(paths["build_manifest_path"]),
-                "expected_columns": OUTPUT_COLUMNS,
+                "expected_columns": SCENARIO_METRIC_COLUMNS,
             }
         )
     return rows
@@ -360,7 +378,7 @@ def build_net_load_outputs(
     *,
     years: set[int] | None = None,
 ) -> Path:
-    """Build configured net-load CSVs and write a manifest."""
+    """Build configured scenario-metric CSVs and write a manifest."""
 
     rows: list[dict[str, object]] = []
     scenario_rows: list[dict[str, object]] = []
@@ -399,10 +417,11 @@ def build_net_load_outputs(
     manifest.parent.mkdir(parents=True, exist_ok=True)
     pd.DataFrame(rows, columns=BUILD_MANIFEST_COLUMNS).to_csv(manifest, index=False)
     scenario_manifest = _period_case_paths(config, selected)["scenario_manifest_path"]
+    scenario_manifest.parent.mkdir(parents=True, exist_ok=True)
     pd.DataFrame(scenario_rows, columns=SCENARIO_MANIFEST_COLUMNS).to_csv(scenario_manifest, index=False)
     error_rows = [row for row in rows if row.get("status") == "error"]
     if errors or error_rows:
-        raise RuntimeError(f"Net-load build had {len(error_rows) or len(errors)} error(s). See {manifest}.")
+        raise RuntimeError(f"Scenario-metric build had {len(error_rows) or len(errors)} error(s). See {manifest}.")
     return manifest
 
 
@@ -429,9 +448,9 @@ def build_scenario_frame(
     include_eia860_operable: bool = True,
     installed_scenario_name: str | None = None,
 ) -> pd.DataFrame:
-    """Expand one hourly load/CF frame into installed and split net-load scenarios."""
+    """Expand one hourly load/CF frame into installed and split scenario metrics."""
 
-    installed_name = installed_scenario_name or f"eia_860_{int(year)}_{ba}_operable"
+    installed_name = installed_scenario_name or f"installed_{int(year)}"
     scenarios = _scenario_specs(
         wind_installed_mw,
         solar_installed_mw,
@@ -440,24 +459,44 @@ def build_scenario_frame(
         installed_scenario_name=installed_name,
     )
 
+    has_load = "load_mw" in base_df.columns
+    has_wind = float(wind_installed_mw) > 0
+    has_solar = float(solar_installed_mw) > 0
     frames: list[pd.DataFrame] = []
     for scenario, _label, wind_cap, solar_cap in scenarios:
-        frame = base_df.copy()
-        total = wind_cap + solar_cap
-        frame["scenario"] = scenario
-        frame["wind_mw"] = frame["wind_cf"].astype(float) * float(wind_cap)
-        frame["solar_mw"] = frame["solar_cf"].astype(float) * float(solar_cap)
-        frame["net_load_mw"] = frame["load_mw"].astype(float) - frame["wind_mw"] - frame["solar_mw"]
-        frame["renew_cf_equiv"] = (
-            (frame["wind_mw"] + frame["solar_mw"]) / float(total)
-            if total > 0
-            else np.nan
+        total = float(wind_cap + solar_cap)
+        frame = pd.DataFrame(
+            {
+                "time_utc": pd.to_datetime(base_df["time_utc"], utc=True),
+                "scenario": scenario,
+            }
         )
-        frames.append(frame.loc[:, OUTPUT_COLUMNS])
+        if has_load:
+            frame["load_mw"] = base_df["load_mw"].astype(float).to_numpy()
+        if has_wind:
+            if "wind_cf" not in base_df.columns:
+                raise ValueError(f"{ba} scenario {scenario} requires wind_cf but it is missing.")
+            frame["wind_cf"] = base_df["wind_cf"].astype(float).to_numpy()
+            frame["wind_mw"] = frame["wind_cf"] * float(wind_cap)
+        if has_solar:
+            if "solar_cf" not in base_df.columns:
+                raise ValueError(f"{ba} scenario {scenario} requires solar_cf but it is missing.")
+            frame["solar_cf"] = base_df["solar_cf"].astype(float).to_numpy()
+            frame["solar_mw"] = frame["solar_cf"] * float(solar_cap)
+        if has_load and total > 0:
+            wind_mw = frame["wind_mw"] if "wind_mw" in frame.columns else 0.0
+            solar_mw = frame["solar_mw"] if "solar_mw" in frame.columns else 0.0
+            frame["net_load_mw"] = frame["load_mw"].astype(float) - wind_mw - solar_mw
+        if total > 0:
+            wind_mw = frame["wind_mw"] if "wind_mw" in frame.columns else 0.0
+            solar_mw = frame["solar_mw"] if "solar_mw" in frame.columns else 0.0
+            frame["renew_cf_equiv"] = (wind_mw + solar_mw) / total
+        columns = [column for column in SCENARIO_METRIC_COLUMNS if column in frame.columns]
+        frames.append(frame.loc[:, columns])
     if not frames:
-        return pd.DataFrame(columns=OUTPUT_COLUMNS)
+        return pd.DataFrame(columns=("time_utc", "scenario"))
     out = pd.concat(frames, ignore_index=True)
-    out["time_utc"] = pd.to_datetime(out["time_utc"], utc=True).dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+    out["time_utc"] = pd.to_datetime(out["time_utc"], utc=True)
     return out
 
 
@@ -496,7 +535,7 @@ def _build_period_output(
     )
     output_path = _period_output_path(config, ba, years)
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    hourly.to_csv(output_path, index=False)
+    hourly.to_csv(output_path, index=False, date_format=CSV_TIME_FORMAT)
     scenarios = "|".join(str(value) for value in hourly["scenario"].drop_duplicates())
     row = _build_manifest_row(
         config,
@@ -527,16 +566,45 @@ def _build_ba_base(
     year: int,
     window: NetLoadSourceWindow,
 ) -> tuple[pd.DataFrame, CapacityResult, CapacityResult]:
-    load_path = load_csv_path(config, ba, year, window)
-    if not load_path.exists():
-        raise MissingLoadError(f"Missing load forecast: {load_path}")
-    load = _read_load_csv(load_path)
     wind_capacity = installed_capacity(config, ba, year, window, kind="wind")
     solar_capacity = installed_capacity(config, ba, year, window, kind="solar")
-    base = load.copy()
-    base = _merge_cf_for_kind(config, base, ba, year, window, kind="wind", capacity=wind_capacity)
-    base = _merge_cf_for_kind(config, base, ba, year, window, kind="solar", capacity=solar_capacity)
+    load_path = load_csv_path(config, ba, year, window)
+    if load_path.exists():
+        base = _read_load_csv(load_path)
+    elif wind_capacity.capacity_mw > 0 or solar_capacity.capacity_mw > 0:
+        base = _resource_only_base(config, ba, year, window, wind_capacity, solar_capacity)
+    else:
+        raise MissingLoadError(f"Missing load forecast and renewable capacity for {ba}: {load_path}")
+
+    if wind_capacity.capacity_mw > 0 and "wind_cf" not in base.columns:
+        base = _merge_cf_for_kind(config, base, ba, year, window, kind="wind", capacity=wind_capacity)
+    if solar_capacity.capacity_mw > 0 and "solar_cf" not in base.columns:
+        base = _merge_cf_for_kind(config, base, ba, year, window, kind="solar", capacity=solar_capacity)
     return base.sort_values("time_utc").reset_index(drop=True), wind_capacity, solar_capacity
+
+
+def _resource_only_base(
+    config: NetLoadConfig,
+    ba: str,
+    year: int,
+    window: NetLoadSourceWindow,
+    wind_capacity: CapacityResult,
+    solar_capacity: CapacityResult,
+) -> pd.DataFrame:
+    base: pd.DataFrame | None = None
+    for kind, capacity in (("wind", wind_capacity), ("solar", solar_capacity)):
+        if capacity.capacity_mw <= 0:
+            continue
+        cf_path = weighted_cf_csv_path(config, ba, year, window, kind=kind)
+        if not cf_path.exists():
+            raise FileNotFoundError(f"Missing {kind} CF for resource-only BA {ba}: {cf_path}")
+        cf = _read_cf_csv(cf_path, kind=kind)
+        cf[f"{kind}_cf"] = cf[f"{kind}_cf"].astype(float) * _loss_multiplier(config, kind, ba=ba)
+        base = cf if base is None else base.merge(cf, on="time_utc", how="inner")
+
+    if base is None or base.empty:
+        raise ValueError(f"No renewable CF timestamps for resource-only BA {ba} {year}.")
+    return base
 
 
 def _build_miso_subregion_sum_base(
@@ -907,7 +975,7 @@ def _capacity_from_miso_workbook(
 ) -> float:
     if "gids" not in h5_file or "nameplate_mw" not in h5_file:
         raise KeyError("MISO H5 must contain gids and nameplate_mw for workbook mapping.")
-    mapping = pd.read_excel(config.miso_mapping_workbook, sheet_name="mapping", dtype=str).fillna("")
+    mapping = read_miso_site_map(config.miso_mapping_workbook)
     source = window.wind_source if kind == "wind" else window.solar_source
     source_key = _miso_mapping_source_key(source, window, kind=kind)
     subset = mapping[
@@ -918,12 +986,12 @@ def _capacity_from_miso_workbook(
         raise ValueError(f"No MISO mapping rows for {config.generator_set} {source_key}.")
     subset["gid"] = pd.to_numeric(subset["gid"], errors="coerce").astype("Int64")
     target = set(config.miso_subregions if ba == "MISO_SUBREGION_SUM" else (ba,))
-    subset = subset[subset["miso_subregion"].astype(str).isin(target)]
+    subset = subset[subset["ba_code"].astype(str).isin(target)]
     gids = pd.Series(np.asarray(h5_file["gids"][:], dtype="int64"), name="gid")
     capacities = pd.Series(np.asarray(h5_file["nameplate_mw"][:], dtype=float), name="capacity_mw")
     frame = pd.concat([gids, capacities], axis=1)
-    joined = frame.merge(subset[["gid", "miso_subregion"]], on="gid", how="left")
-    return float(joined.loc[joined["miso_subregion"].notna(), "capacity_mw"].sum())
+    joined = frame.merge(subset[["gid", "ba_code"]], on="gid", how="left")
+    return float(joined.loc[joined["ba_code"].notna(), "capacity_mw"].sum())
 
 
 def _validate_miso_capacity_sum(
@@ -1000,6 +1068,8 @@ def analysis_period(config: NetLoadConfig, years: tuple[int, ...] | None = None)
 def renewable_model_case(config: NetLoadConfig) -> str:
     """Return the derived renewable model/loss case label."""
 
+    if config.renewable_model_case_override:
+        return config.renewable_model_case_override
     return (
         f"{safe_slug(_period_metadata_value(config, config.years, 'wind_cf_dataset'))}"
         f"__{safe_slug(_period_metadata_value(config, config.years, 'solar_cf_dataset'))}"
@@ -1065,23 +1135,29 @@ def _scenario_specs(
     scenarios: list[tuple[str, str, float, float]] = []
     if include_eia860_operable:
         scenarios.append((installed_scenario_name, "EIA-860 operable", wind_actual, solar_actual))
-    if wind_actual > 0 and solar_actual > 0 and total_actual > 0:
-        for wind_share in split_wind_shares:
+    if total_actual > 0:
+        if wind_actual > 0 and solar_actual > 0:
+            shares = split_wind_shares
+        elif wind_actual > 0:
+            shares = (1.0,)
+        else:
+            shares = (0.0,)
+        for wind_share in shares:
             wind_cap = total_actual * float(wind_share)
             solar_cap = total_actual - wind_cap
-            scenarios.append(
-                (
-                    _split_scenario_name(float(wind_share)),
-                    _split_scenario_label(float(wind_share)),
-                    wind_cap,
-                    solar_cap,
-                )
+            scenario = (
+                _split_scenario_name(float(wind_share)),
+                _split_scenario_label(float(wind_share)),
+                wind_cap,
+                solar_cap,
             )
+            if scenario[0] not in {existing[0] for existing in scenarios}:
+                scenarios.append(scenario)
     return scenarios
 
 
 def installed_scenario_name(generator_set: str, ba: str) -> str:
-    """Return the scenario name that mirrors filtered EIA-860 input filenames."""
+    """Return the canonical installed-capacity public scenario name."""
 
     parts = str(generator_set).split("_")
     if len(parts) < 3 or parts[0] != "eia860" or not parts[1].isdigit():
@@ -1090,8 +1166,7 @@ def installed_scenario_name(generator_set: str, ba: str) -> str:
             f"'eia860_2024_operable', got {generator_set!r}."
         )
     eia_year = parts[1]
-    status = "_".join(parts[2:])
-    return f"eia_860_{eia_year}_{ba}_{status}"
+    return f"installed_{eia_year}"
 
 
 def _collapse_period_capacity(
@@ -1105,6 +1180,12 @@ def _collapse_period_capacity(
     if not capacities:
         return CapacityResult(0.0, None, "")
     values = np.asarray([result.capacity_mw for result in capacities], dtype=float)
+    if np.isnan(values).any():
+        paths = "|".join(sorted({str(result.path or result.source) for result in capacities if result.path or result.source}))
+        raise ValueError(
+            f"{ba} {kind} installed capacity is NaN within {years[0]}-{years[-1]}. "
+            f"Check capacity metadata sources: {paths or 'none'}."
+        )
     delta = float(np.nanmax(values) - np.nanmin(values))
     if delta > config.capacity_tolerance_mw:
         raise ValueError(
@@ -1121,15 +1202,15 @@ def _period_case_paths(config: NetLoadConfig, years: tuple[int, ...]) -> dict[st
     period = f"{int(years[0])}_{int(years[-1])}"
     return {
         "output_dir": output_dir,
-        "build_manifest_path": output_dir / f"net_load_build_manifest_{source_label}_{period}.csv",
-        "scenario_manifest_path": output_dir / f"net_load_scenario_manifest_{source_label}_{period}.csv",
+        "build_manifest_path": output_dir / f"scenario_metrics_build_manifest_{source_label}_{period}.csv",
+        "scenario_manifest_path": output_dir / f"scenario_manifest_{source_label}_{period}.csv",
     }
 
 
 def _period_output_path(config: NetLoadConfig, ba: str, years: tuple[int, ...]) -> Path:
     source_label = _filename_source_label(config, years)
     period = f"{int(years[0])}_{int(years[-1])}"
-    return _period_output_dir(config, years) / f"{_period_output_file_ba(ba)}_{source_label}_{period}_net_load_scenarios.csv"
+    return _period_output_dir(config, years) / f"{_period_output_file_ba(ba)}_{source_label}_{period}_scenario_metrics.csv"
 
 
 def _period_output_file_ba(ba: str) -> str:
@@ -1144,7 +1225,7 @@ def _period_output_dir(config: NetLoadConfig, years: tuple[int, ...]) -> Path:
 
 def _period_source_parent(config: NetLoadConfig, years: tuple[int, ...]) -> Path:
     windows = _period_windows(config, years)
-    if _all_sup3rcc_windows(windows):
+    if _single_sup3rcc_window(windows):
         window = windows[0]
         return source_tree_parent("sup3rcc", int(years[0]), climate_model=window.climate_model)
     return Path("mixed") / safe_slug(config.source_bundle)
@@ -1152,7 +1233,7 @@ def _period_source_parent(config: NetLoadConfig, years: tuple[int, ...]) -> Path
 
 def _filename_source_label(config: NetLoadConfig, years: tuple[int, ...]) -> str:
     windows = _period_windows(config, years)
-    if _all_sup3rcc_windows(windows):
+    if _single_sup3rcc_window(windows):
         window = windows[0]
         label = source_model_slug("sup3rcc", window.climate_model, source_label=window.source_label)
         return label if label.startswith("sup3rcc_") else f"sup3rcc_{label}"
@@ -1177,6 +1258,10 @@ def _all_sup3rcc_windows(windows: tuple[NetLoadSourceWindow, ...]) -> bool:
         and window.solar_source.startswith("sup3rcc")
         for window in windows
     )
+
+
+def _single_sup3rcc_window(windows: tuple[NetLoadSourceWindow, ...]) -> bool:
+    return len(windows) == 1 and _all_sup3rcc_windows(windows)
 
 
 def _source_window_summary(config: NetLoadConfig, years: tuple[int, ...], field: str) -> str:
@@ -1351,8 +1436,11 @@ def _parse_ba_selection(raw: object, *, include_miso_sum: bool) -> tuple[str, ..
     for token in _code_tuple(include):
         if token == "ALL_WITH_LOAD":
             bas.extend(DEFAULT_BAS_WITH_LOAD)
+        elif token in {"ALL_RESOURCE_ONLY_RENEWABLE", "ALL_RESOURCE_ONLY_RENEWABLES"}:
+            bas.extend(DEFAULT_RESOURCE_ONLY_RENEWABLE_BAS)
         elif token == "ALL":
             bas.extend(DEFAULT_BAS_WITH_LOAD)
+            bas.extend(DEFAULT_RESOURCE_ONLY_RENEWABLE_BAS)
         else:
             bas.append(token)
     if include_miso_sum:
@@ -1429,9 +1517,8 @@ def _output_source_name(source: str, window: NetLoadSourceWindow) -> str:
 
 def _regridded_source_name(source: str, window: NetLoadSourceWindow, *, kind: str) -> str:
     if source.startswith("sup3rcc"):
-        base = regridded_source_slug(source, window.climate_model, source_label=window.source_label)
-        source_label = f"{kind}_{base.removeprefix('sup3rcc_')}"
-        return regridded_source_slug(source, window.climate_model, source_label=source_label)
+        resource_source = f"sup3rcc_{kind}" if source == "sup3rcc" else source
+        return regridded_source_slug(resource_source, window.climate_model, source_label=window.source_label)
     return regridded_source_slug(source, window.climate_model, source_label=window.source_label)
 
 

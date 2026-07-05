@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1150" viewBox="0 0 1600 1150" role="img" aria-labelledby="title desc">
+  <title id="title">Paper data process flow</title>
+  <desc id="desc">End-to-end flow from county weather, load forecasts, EIA-860 renewable sites, weighted capacity factors, scenario metrics, stress events, and pooling analyses.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M 0 0 L 12 6 L 0 12 z" fill="#334155"/>
+    </marker>
+    <style>
+      .title { font: 700 34px Arial, sans-serif; fill: #111827; }
+      .subtitle { font: 400 18px Arial, sans-serif; fill: #475569; }
+      .lane-title { font: 700 22px Arial, sans-serif; fill: #111827; }
+      .box-title { font: 700 18px Arial, sans-serif; fill: #111827; }
+      .box-text { font: 400 15px Arial, sans-serif; fill: #334155; }
+      .small { font: 400 13px Arial, sans-serif; fill: #475569; }
+      .lane-load { fill: #e8f5e9; stroke: #81c784; }
+      .lane-renew { fill: #e3f2fd; stroke: #64b5f6; }
+      .lane-analysis { fill: #fff7ed; stroke: #fdba74; }
+      .box { fill: #ffffff; stroke: #94a3b8; stroke-width: 1.5; rx: 8; }
+      .box-emphasis { fill: #fffdf5; stroke: #f59e0b; stroke-width: 2; rx: 8; }
+      .arrow { stroke: #334155; stroke-width: 2.2; fill: none; marker-end: url(#arrow); }
+      .arrow-light { stroke: #64748b; stroke-width: 1.8; fill: none; marker-end: url(#arrow); stroke-dasharray: 6 5; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1150" fill="#f8fafc"/>
+  <text x="60" y="60" class="title">Paper Data Process Flow</text>
+  <text x="60" y="90" class="subtitle">Operational builders create the authoritative files; notebooks expose the same pathway for reviewers.</text>
+
+  <rect x="45" y="125" width="1510" height="260" class="lane-load" rx="14"/>
+  <text x="70" y="160" class="lane-title">Load Forecast Lane</text>
+
+  <rect x="85" y="190" width="210" height="105" class="box"/>
+  <text x="105" y="220" class="box-title">County Points</text>
+  <text x="105" y="245" class="box-text">population-weighted</text>
+  <text x="105" y="265" class="box-text">county centroids</text>
+  <text x="105" y="285" class="small">county_weather_point_selection</text>
+
+  <rect x="350" y="190" width="210" height="105" class="box"/>
+  <text x="370" y="220" class="box-title">BA Weather</text>
+  <text x="370" y="245" class="box-text">county HSDS weather</text>
+  <text x="370" y="265" class="box-text">aggregated to BA hours</text>
+  <text x="370" y="285" class="small">county_hsds_download...</text>
+
+  <rect x="615" y="190" width="210" height="105" class="box"/>
+  <text x="635" y="220" class="box-title">TELL Forecast</text>
+  <text x="635" y="245" class="box-text">weather + calendar</text>
+  <text x="635" y="265" class="box-text">features to load MW</text>
+  <text x="635" y="285" class="small">tell_load_forecast_data_flow</text>
+
+  <rect x="880" y="190" width="210" height="105" class="box"/>
+  <text x="900" y="220" class="box-title">BA Load CSV</text>
+  <text x="900" y="245" class="box-text">hourly load_mw</text>
+  <text x="900" y="265" class="box-text">for each BA</text>
+  <text x="900" y="285" class="small">data/ba_load</text>
+
+  <rect x="1145" y="190" width="250" height="105" class="box"/>
+  <text x="1165" y="220" class="box-title">Load Validation</text>
+  <text x="1165" y="245" class="box-text">2023 forecast vs EIA-930</text>
+  <text x="1165" y="265" class="box-text">all BA and MISO checks</text>
+  <text x="1165" y="285" class="small">all_ba + miso_subregion</text>
+
+  <path d="M 295 242 L 345 242" class="arrow"/>
+  <path d="M 560 242 L 610 242" class="arrow"/>
+  <path d="M 825 242 L 875 242" class="arrow"/>
+  <path d="M 1090 242 L 1140 242" class="arrow"/>
+
+  <rect x="45" y="425" width="1510" height="320" class="lane-renew" rx="14"/>
+  <text x="70" y="460" class="lane-title">Wind And Solar CF Lane</text>
+
+  <rect x="85" y="490" width="210" height="105" class="box"/>
+  <text x="105" y="520" class="box-title">EIA-860 Plants</text>
+  <text x="105" y="545" class="box-text">renewable generator</text>
+  <text x="105" y="565" class="box-text">filter and capacities</text>
+  <text x="105" y="585" class="small">eia860_regridding</text>
+
+  <rect x="350" y="490" width="210" height="105" class="box"/>
+  <text x="370" y="520" class="box-title">Weather Grid Points</text>
+  <text x="370" y="545" class="box-text">nearest WTK, BC-HRRR,</text>
+  <text x="370" y="565" class="box-text">and NSRDB sites</text>
+  <text x="370" y="585" class="small">regridded point CSVs</text>
+
+  <rect x="615" y="490" width="210" height="105" class="box"/>
+  <text x="635" y="520" class="box-title">Site Weather H5</text>
+  <text x="635" y="545" class="box-text">hourly weather at</text>
+  <text x="635" y="565" class="box-text">renewable sites</text>
+  <text x="635" y="585" class="small">site-weather download</text>
+
+  <rect x="880" y="490" width="210" height="105" class="box"/>
+  <text x="900" y="520" class="box-title">Site CF H5</text>
+  <text x="900" y="545" class="box-text">wind and solar CF</text>
+  <text x="900" y="565" class="box-text">from reV/PySAM</text>
+  <text x="900" y="585" class="small">rev-cf compute</text>
+
+  <rect x="1145" y="490" width="250" height="105" class="box"/>
+  <text x="1165" y="520" class="box-title">Weighted BA CF</text>
+  <text x="1165" y="545" class="box-text">nameplate-weighted</text>
+  <text x="1165" y="565" class="box-text">wind_cf and solar_cf</text>
+  <text x="1165" y="585" class="small">data/ba_wind_cf, ba_solar_cf</text>
+
+  <path d="M 295 542 L 345 542" class="arrow"/>
+  <path d="M 560 542 L 610 542" class="arrow"/>
+  <path d="M 825 542 L 875 542" class="arrow"/>
+  <path d="M 1090 542 L 1140 542" class="arrow"/>
+
+  <rect x="615" y="625" width="330" height="82" class="box-emphasis"/>
+  <text x="635" y="655" class="box-title">MISO Subregion Branch</text>
+  <text x="635" y="680" class="box-text">total-MISO H5 + mapping workbook</text>
+  <text x="635" y="700" class="small">filter by ba_code metadata in weighted_cf.py</text>
+
+  <rect x="1010" y="625" width="385" height="82" class="box-emphasis"/>
+  <text x="1030" y="655" class="box-title">MISO Subregion CF CSVs</text>
+  <text x="1030" y="680" class="box-text">MISO_0001, MISO_0004, MISO_0006,</text>
+  <text x="1030" y="700" class="box-text">MISO_0027, MISO_0035, MISO_8910</text>
+
+  <path d="M 985 595 C 985 625 945 648 950 666 L 1005 666" class="arrow-light"/>
+  <path d="M 945 666 L 1005 666" class="arrow"/>
+
+  <rect x="45" y="785" width="1510" height="300" class="lane-analysis" rx="14"/>
+  <text x="70" y="820" class="lane-title">Scenario Metrics And Analysis Lane</text>
+
+  <rect x="85" y="850" width="235" height="105" class="box"/>
+  <text x="105" y="880" class="box-title">Scenario Inputs</text>
+  <text x="105" y="905" class="box-text">load, weighted CF,</text>
+  <text x="105" y="925" class="box-text">capacity, loss assumptions</text>
+  <text x="105" y="945" class="small">net-load config</text>
+
+  <rect x="375" y="850" width="235" height="105" class="box"/>
+  <text x="395" y="880" class="box-title">BA Scenario Metrics</text>
+  <text x="395" y="905" class="box-text">load_mw, wind_mw,</text>
+  <text x="395" y="925" class="box-text">solar_mw, net_load_mw</text>
+  <text x="395" y="945" class="small">ba_scenario_metrics_generation</text>
+
+  <rect x="665" y="850" width="235" height="105" class="box"/>
+  <text x="685" y="880" class="box-title">Pooled Metrics</text>
+  <text x="685" y="905" class="box-text">copper-plate pooled</text>
+  <text x="685" y="925" class="box-text">scenario metrics</text>
+  <text x="685" y="945" class="small">pooled_region_scenario_metrics</text>
+
+  <rect x="955" y="850" width="235" height="105" class="box"/>
+  <text x="975" y="880" class="box-title">Stress Events</text>
+  <text x="975" y="905" class="box-text">high load/net load and</text>
+  <text x="975" y="925" class="box-text">low renewable CF events</text>
+  <text x="975" y="945" class="small">ba_stress_event_catalog</text>
+
+  <rect x="1245" y="850" width="250" height="105" class="box"/>
+  <text x="1265" y="880" class="box-title">Pooling Analyses</text>
+  <text x="1265" y="905" class="box-text">pairwise, coalition,</text>
+  <text x="1265" y="925" class="box-text">and seasonal benefits</text>
+  <text x="1265" y="945" class="small">heatmap, coalition, maps</text>
+
+  <path d="M 320 902 L 370 902" class="arrow"/>
+  <path d="M 610 902 L 660 902" class="arrow-light"/>
+  <path d="M 900 902 L 950 902" class="arrow"/>
+  <path d="M 1190 902 L 1240 902" class="arrow"/>
+
+  <path d="M 985 295 C 985 620 320 620 320 845" class="arrow-light"/>
+  <path d="M 1270 595 C 1270 760 520 760 520 845" class="arrow-light"/>
+  <path d="M 1195 707 C 1195 790 510 790 510 845" class="arrow-light"/>
+
+  <rect x="375" y="985" width="520" height="70" class="box-emphasis"/>
+  <text x="395" y="1015" class="box-title">MISO_SUBREGION_SUM</text>
+  <text x="395" y="1040" class="box-text">net_load.py sums subregion load and renewable MW, then recomputes aggregate CFs.</text>
+  <path d="M 1195 707 C 1195 975 900 1020 900 1020" class="arrow-light"/>
+</svg>

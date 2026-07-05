@@ -27,11 +27,11 @@ Expected package QA:
 The command writes `..\wxdata_zenodo_release\paper_data_2007_2023\` with:
 
 - `wxdata_paper_docs_manifests_notebooks_2007_2023.zip`
-- `ba_load_2007_2023.zip`
-- `ba_weather_2007_2023.zip`
-- `ba_wind_cf_2007_2023.zip`
-- `ba_solar_cf_2007_2023.zip`
-- `ba_net_load_scenarios_2007_2023.zip`
+- `ba_load.zip`
+- `ba_weather.zip`
+- `ba_wind_cf.zip`
+- `ba_solar_cf.zip`
+- `ba_scenario_metrics.zip`
 - `source_inputs_and_provenance_2007_2023.zip`
 - `zip_checksums_sha256.csv`
 - `release_validation_report.csv`

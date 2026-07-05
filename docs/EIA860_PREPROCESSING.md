@@ -11,7 +11,7 @@ to inspect.
 | `preprocessing/merge_eia860.py` | Merge raw plant lat/lon data onto generator records, filter to wind and solar, and write one CSV per BA. | EIA-860 `2___Plant_Y{year}.xlsx`, EIA-860 `3_1_Generator_Y{year}.xlsx` | `inputs/eia860/filtered/eia_860_{year}_{BA}_{status}.csv` |
 | `preprocessing/regrid_eia860.py` | Map each BA's renewable plants to nearest HSDS resource gids. | Filtered EIA CSVs, HSDS resource metadata, `inputs/fips/state_and_county_fips_codes.csv` | Regridded CSVs under the folder passed to `--output-dir` |
 | `preprocessing/compare_regridded.py` | Compare regenerated regridded files against a reference folder. | Staged regridded CSVs and reference regridded CSVs | `reports/regridded_compare.csv` |
-| `preprocessing/build_miso_subregion_mapping.py` | Overlay total MISO regridded points on the MISO Market shapefile and write the reviewed runtime workbook. | `inputs/regridded_points/eia860_2024_operable/MISO_{source}.csv`, MISO Market shapefile | `inputs/miso_subregions/eia860_2024_operable_miso_subregions.xlsx` and validation reports |
+| `preprocessing/build_miso_subregion_mapping.py` | Overlay total MISO regridded points on the MISO Market shapefile and write the reviewed runtime spreadsheet. | `inputs/regridded_points/eia860_2024_operable/MISO_{source}.csv`, MISO Market shapefile | `inputs/miso_subregions/eia860_2024_operable_miso_subregions.xlsx` and validation reports |
 | `preprocessing/run_eia860_preprocess.py` | Convenience wrapper that runs merge, one or many regrid jobs, and compare in order. | Same as above | Staged files under `reports/eia860_regridded_candidate` plus compare report |
 
 When you pass an explicit BA list, `merge_eia860.py` writes one filtered file
@@ -88,13 +88,15 @@ conda run -n wxdata python preprocessing\regrid_eia860.py --year 2022 --ba SWPP 
 
 MISO writes one total MISO mapping with a starter `miso_lrz` column. The normal
 pipeline does not need per-subregion regridded CSV files. Instead, build the
-reviewed MISO workbook after the total MISO files are regenerated.
+reviewed MISO spreadsheet after the total MISO files are regenerated. The
+spreadsheet maps each total-MISO renewable `gid` to `miso_lrz`, `ba_code`, and
+`ba_number`.
 
 ```powershell
 conda run -n wxdata python preprocessing\regrid_eia860.py --year 2022 --ba MISO --source bchrrr,nsrdb --output-dir reports\eia860_regridded_candidate --hsds-profile local
 ```
 
-For the current 2024 operable runtime workbook:
+For the current 2024 operable runtime spreadsheet:
 
 ```powershell
 python preprocessing\build_miso_subregion_mapping.py

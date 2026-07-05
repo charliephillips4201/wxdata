@@ -85,7 +85,7 @@ Read this table before opening code.
 | `preprocessing/merge_eia860.py` | Raw EIA-860 plant/generator workbooks to filtered BA CSVs. |
 | `preprocessing/regrid_eia860.py` | Filtered EIA-860 BA CSVs to HSDS gid mappings. |
 | `preprocessing/compare_regridded.py` | Staged regridded CSVs to comparison report. |
-| `preprocessing/build_miso_subregion_mapping.py` | MISO Market shapefile plus total MISO regridded points to reviewed subregion XLSX. |
+| `preprocessing/build_miso_subregion_mapping.py` | MISO Market shapefile plus total MISO regridded points to reviewed subregion spreadsheet. |
 | `preprocessing/run_eia860_preprocess.py` | Convenience wrapper for the three preprocessing scripts. |
 | `validation/` | Isolated parity scripts. These compare files and do not create production data. |
 
@@ -101,7 +101,8 @@ Read this table before opening code.
 - Only total MISO regridded input files should have starter `miso_lrz`.
 - MISO renewable subregions are read from
   `inputs/miso_subregions/{generator_set}_miso_subregions.xlsx`. The shapefile
-  creates the first pass, but the reviewed workbook is the runtime truth.
+  creates the first pass, but the reviewed spreadsheet is the runtime truth for
+  `miso_lrz`, `ba_code`, and `ba_number`.
 - Sup3rCC year ranges live in run configs and the source registry, not in
   hard-coded pipeline assumptions.
 - County weather is downloaded once per HSDS source/year for all counties from
@@ -112,7 +113,7 @@ Read this table before opening code.
   or year span.
 - Renewable site weather and site CF are scoped by BA. MISO uses aggregate
   `MISO` H5 files first; renewable subregion CSVs are derived later from the
-  total MISO H5 metadata and the reviewed MISO subregion workbook.
+  total MISO H5 metadata and the reviewed MISO subregion spreadsheet.
 - `inputs/` contains small reusable inputs. `local_data_root` contains generated
   and downloaded products.
 - Large hourly H5 arrays are intentionally `float32`, while coordinate metadata

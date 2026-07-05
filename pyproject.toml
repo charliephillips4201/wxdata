@@ -12,6 +12,7 @@ dependencies = [
   "NREL-reV",
   "tell==1.3.0",
   "pandas",
+  "pyarrow",
   "numpy",
   "scipy",
   "h5py",

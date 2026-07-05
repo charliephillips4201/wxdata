@@ -786,10 +786,17 @@ def _training_weather_paths(config: WxDataConfig, selection: SourceSelection) ->
     return tuple(dict.fromkeys(paths))
 
 
-def _tell_prediction_frame(config: WxDataConfig, selection: SourceSelection, year: int) -> pd.DataFrame:
+def _tell_prediction_frame(
+    config: WxDataConfig,
+    selection: SourceSelection,
+    year: int,
+    *,
+    x_variables: list[str] | None = None,
+) -> pd.DataFrame:
     """Build the target-year weather table that TELL predicts from."""
 
     settings = load_settings(config)
+    predictors = x_variables or tell_x_variables(config)
     population = float(settings.get("population", 1.0))
     weather_frames = []
     context_selection = _previous_load_weather_context(config, selection, year)
@@ -826,7 +833,7 @@ def _tell_prediction_frame(config: WxDataConfig, selection: SourceSelection, yea
     frame["Population"] = population
     frame = _add_engineered_features(frame, config)
     frame = frame[pd.to_datetime(frame["Time_UTC"], utc=True).dt.year == int(year)].reset_index(drop=True)
-    frame = frame.dropna(subset=[variable for variable in tell_x_variables(config) if variable in frame.columns])
+    frame = frame.dropna(subset=[variable for variable in predictors if variable in frame.columns])
     columns = [
         "Time_UTC",
         "year",
@@ -845,7 +852,7 @@ def _tell_prediction_frame(config: WxDataConfig, selection: SourceSelection, yea
         "pressure_0m",
         "Population",
     ]
-    for variable in tell_x_variables(config):
+    for variable in predictors:
         if variable not in columns:
             columns.append(variable)
     missing = [column for column in columns if column not in frame.columns]
@@ -992,12 +999,8 @@ def _metric_value(stats: pd.DataFrame | None, metric: str) -> float:
     if stats is None or stats.empty:
         return np.nan
     row = stats.iloc[0]
-    candidates = [metric]
-    if metric == "RMS_NORM":
-        candidates.append("RMS_NOR")
-    for column in candidates:
-        if column in row:
-            return float(row[column])
+    if metric in row:
+        return float(row[metric])
     return np.nan
 
 
@@ -1205,7 +1208,12 @@ def _predict_tell_load(
             f"{prediction_context.year} {prediction_context.load_weather_source}",
             flush=True,
         )
-    target_frame = _tell_prediction_frame(config, selection, selection.year)
+    target_frame = _tell_prediction_frame(
+        config,
+        selection,
+        selection.year,
+        x_variables=list(kwargs["x_variables"]),
+    )
     target_frame.to_csv(
         prediction_dir / f"{region}_weather_{selection.year}.csv",
         index=False,
@@ -1236,6 +1244,73 @@ def tell_forecast(config: WxDataConfig, selection: SourceSelection) -> Path:
     """Train and predict hourly load with TELL's MLP API."""
 
     trained = _train_tell_model(config, selection)
+    return _predict_tell_load(config, selection, trained)
+
+
+def _optional_resolved_path(config: WxDataConfig, value: object) -> Path | None:
+    if value in (None, ""):
+        return None
+    return _resolve_local_path(config, value)
+
+
+def _tell_predict_paths(config: WxDataConfig) -> dict[str, Path]:
+    settings = load_settings(config)
+    region = _tell_region(config)
+    tell_root = config.paths["tell"] / config.region_code / region
+    return {
+        "model_dir": _optional_resolved_path(
+            config,
+            settings.get("model_dir") or settings.get("model_output_directory"),
+        )
+        or config.paths["load_models"] / config.region_code / region,
+        "prediction_dir": _optional_resolved_path(config, settings.get("prediction_dir"))
+        or tell_root / "prediction",
+        "x_variables_path": _optional_resolved_path(config, settings.get("x_variables_path"))
+        or tell_root / "training" / f"{region}_x_variables.txt",
+    }
+
+
+def _read_saved_tell_x_variables(path: Path) -> list[str]:
+    if not path.exists():
+        raise FileNotFoundError(f"Missing saved TELL predictor list: {path}")
+    variables = [line.strip() for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+    if not variables:
+        raise ValueError(f"Saved TELL predictor list is empty: {path}")
+    return variables
+
+
+def _load_saved_tell_model(config: WxDataConfig) -> dict[str, object]:
+    """Return the saved TELL model context used by load.mode=tell_predict."""
+
+    settings = load_settings(config)
+    region = _tell_region(config)
+    paths = _tell_predict_paths(config)
+    model_dir = paths["model_dir"]
+    if not model_dir.exists():
+        raise FileNotFoundError(f"Missing saved TELL model directory: {model_dir}")
+    model_files = sorted(model_dir.glob(f"{region}_*.joblib"))
+    if not model_files:
+        raise FileNotFoundError(f"No saved TELL model files found in {model_dir} for region {region}.")
+    x_variables = _read_saved_tell_x_variables(paths["x_variables_path"])
+    paths["prediction_dir"].mkdir(parents=True, exist_ok=True)
+    return {
+        "region": region,
+        "prediction_dir": paths["prediction_dir"],
+        "model_dir": model_dir,
+        "kwargs": {
+            "x_variables": x_variables,
+            "y_variables": ["Load"],
+            "add_dayofweek_xvars": bool(settings.get("add_dayofweek_xvars", False)),
+            "verbose": bool(settings.get("verbose", False)),
+        },
+        "training_weather_source": settings.get("training_weather_source", ""),
+    }
+
+
+def tell_predict_forecast(config: WxDataConfig, selection: SourceSelection) -> Path:
+    """Predict hourly load from existing TELL model artifacts without retraining."""
+
+    trained = _load_saved_tell_model(config)
     return _predict_tell_load(config, selection, trained)
 
 
@@ -1359,6 +1434,8 @@ def forecast_selection(config: WxDataConfig, selection: SourceSelection) -> Path
         return actual_passthrough(config, selection)
     if mode == "tell":
         return tell_forecast(config, selection)
+    if mode == "tell_predict":
+        return tell_predict_forecast(config, selection)
     raise ValueError(f"Unsupported load.mode: {mode}")
 
 
@@ -1382,29 +1459,50 @@ def planned_load_forecasts(
             continue
         for selection in selections_for_year(config.source_windows, year):
             for target_config in target_configs:
+                mode = load_mode(target_config)
                 input_weather = load_weather_path(target_config, selection)
                 training_selection = _training_selection(target_config, selection)
                 training_source = training_selection.load_weather_source
                 training_years = [int(year) for year in tell_training_years(target_config)]
-                training_context = (
-                    _previous_load_weather_context(target_config, training_selection, min(training_years))
-                    if training_years
-                    else None
-                )
+                training_context = None
+                if mode == "tell" and training_years:
+                    training_context = _previous_load_weather_context(
+                        target_config,
+                        training_selection,
+                        min(training_years),
+                    )
                 prediction_context = _previous_load_weather_context(
                     target_config,
                     selection,
                     selection.year,
                 )
-                training_inputs = _training_weather_paths(target_config, selection)
+                training_inputs = (
+                    tuple()
+                    if mode == "tell_predict"
+                    else _training_weather_paths(target_config, selection)
+                )
                 prediction_context_inputs = (
                     (str(load_weather_path(target_config, prediction_context)),)
                     if prediction_context is not None
                     else ()
                 )
                 out_path = load_output_path(target_config, selection)
+                artifact_inputs: tuple[str, ...] = tuple()
+                if mode == "tell_predict":
+                    artifact_paths = _tell_predict_paths(target_config)
+                    artifact_inputs = (
+                        str(artifact_paths["model_dir"]),
+                        str(artifact_paths["x_variables_path"]),
+                    )
                 all_inputs = tuple(
-                    dict.fromkeys((str(input_weather), *prediction_context_inputs, *training_inputs))
+                    dict.fromkeys(
+                        (
+                            str(input_weather),
+                            *prediction_context_inputs,
+                            *training_inputs,
+                            *artifact_inputs,
+                        )
+                    )
                 )
                 missing_inputs = [path for path in all_inputs if not Path(path).exists()]
                 rows.append(
@@ -1413,6 +1511,7 @@ def planned_load_forecasts(
                         "region_code": target_config.region_code,
                         "year": selection.year,
                         "forecast_case": selection.forecast_case,
+                        "load_mode": mode,
                         "training_weather_source": training_source,
                         **{
                             f"training_{key}": value
@@ -1474,6 +1573,7 @@ def forecast_load(config: WxDataConfig, *, years: set[int] | None = None) -> Pat
                 "tell_region": _tell_region(target_config),
                 "year": selection.year,
                 "forecast_case": selection.forecast_case,
+                "load_mode": load_mode(target_config),
                 "training_weather_source": training_selection.load_weather_source,
                 "load_weather_source": selection.load_weather_source,
                 **{

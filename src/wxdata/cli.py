@@ -51,6 +51,18 @@ from wxdata.net_load import (
     net_load_manifest_path,
     planned_net_load_builds,
 )
+from wxdata.pool import (
+    build_pooled_outputs,
+    load_pool_config,
+    planned_pool_builds,
+    pool_manifest_path,
+)
+from wxdata.state_metrics import (
+    build_state_metric_outputs,
+    load_state_metrics_config,
+    planned_state_metric_builds,
+    state_metrics_manifest_path,
+)
 from wxdata.publication_verification import (
     PublicationVerificationOptions,
     write_publication_verification,
@@ -233,6 +245,47 @@ def cmd_net_load_build(args: argparse.Namespace) -> int:
         return 0
     manifest = build_net_load_outputs(config, years=years)
     print_written_manifest(manifest, label="net-load")
+    return 0
+
+
+def cmd_pool_build(args: argparse.Namespace) -> int:
+    config = load_pool_config(args.config)
+    dry_run = False if args.execute else args.dry_run or config.dry_run
+    if dry_run:
+        print_standard_plan(
+            title="Pooled scenario-metrics build dry run",
+            config_path=args.config,
+            region_code="POOL",
+            local_data_root=config.local_data_root,
+            manifest_path=pool_manifest_path(config),
+            rows=planned_pool_builds(config),
+            years=set(range(config.start_year, config.end_year + 1)),
+            nothing_message="Nothing was pooled. Add --execute to run this plan.",
+        )
+        return 0
+    manifest = build_pooled_outputs(config)
+    print_written_manifest(manifest, label="pooled scenario metrics")
+    return 0
+
+
+def cmd_state_build(args: argparse.Namespace) -> int:
+    config = load_state_metrics_config(args.config)
+    years = _parse_year_filter(getattr(args, "years", None))
+    dry_run = False if args.execute else args.dry_run or config.dry_run
+    if dry_run:
+        print_standard_plan(
+            title="State scenario-metrics build dry run",
+            config_path=args.config,
+            region_code="STATE",
+            local_data_root=config.local_data_root,
+            manifest_path=state_metrics_manifest_path(config, years=years),
+            rows=planned_state_metric_builds(config, years=years),
+            years=years,
+            nothing_message="Nothing was built. Add --execute to run this plan.",
+        )
+        return 0
+    manifest = build_state_metric_outputs(config, years=years)
+    print_written_manifest(manifest, label="state metrics")
     return 0
 
 
@@ -747,6 +800,19 @@ def build_parser() -> argparse.ArgumentParser:
     _add_config_args(net_load_build)
     _add_year_filter(net_load_build)
     net_load_build.set_defaults(func=cmd_net_load_build)
+
+    pool = subparsers.add_parser("pool", help="pooled-region scenario commands")
+    pool_sub = pool.add_subparsers(dest="pool_command", required=True)
+    pool_build = pool_sub.add_parser("build")
+    _add_config_args(pool_build)
+    pool_build.set_defaults(func=cmd_pool_build)
+
+    state = subparsers.add_parser("state", help="state-level scenario commands")
+    state_sub = state.add_subparsers(dest="state_command", required=True)
+    state_build = state_sub.add_parser("build")
+    _add_config_args(state_build)
+    _add_year_filter(state_build)
+    state_build.set_defaults(func=cmd_state_build)
 
     forecast = subparsers.add_parser("forecast", help="forecast commands")
     forecast_sub = forecast.add_subparsers(dest="forecast_command", required=True)

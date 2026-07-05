@@ -5,10 +5,13 @@ dependencies:
   - python=3.10
   - pip
   - pandas
+  - pyarrow
   - numpy
   - scipy
+  - certifi
   - h5py
   - h5pyd
+  - cartopy
   - geopandas
   - contextily
   - pyyaml

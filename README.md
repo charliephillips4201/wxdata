@@ -133,22 +133,23 @@ wxdata net-load build --config configs/net_load/all_bas_2007_2023.yaml
 Add `--execute` to write files. A historical output case is organized like:
 
 ```text
-C:/wxdata_local/wxdata/net_load_scenarios/
+C:/wxdata_local/wxdata/scenario_metrics/
   mixed/
     wtk_bchrrr_nsrdb/
       eia860_2024_operable/
-        wind_gen_standard_no_losses_2__i_pvwattsv8_single_axis_backtracking_no_losses__wind_loss_0pct__solar_loss_0pct/
-          MISO_wtk_bchrrr_nsrdb_2007_2023_net_load_scenarios.csv
-          net_load_scenario_manifest_wtk_bchrrr_nsrdb_2007_2023.csv
-          net_load_build_manifest_wtk_bchrrr_nsrdb_2007_2023.csv
+        standard_no_losses/
+          MISO_wtk_bchrrr_nsrdb_2007_2023_scenario_metrics.csv
+          scenario_manifest_wtk_bchrrr_nsrdb_2007_2023.csv
+          scenario_metrics_build_manifest_wtk_bchrrr_nsrdb_2007_2023.csv
 ```
 
 Sup3rCC outputs preserve the Sup3rCC model/version folder and include `sup3rcc`
 in the filename source label. The `analysis_period` label is derived from
 `source_bundle`, `start_year`, and `end_year`. The `renewable_model_case` folder
-is derived from the wind CF dataset, solar CF dataset, and scalar loss
-assumptions. Optional `ba_losses` entries in the net-load config override the
-global wind/solar scalar-loss percentages for specific BAs.
+is a concise config label such as `standard_no_losses`; the exact wind CF
+dataset, solar CF dataset, and SAM JSON files are written to package manifests
+and the source inputs package. Optional `ba_losses` entries in the net-load
+config override the global wind/solar scalar-loss percentages for specific BAs.
 
 Hourly CSVs intentionally omit file-level and scenario-level metadata to reduce
 size. Installed capacities, scenario shares, and applied loss percentages live
@@ -177,23 +178,27 @@ python scripts/package_paper_dataset.py --config configs/net_load/all_bas_2007_2
 Add `--execute` to write the package under `paper_data/`. The packager uses the
 clean net-load build/config as the BA authority and
 creates one BA-period file per product for load, BA weather, wind CF, solar CF,
-and net-load scenarios. It also packages paper provenance inputs, including raw
-EIA-860 2024 workbooks, filtered/regridded EIA-860 renewable inputs, county
-weather provenance tables, no-scalar-loss SAM configs, net-load loss
-assumptions, validation-only 2022 MISO renewable inputs, and source citations.
+and net-load scenarios. Pooled-region products, such as `MISO_SUBREGION_SUM`,
+are built by the pool command and packaged separately from BA scenario metrics.
+The packager also packages paper provenance inputs, including raw EIA-860 2024
+workbooks, filtered/regridded EIA-860 renewable inputs, county weather
+provenance tables, no-scalar-loss SAM configs, net-load loss assumptions,
+validation-only 2022 MISO renewable inputs, and source citations.
 
 ```text
-paper_data/data/ba_load_2007_2023/
-paper_data/data/ba_weather_2007_2023/
-paper_data/data/ba_wind_cf_2007_2023/
-paper_data/data/ba_solar_cf_2007_2023/
-paper_data/data/ba_net_load_scenarios_2007_2023/
+paper_data/data/wtk_bchrrr_nsrdb_2007_2023/ba_load/
+paper_data/data/wtk_bchrrr_nsrdb_2007_2023/ba_weather/
+paper_data/data/wtk_bchrrr_nsrdb_2007_2023/ba_wind_cf/
+paper_data/data/wtk_bchrrr_nsrdb_2007_2023/ba_solar_cf/
+paper_data/data/wtk_bchrrr_nsrdb_2007_2023/ba_scenario_metrics/
+paper_data/data/wtk_bchrrr_nsrdb_2007_2023/pooled_scenario_metrics/
 paper_data/data/source_inputs/
-paper_data/manifests/dataset_manifest.csv
-paper_data/manifests/source_file_manifest.csv
-paper_data/manifests/checksums_sha256.csv
-paper_data/manifests/package_validation_report.csv
-paper_data/manifests/eia860_2024_operable_capacity_manifest.csv
+paper_data/manifests/dataset_manifest_wtk_bchrrr_nsrdb_2007_2023.csv
+paper_data/manifests/source_file_manifest_wtk_bchrrr_nsrdb_2007_2023.csv
+paper_data/manifests/checksums_sha256_wtk_bchrrr_nsrdb_2007_2023.csv
+paper_data/manifests/package_validation_report_wtk_bchrrr_nsrdb_2007_2023.csv
+paper_data/manifests/eia860_2024_operable_capacity_manifest_wtk_bchrrr_nsrdb_2007_2023.csv
+paper_data/manifests/pooled_region_capacity_manifest_wtk_bchrrr_nsrdb_2007_2023.csv
 paper_data/manifests/eia860_2022_operable_capacity_manifest.csv
 ```
 

@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Notebook-only paper data process flow</title>
+  <desc id="desc">Process diagram using only public Jupyter notebooks, with a final row listing production steps not fully covered by notebooks.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M 0 0 L 12 6 L 0 12 z" fill="#334155"/>
+    </marker>
+    <style>
+      .title { font: 700 34px Arial, sans-serif; fill: #111827; }
+      .subtitle { font: 400 18px Arial, sans-serif; fill: #475569; }
+      .lane-title { font: 700 22px Arial, sans-serif; fill: #111827; }
+      .box-title { font: 700 17px Arial, sans-serif; fill: #111827; }
+      .box-text { font: 400 14px Arial, sans-serif; fill: #334155; }
+      .small { font: 400 12.5px Arial, sans-serif; fill: #475569; }
+      .lane-load { fill: #e8f5e9; stroke: #81c784; }
+      .lane-renew { fill: #e3f2fd; stroke: #64b5f6; }
+      .lane-analysis { fill: #fff7ed; stroke: #fdba74; }
+      .lane-gap { fill: #fef2f2; stroke: #fca5a5; }
+      .box { fill: #ffffff; stroke: #94a3b8; stroke-width: 1.5; rx: 8; }
+      .box-gap { fill: #fffafa; stroke: #ef4444; stroke-width: 1.7; rx: 8; }
+      .arrow { stroke: #334155; stroke-width: 2.2; fill: none; marker-end: url(#arrow); }
+      .arrow-light { stroke: #64748b; stroke-width: 1.8; fill: none; marker-end: url(#arrow); stroke-dasharray: 6 5; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1200" fill="#f8fafc"/>
+  <text x="60" y="58" class="title">Notebook-Only Paper Data Process Flow</text>
+  <text x="60" y="88" class="subtitle">This version uses only public Jupyter notebooks; operational builders are named separately as missing or partial notebook coverage.</text>
+
+  <rect x="45" y="120" width="1510" height="245" class="lane-load" rx="14"/>
+  <text x="70" y="155" class="lane-title">Load Forecast Notebooks</text>
+
+  <rect x="80" y="185" width="220" height="95" class="box"/>
+  <text x="100" y="213" class="box-title">County Point Selection</text>
+  <text x="100" y="237" class="box-text">county centroids and</text>
+  <text x="100" y="256" class="box-text">nearest HSDS points</text>
+  <text x="100" y="274" class="small">county_weather_point_selection</text>
+
+  <rect x="345" y="185" width="230" height="95" class="box"/>
+  <text x="365" y="213" class="box-title">BA Weather Aggregation</text>
+  <text x="365" y="237" class="box-text">county weather staged</text>
+  <text x="365" y="256" class="box-text">and weighted to BA hours</text>
+  <text x="365" y="274" class="small">county_hsds_download...</text>
+
+  <rect x="620" y="185" width="220" height="95" class="box"/>
+  <text x="640" y="213" class="box-title">TELL Load Forecast</text>
+  <text x="640" y="237" class="box-text">one selected BA from</text>
+  <text x="640" y="256" class="box-text">weather and calendar data</text>
+  <text x="640" y="274" class="small">tell_load_forecast_data_flow</text>
+
+  <rect x="885" y="185" width="230" height="95" class="box"/>
+  <text x="905" y="213" class="box-title">All-BA Load Validation</text>
+  <text x="905" y="237" class="box-text">2023 forecast vs actual</text>
+  <text x="905" y="256" class="box-text">across included BAs</text>
+  <text x="905" y="274" class="small">all_ba_2023_load...</text>
+
+  <rect x="1160" y="185" width="270" height="95" class="box"/>
+  <text x="1180" y="213" class="box-title">MISO Load Subregion Check</text>
+  <text x="1180" y="237" class="box-text">direct total MISO vs</text>
+  <text x="1180" y="256" class="box-text">summed subregion forecasts</text>
+  <text x="1180" y="274" class="small">miso_subregion_load...</text>
+
+  <path d="M 300 232 L 340 232" class="arrow"/>
+  <path d="M 575 232 L 615 232" class="arrow"/>
+  <path d="M 840 232 L 880 232" class="arrow"/>
+  <path d="M 1115 232 L 1155 232" class="arrow-light"/>
+
+  <rect x="45" y="395" width="1510" height="245" class="lane-renew" rx="14"/>
+  <text x="70" y="430" class="lane-title">Wind And Solar CF Notebooks</text>
+
+  <rect x="120" y="460" width="290" height="105" class="box"/>
+  <text x="140" y="490" class="box-title">EIA-860 Regridding</text>
+  <text x="140" y="514" class="box-text">filter renewable generators,</text>
+  <text x="140" y="533" class="box-text">match weather grid points,</text>
+  <text x="140" y="552" class="box-text">document MISO mapping workbook</text>
+  <text x="140" y="570" class="small">eia860_regridding_methodology</text>
+
+  <rect x="510" y="460" width="320" height="105" class="box"/>
+  <text x="530" y="490" class="box-title">Renewable Site CF Validation</text>
+  <text x="530" y="514" class="box-text">site weather, site CF,</text>
+  <text x="530" y="533" class="box-text">weighted BA CF, and</text>
+  <text x="530" y="552" class="box-text">2022 actual-generation validation</text>
+  <text x="530" y="570" class="small">power_curve_site_cf_validation</text>
+
+  <rect x="930" y="460" width="355" height="105" class="box"/>
+  <text x="950" y="490" class="box-title">Weighted CF Handoff</text>
+  <text x="950" y="514" class="box-text">notebook validates the method</text>
+  <text x="950" y="533" class="box-text">and checks packaged CF targets</text>
+  <text x="950" y="552" class="box-text">used by scenario metrics</text>
+  <text x="950" y="570" class="small">data/ba_wind_cf and data/ba_solar_cf</text>
+
+  <path d="M 410 512 L 505 512" class="arrow"/>
+  <path d="M 830 512 L 925 512" class="arrow"/>
+
+  <rect x="45" y="670" width="1510" height="290" class="lane-analysis" rx="14"/>
+  <text x="70" y="705" class="lane-title">Scenario Metrics And Analysis Notebooks</text>
+
+  <rect x="80" y="735" width="240" height="95" class="box"/>
+  <text x="100" y="763" class="box-title">BA Scenario Metrics</text>
+  <text x="100" y="787" class="box-text">one selected BA: load,</text>
+  <text x="100" y="806" class="box-text">renewable MW, net load, EQCF</text>
+  <text x="100" y="824" class="small">ba_scenario_metrics_generation</text>
+
+  <rect x="365" y="735" width="250" height="95" class="box"/>
+  <text x="385" y="763" class="box-title">Pooled Region Metrics</text>
+  <text x="385" y="787" class="box-text">pool member BA scenario</text>
+  <text x="385" y="806" class="box-text">metrics into one region</text>
+  <text x="385" y="824" class="small">pooled_region_scenario_metrics</text>
+
+  <rect x="660" y="735" width="245" height="95" class="box"/>
+  <text x="680" y="763" class="box-title">Stress Event Catalog</text>
+  <text x="680" y="787" class="box-text">identify load, net-load,</text>
+  <text x="680" y="806" class="box-text">and low-CF stress events</text>
+  <text x="680" y="824" class="small">ba_stress_event_catalog</text>
+
+  <rect x="950" y="735" width="245" height="95" class="box"/>
+  <text x="970" y="763" class="box-title">Pairwise Pooling</text>
+  <text x="970" y="787" class="box-text">ordered pair avoided</text>
+  <text x="970" y="806" class="box-text">shortfall heatmaps</text>
+  <text x="970" y="824" class="small">pairwise_pooling_heatmap</text>
+
+  <rect x="1240" y="735" width="250" height="95" class="box"/>
+  <text x="1260" y="763" class="box-title">Coalition And Seasonal</text>
+  <text x="1260" y="787" class="box-text">ERCOT paths and seasonal</text>
+  <text x="1260" y="806" class="box-text">partner-benefit maps</text>
+  <text x="1260" y="824" class="small">reference_ba + seasonal maps</text>
+
+  <rect x="660" y="855" width="245" height="62" class="box"/>
+  <text x="680" y="883" class="box-title">Weather Context</text>
+  <text x="680" y="906" class="small">plot_satellite_and_reanalysis</text>
+
+  <path d="M 320 782 L 360 782" class="arrow-light"/>
+  <path d="M 615 782 L 655 782" class="arrow"/>
+  <path d="M 905 782 L 945 782" class="arrow"/>
+  <path d="M 1195 782 L 1235 782" class="arrow"/>
+  <path d="M 782 830 L 782 850" class="arrow-light"/>
+
+  <path d="M 730 280 C 730 360 250 360 250 730" class="arrow-light"/>
+  <path d="M 1105 565 C 1105 635 250 635 250 730" class="arrow-light"/>
+
+  <rect x="45" y="990" width="1510" height="160" class="lane-gap" rx="14"/>
+  <text x="70" y="1025" class="lane-title">Missing Or Partial In Notebook-Only Flow</text>
+
+  <rect x="85" y="1050" width="315" height="70" class="box-gap"/>
+  <text x="105" y="1078" class="box-title">Full all-BA batch runs</text>
+  <text x="105" y="1101" class="box-text">notebooks are mostly one-BA method views</text>
+
+  <rect x="445" y="1050" width="345" height="70" class="box-gap"/>
+  <text x="465" y="1078" class="box-title">Full production H5 creation</text>
+  <text x="465" y="1101" class="box-text">renewable notebooks validate, not rebuild all H5s</text>
+
+  <rect x="835" y="1050" width="325" height="70" class="box-gap"/>
+  <text x="855" y="1078" class="box-title">MISO subregion CF split</text>
+  <text x="855" y="1101" class="box-text">documented, but not executed end-to-end</text>
+
+  <rect x="1205" y="1050" width="305" height="70" class="box-gap"/>
+  <text x="1225" y="1078" class="box-title">Package and release build</text>
+  <text x="1225" y="1101" class="box-text">handled by scripts, not notebooks</text>
+</svg>

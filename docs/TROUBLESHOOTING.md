@@ -18,7 +18,7 @@ the first thing to check.
 | `Missing county centroid regrid CSV` | Load weather has no county-to-gid input. | `inputs/county_centroids/county_population_centroids_regridded.csv`. |
 | `Missing county mapping` | BA has no county service territory rows. | `inputs/county_mapping/ba_service_territory_2019.csv`, `BA_Code`, and `County_FIPS`. |
 | `Missing regridded mapping` | Renewable site weather cannot find `{BA_CODE}_{source}.csv`. | `inputs/regridded_points/{generator_set}/`. Run EIA-860 preprocessing if needed. |
-| Missing MISO subregion labels | MISO renewable subregions are enabled but the reviewed workbook is missing labels. | Check `inputs/miso_subregions/{generator_set}_miso_subregions.xlsx`; blank labels can be filled manually. |
+| Missing MISO subregion labels | MISO renewable subregions are enabled but the reviewed spreadsheet is missing BA-code assignments. | Check `inputs/miso_subregions/{generator_set}_miso_subregions.xlsx`; blank `ba_code` or `ba_number` values can be filled manually. |
 | `no_sites` in a manifest | The BA/source exists but has no installed sites. | This can be valid. Empty CSV/H5 files are intentional for no-site cases. |
 | `Missing SAM config` | reV cannot find the wind or solar SAM JSON. | `configs/sam/` or `renewables.wind_sam_file` / `renewables.solar_sam_file`. |
 | `Weather H5 does not contain wind_cf/solar_cf` | Site weather was downloaded, but CF still needs reV/PySAM. | Provide the SAM configs under `configs/sam/` or set `renewables.wind_sam_file` / `renewables.solar_sam_file`. |
@@ -64,7 +64,7 @@ Check:
 
 - Regridded point CSV exists for the BA and source.
 - Empty no-site mappings are okay.
-- MISO labels come from the reviewed workbook under `inputs/miso_subregions/`.
+- MISO BA-code assignments come from the reviewed spreadsheet under `inputs/miso_subregions/`.
 
 ### `wxdata rev-cf compute`
 

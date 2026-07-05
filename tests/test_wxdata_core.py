@@ -6,6 +6,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
+import wxdata.load as load_module
 from wxdata.artifacts import (
     county_weather_h5_path,
     load_weather_path,
@@ -64,6 +65,7 @@ from wxdata.load import (
     _clean_load_history,
     _configured_mlp_candidates,
     _effective_x_variables,
+    _metric_value,
     _previous_load_weather_context,
     _read_weather_for_year,
     _rolling_validation_windows,
@@ -92,7 +94,7 @@ from wxdata.load_settings import (
     local_timezone_for_region,
     tell_x_variables,
 )
-from wxdata.miso import miso_site_map_path
+from wxdata.miso import miso_site_map_path, read_miso_site_map
 from wxdata.net_load import (
     CapacityResult,
     DEFAULT_CAPACITY_TOLERANCE_MW,
@@ -100,17 +102,20 @@ from wxdata.net_load import (
     NetLoadSourceWindow,
     _build_miso_subregion_sum_base,
     analysis_period,
+    build_net_load_outputs,
     build_scenario_frame,
     installed_scenario_name,
     installed_capacity,
     load_csv_path as net_load_load_csv_path,
     load_net_load_config,
     planned_net_load_builds,
+    regridded_capacity_path,
     renewable_model_case,
     source_window_for_year,
     site_cf_h5_path as net_load_site_cf_h5_path,
     weighted_cf_csv_path as net_load_weighted_cf_csv_path,
 )
+from wxdata.pool import build_pooled_outputs, load_pool_config, planned_pool_builds
 from wxdata.publication_verification import (
     PublicationVerificationOptions,
     _load_component_codes,
@@ -118,7 +123,7 @@ from wxdata.publication_verification import (
     compute_load_metrics,
     compute_renewable_metrics,
 )
-from wxdata.rev_cf import write_site_cf_h5
+from wxdata.rev_cf import _complete_site_cf_h5, write_site_cf_h5
 from wxdata.secrets import resolve_api_key
 from wxdata.site_weather import (
     RegriddedMapping,
@@ -318,6 +323,52 @@ def test_load_predictor_aliases_fail_loudly(tmp_path):
         tell_x_variables(config)
 
 
+def test_tell_predict_mode_uses_saved_model_artifacts(tmp_path, monkeypatch):
+    config = normalize_config(
+        {
+            "region_code": "MISO",
+            "local_data_root": str(tmp_path),
+            "target_years": [2050],
+            "forecast_cases": {
+                "taiesm1": [
+                    {
+                        "years": [2050],
+                        "wind_source": "sup3rcc_wind",
+                        "solar_source": "sup3rcc_solar",
+                        "load_weather_source": "sup3rcc",
+                        "climate_model": "conus_taiesm1_ssp245_r1i1p1f1/v0.2.2",
+                        "source_label": "taiesm1_ssp245_v022",
+                    }
+                ]
+            },
+            "load": {"mode": "tell_predict"},
+        },
+        base_dir=tmp_path,
+    )
+    model_dir = config.paths["load_models"] / "MISO" / "MISO"
+    model_dir.mkdir(parents=True)
+    (model_dir / "MISO_model.joblib").write_text("model", encoding="utf-8")
+    xvars = config.paths["tell"] / "MISO" / "MISO" / "training" / "MISO_x_variables.txt"
+    xvars.parent.mkdir(parents=True)
+    xvars.write_text("temperature_2m\nPopulation\n", encoding="utf-8")
+    selection = selections_for_year(config.source_windows, 2050)[0]
+    output = load_output_path(config, selection)
+
+    def fake_predict_tell_load(config, selection, trained):
+        assert trained["model_dir"] == model_dir
+        assert trained["kwargs"]["x_variables"] == ["temperature_2m", "Population"]
+        output.parent.mkdir(parents=True)
+        pd.DataFrame({"time_utc": ["2050-01-01T00:00:00Z"], "load_mw": [1.0]}).to_csv(
+            output,
+            index=False,
+        )
+        return output
+
+    monkeypatch.setattr(load_module, "_predict_tell_load", fake_predict_tell_load)
+
+    assert forecast_load_selection(config, selection) == output
+
+
 def test_clean_load_history_requires_current_columns(tmp_path):
     config = normalize_config(
         {
@@ -420,21 +471,60 @@ def test_all_bas_2007_2023_load_config_plans_ba_weather_batch():
     assert all("temperature_2m" in row["expected_columns"] for row in rows)
 
 
+def test_all_bas_load_defaults_exclude_humidity_predictors():
+    expected = [
+        "temperature_2m",
+        "windspeed_10m",
+        "ghi",
+        "Population",
+        "Hour_sin",
+        "Hour_cos",
+        "DOY_sin",
+        "DOY_cos",
+        "DOW_sin",
+        "DOW_cos",
+        "IsHoliday",
+        "CoolDegC",
+        "HeatDegC",
+        "temperature_2m_roll_mean_24h",
+        "temperature_2m_roll_mean_72h",
+    ]
+    humidity_predictors = {
+        "specifichumidity_2m",
+        "temperature_2m_x_specifichumidity_2m",
+    }
+
+    for path in (
+        "configs/ba/all_bas_2007_2023_load.yaml",
+        "configs/ba/all_bas_2007_2059_load.yaml",
+    ):
+        config_set = load_config_set(path)
+        assert all(tell_x_variables(config) == expected for config in config_set.configs)
+
+    for path in (
+        "configs/ba/all_bas_2007_2023_load_with_humidity.yaml",
+        "configs/ba/all_bas_2007_2059_load_with_humidity.yaml",
+    ):
+        config_set = load_config_set(path)
+        assert all(
+            humidity_predictors.issubset(tell_x_variables(config))
+            for config in config_set.configs
+        )
+
+
 def test_net_load_default_config_source_windows_and_paths():
     config = load_net_load_config("configs/net_load/all_bas_2007_2023.yaml")
 
     assert config.dry_run is True
-    assert config.bas[-1] == "MISO_SUBREGION_SUM"
+    assert "MISO_SUBREGION_SUM" not in config.bas
+    assert "MISO_8910" in config.bas
     assert "NSB" in config.bas
     assert config.source_bundle == "wtk_bchrrr_nsrdb"
     assert config.start_year == 2007
     assert config.end_year == 2023
     assert config.capacity_tolerance_mw == DEFAULT_CAPACITY_TOLERANCE_MW
     assert analysis_period(config) == "wtk_bchrrr_nsrdb_2007_2023"
-    assert (
-        renewable_model_case(config)
-        == "wind_gen_standard_no_losses_2__i_pvwattsv8_single_axis_backtracking_no_losses__wind_loss_0pct__solar_loss_0pct"
-    )
+    assert renewable_model_case(config) == "standard_no_losses"
     assert source_window_for_year(config, 2014).load_source == "wtk_nsrdb"
     assert source_window_for_year(config, 2023).wind_source == "bchrrr"
 
@@ -446,13 +536,531 @@ def test_net_load_default_config_source_windows_and_paths():
     planned = planned_net_load_builds(config, years={2023})
     assert sum(row["ba"] == "MISO" for row in planned) == 1
     assert str(next(row for row in planned if row["ba"] == "MISO")["output_csv"]).endswith(
-        "net_load_scenarios\\mixed\\wtk_bchrrr_nsrdb\\eia860_2024_operable\\"
-        "wind_gen_standard_no_losses_2__i_pvwattsv8_single_axis_backtracking_no_losses__wind_loss_0pct__solar_loss_0pct\\"
-        "MISO_wtk_bchrrr_nsrdb_2023_2023_net_load_scenarios.csv"
+        "scenario_metrics\\mixed\\wtk_bchrrr_nsrdb\\eia860_2024_operable\\"
+        "standard_no_losses\\"
+        "MISO_wtk_bchrrr_nsrdb_2023_2023_scenario_metrics.csv"
     )
-    full_period_planned = planned_net_load_builds(config)
-    miso_sum_output = Path(next(row for row in full_period_planned if row["ba"] == "MISO_SUBREGION_SUM")["output_csv"])
-    assert miso_sum_output.name == "MISO_SUM_wtk_bchrrr_nsrdb_2007_2023_net_load_scenarios.csv"
+    pool_config = load_pool_config("configs/pool/miso_subregion_sum_2007_2023.yaml")
+    pool_plan = planned_pool_builds(pool_config)
+    assert pool_plan[0]["region_code"] == "MISO_SUBREGION_SUM"
+    assert Path(pool_plan[0]["output_csv"]).name == (
+        "MISO_SUBREGION_SUM_wtk_bchrrr_nsrdb_2007_2023_scenario_metrics.csv"
+    )
+
+
+def test_standard_pool_configs_include_regional_members():
+    config = load_pool_config("configs/pool/standard_pools_2007_2023.yaml")
+    pools = {pool.region_code: pool.members for pool in config.pools}
+
+    assert tuple(pools) == ("MISO_SUBREGION_SUM", "MISO_NCA", "MISO_SA", "WECC", "ROE")
+    assert pools["MISO_NCA"] == ("MISO_0001", "MISO_0004", "MISO_0006", "MISO_0027", "MISO_0035")
+    assert pools["MISO_SA"] == ("MISO_8910",)
+    assert pools["WECC"] == (
+        "AVA",
+        "AZPS",
+        "BANC",
+        "BPAT",
+        "CHPD",
+        "CISO",
+        "DOPD",
+        "EPE",
+        "GCPD",
+        "IID",
+        "IPCO",
+        "LDWP",
+        "NEVP",
+        "NWMT",
+        "PACE",
+        "PACW",
+        "PGE",
+        "PNM",
+        "PSCO",
+        "PSEI",
+        "SCL",
+        "SRP",
+        "TEPC",
+        "TIDC",
+        "TPWR",
+        "WACM",
+        "WALC",
+        "WAUW",
+        "AVRN",
+        "GRIS",
+        "GWA",
+        "WWA",
+    )
+    assert pools["ROE"] == (
+        "AEC",
+        "AECI",
+        "CPLE",
+        "DUK",
+        "FMPP",
+        "FPC",
+        "FPL",
+        "GVL",
+        "HST",
+        "ISNE",
+        "JEA",
+        "LGEE",
+        "NSB",
+        "NYIS",
+        "PJM",
+        "SC",
+        "SCEG",
+        "SEC",
+        "SOCO",
+        "SPA",
+        "SWPP",
+        "TAL",
+        "TEC",
+        "TVA",
+        "CPLW",
+        "NBSO",
+        "SEPA",
+    )
+
+    taiesm = load_pool_config("configs/pool/standard_pools_2000_2099_taiesm1.yaml")
+    assert taiesm.source_bundle == "taiesm1_historical_ssp245_v022"
+    assert taiesm.period_label == "2000_2099"
+    assert taiesm.renewable_model_case == "standard_no_losses"
+    assert {row["region_code"] for row in planned_pool_builds(taiesm)} == set(pools)
+
+
+def test_taiesm1_net_load_uses_bundle_label_for_mixed_sup3rcc_period():
+    config = load_net_load_config("configs/net_load/all_tell_bas_2000_2099_taiesm1.yaml")
+    planned = planned_net_load_builds(config)
+    miso = next(row for row in planned if row["ba"] == "MISO")
+    output = Path(miso["output_csv"])
+
+    assert "mixed\\taiesm1_historical_ssp245_v022" in str(output)
+    assert "standard_no_losses" in str(output)
+    assert len(str(output)) < 260
+    assert output.name == "MISO_taiesm1_historical_ssp245_v022_2000_2099_scenario_metrics.csv"
+    assert "MISO_SUBREGION_SUM" not in {row["ba"] for row in planned}
+
+
+def test_taiesm1_net_load_regridded_capacity_paths_do_not_repeat_kind():
+    config = load_net_load_config("configs/net_load/all_tell_bas_2000_2099_taiesm1.yaml")
+    historical = source_window_for_year(config, 2000)
+    future = source_window_for_year(config, 2015)
+
+    assert regridded_capacity_path(config, "MISO", historical, kind="wind").name == (
+        "MISO_sup3rcc_wind_taiesm1_historical_v022.csv"
+    )
+    assert regridded_capacity_path(config, "MISO", historical, kind="solar").name == (
+        "MISO_sup3rcc_solar_taiesm1_historical_v022.csv"
+    )
+    assert regridded_capacity_path(config, "MISO", future, kind="wind").name == (
+        "MISO_sup3rcc_wind_taiesm1_ssp245_v022.csv"
+    )
+
+
+def test_build_net_load_outputs_creates_scenario_manifest_parent(tmp_path, monkeypatch):
+    window = NetLoadSourceWindow(
+        years=(2023,),
+        load_source="l",
+        wind_source="w",
+        solar_source="s",
+        wind_cf_dataset="w",
+        solar_cf_dataset="s",
+    )
+    config = NetLoadConfig(
+        config_path=tmp_path / "net_load.yaml",
+        repo_root=tmp_path,
+        inputs_root=tmp_path / "inputs",
+        local_data_root=tmp_path / "local",
+        output_root=tmp_path / "scenario_metrics",
+        source_bundle="x",
+        start_year=2023,
+        end_year=2023,
+        generator_set="g",
+        wind_loss_pct=0.0,
+        solar_loss_pct=0.0,
+        ba_losses={},
+        bas=("TEST",),
+        years=(2023,),
+        source_windows=(window,),
+        include_eia860_operable=True,
+        split_wind_shares=(0.0, 0.25, 0.5, 0.75, 1.0),
+        include_miso_subregion_sum=False,
+        miso_subregions=(),
+        miso_mapping_workbook=tmp_path / "inputs" / "miso_subregions" / "map.xlsx",
+        stop_on_capacity_mismatch=False,
+        capacity_tolerance_mw=1e-6,
+        dry_run=False,
+    )
+
+    def fake_build_period_output(config_arg, ba, selected):
+        assert config_arg == config
+        assert ba == "TEST"
+        assert selected == (2023,)
+        return (
+            config.output_root / "unused.csv",
+            {"ba": ba, "status": "ok"},
+            [{"ba": ba, "year": 2023, "scenario": "installed_2023"}],
+        )
+
+    monkeypatch.setattr("wxdata.net_load._build_period_output", fake_build_period_output)
+
+    build_net_load_outputs(config, years={2023})
+
+    scenario_manifests = list(
+        config.output_root.rglob(
+            "scenario_manifest_x_2023_2023.csv"
+        )
+    )
+    assert len(scenario_manifests) == 1
+    assert scenario_manifests[0].is_file()
+
+
+def test_pool_build_sums_member_scenario_metrics(tmp_path):
+    source_root = tmp_path / "scenario_metrics"
+    source_root.mkdir()
+    output_root = tmp_path / "pooled"
+    period = "2020_2020"
+    source_bundle = "bundle"
+    for member, load, wind, solar in (
+        ("A", [10.0, 12.0], [1.0, 2.0], [3.0, 4.0]),
+        ("B", [20.0, 22.0], [5.0, 6.0], [7.0, 8.0]),
+    ):
+        pd.DataFrame(
+            {
+                "time_utc": ["2020-01-01T00:00:00Z", "2020-01-01T01:00:00Z"],
+                "scenario": ["installed_2024", "installed_2024"],
+                "load_mw": load,
+                "wind_mw": wind,
+                "solar_mw": solar,
+                "net_load_mw": [
+                    load[0] - wind[0] - solar[0],
+                    load[1] - wind[1] - solar[1],
+                ],
+            }
+        ).to_csv(source_root / f"{member}_{source_bundle}_{period}_scenario_metrics.csv", index=False)
+    pd.DataFrame(
+        [
+            {
+                "ba": "A",
+                "scenario": "installed_2024",
+                "wind_installed_mw": 10.0,
+                "solar_installed_mw": 20.0,
+                "total_renew_installed_mw": 30.0,
+            },
+            {
+                "ba": "B",
+                "scenario": "installed_2024",
+                "wind_installed_mw": 30.0,
+                "solar_installed_mw": 40.0,
+                "total_renew_installed_mw": 70.0,
+            },
+        ]
+    ).to_csv(source_root / f"scenario_manifest_{source_bundle}_{period}.csv", index=False)
+    config_path = tmp_path / "pool.yaml"
+    config_path.write_text(
+        "\n".join(
+            [
+                f"local_data_root: {tmp_path.as_posix()}",
+                f"source_bundle: {source_bundle}",
+                "start_year: 2020",
+                "end_year: 2020",
+                "generator_set: eia860_2024_operable",
+                "renewable_model_case: case",
+                f"scenario_metrics_root: {source_root.as_posix()}",
+                f"output_root: {output_root.as_posix()}",
+                "pools:",
+                "  - region_code: AB_SUM",
+                "    members: [A, B]",
+            ]
+        ),
+        encoding="utf-8",
+    )
+
+    config = load_pool_config(config_path)
+    manifest = build_pooled_outputs(config)
+    output = output_root / "mixed" / source_bundle / "eia860_2024_operable" / "case" / (
+        f"AB_SUM_{source_bundle}_{period}_scenario_metrics.csv"
+    )
+    frame = pd.read_csv(output)
+
+    assert manifest.exists()
+    assert set(frame["scenario"]) == {
+        "installed_2024",
+        "split_w00_s100",
+        "split_w25_s75",
+        "split_w50_s50",
+        "split_w75_s25",
+        "split_w100_s00",
+    }
+    installed = frame[frame["scenario"].eq("installed_2024")]
+    assert installed["load_mw"].tolist() == [30.0, 34.0]
+    assert installed["wind_mw"].tolist() == [6.0, 8.0]
+    assert installed["solar_mw"].tolist() == [10.0, 12.0]
+    assert np.allclose(installed["wind_cf"], [0.15, 0.2])
+    assert np.allclose(installed["solar_cf"], [1.0 / 6.0, 0.2])
+
+    split_50 = frame[frame["scenario"].eq("split_w50_s50")]
+    assert np.allclose(split_50["wind_mw"], [7.5, 10.0])
+    assert np.allclose(split_50["solar_mw"], [50.0 / 6.0, 10.0])
+    assert np.allclose(split_50["net_load_mw"], [30.0 - 7.5 - 50.0 / 6.0, 14.0])
+
+
+def test_pool_build_harmonizes_feb29_only_installed_mismatch(tmp_path):
+    source_root = tmp_path / "scenario_metrics"
+    source_root.mkdir()
+    output_root = tmp_path / "pooled"
+    period = "2020_2020"
+    source_bundle = "bundle"
+    pd.DataFrame(
+        {
+            "time_utc": [
+                "2020-02-28T23:00:00Z",
+                "2020-02-29T00:00:00Z",
+                "2020-03-01T00:00:00Z",
+            ],
+            "scenario": ["installed_2024", "installed_2024", "installed_2024"],
+            "load_mw": [10.0, 999.0, 12.0],
+            "wind_mw": [1.0, 999.0, 2.0],
+            "solar_mw": [3.0, 999.0, 4.0],
+        }
+    ).to_csv(source_root / f"A_{source_bundle}_{period}_scenario_metrics.csv", index=False)
+    pd.DataFrame(
+        {
+            "time_utc": ["2020-02-28T23:00:00Z", "2020-03-01T00:00:00Z"],
+            "scenario": ["installed_2024", "installed_2024"],
+            "load_mw": [20.0, 22.0],
+            "wind_mw": [5.0, 6.0],
+            "solar_mw": [7.0, 8.0],
+        }
+    ).to_csv(source_root / f"B_{source_bundle}_{period}_scenario_metrics.csv", index=False)
+    pd.DataFrame(
+        [
+            {
+                "ba": "A",
+                "scenario": "installed_2024",
+                "wind_installed_mw": 10.0,
+                "solar_installed_mw": 20.0,
+                "total_renew_installed_mw": 30.0,
+            },
+            {
+                "ba": "B",
+                "scenario": "installed_2024",
+                "wind_installed_mw": 30.0,
+                "solar_installed_mw": 40.0,
+                "total_renew_installed_mw": 70.0,
+            },
+        ]
+    ).to_csv(source_root / f"scenario_manifest_{source_bundle}_{period}.csv", index=False)
+    config_path = tmp_path / "pool.yaml"
+    config_path.write_text(
+        "\n".join(
+            [
+                f"local_data_root: {tmp_path.as_posix()}",
+                f"source_bundle: {source_bundle}",
+                "start_year: 2020",
+                "end_year: 2020",
+                "generator_set: eia860_2024_operable",
+                "renewable_model_case: case",
+                f"scenario_metrics_root: {source_root.as_posix()}",
+                f"output_root: {output_root.as_posix()}",
+                "pools:",
+                "  - region_code: AB_SUM",
+                "    members: [A, B]",
+            ]
+        ),
+        encoding="utf-8",
+    )
+
+    build_pooled_outputs(load_pool_config(config_path))
+    output = output_root / "mixed" / source_bundle / "eia860_2024_operable" / "case" / (
+        f"AB_SUM_{source_bundle}_{period}_scenario_metrics.csv"
+    )
+    frame = pd.read_csv(output)
+    installed = frame[frame["scenario"].eq("installed_2024")]
+
+    assert not frame["time_utc"].str.contains("-02-29").any()
+    assert installed["time_utc"].tolist() == ["2020-02-28T23:00:00Z", "2020-03-01T00:00:00Z"]
+    assert installed["load_mw"].tolist() == [30.0, 34.0]
+    assert installed["wind_mw"].tolist() == [6.0, 8.0]
+    assert installed["solar_mw"].tolist() == [10.0, 12.0]
+
+
+def test_pool_build_rejects_non_feb29_installed_mismatch(tmp_path):
+    source_root = tmp_path / "scenario_metrics"
+    source_root.mkdir()
+    output_root = tmp_path / "pooled"
+    period = "2020_2020"
+    source_bundle = "bundle"
+    pd.DataFrame(
+        {
+            "time_utc": ["2020-01-01T00:00:00Z", "2020-01-01T01:00:00Z"],
+            "scenario": ["installed_2024", "installed_2024"],
+            "load_mw": [10.0, 12.0],
+            "wind_mw": [1.0, 2.0],
+            "solar_mw": [3.0, 4.0],
+        }
+    ).to_csv(source_root / f"A_{source_bundle}_{period}_scenario_metrics.csv", index=False)
+    pd.DataFrame(
+        {
+            "time_utc": ["2020-01-01T00:00:00Z"],
+            "scenario": ["installed_2024"],
+            "load_mw": [20.0],
+            "wind_mw": [5.0],
+            "solar_mw": [7.0],
+        }
+    ).to_csv(source_root / f"B_{source_bundle}_{period}_scenario_metrics.csv", index=False)
+    pd.DataFrame(
+        [
+            {
+                "ba": "A",
+                "scenario": "installed_2024",
+                "wind_installed_mw": 10.0,
+                "solar_installed_mw": 20.0,
+                "total_renew_installed_mw": 30.0,
+            },
+            {
+                "ba": "B",
+                "scenario": "installed_2024",
+                "wind_installed_mw": 30.0,
+                "solar_installed_mw": 40.0,
+                "total_renew_installed_mw": 70.0,
+            },
+        ]
+    ).to_csv(source_root / f"scenario_manifest_{source_bundle}_{period}.csv", index=False)
+    config_path = tmp_path / "pool.yaml"
+    config_path.write_text(
+        "\n".join(
+            [
+                f"local_data_root: {tmp_path.as_posix()}",
+                f"source_bundle: {source_bundle}",
+                "start_year: 2020",
+                "end_year: 2020",
+                "generator_set: eia860_2024_operable",
+                "renewable_model_case: case",
+                f"scenario_metrics_root: {source_root.as_posix()}",
+                f"output_root: {output_root.as_posix()}",
+                "pools:",
+                "  - region_code: AB_SUM",
+                "    members: [A, B]",
+            ]
+        ),
+        encoding="utf-8",
+    )
+
+    with pytest.raises(RuntimeError, match="Pooled scenario-metric build had 1 error"):
+        build_pooled_outputs(load_pool_config(config_path))
+    manifest = output_root / "mixed" / source_bundle / "eia860_2024_operable" / "case" / (
+        f"pool_build_manifest_{source_bundle}_{period}.csv"
+    )
+    reason = pd.read_csv(manifest).loc[0, "skip_or_failure_reason"]
+    assert "first non-Feb-29 timestamp" in reason
+
+
+def test_pool_build_handles_load_only_and_renewable_only_members(tmp_path):
+    source_root = tmp_path / "scenario_metrics"
+    source_root.mkdir()
+    output_root = tmp_path / "pooled"
+    period = "2020_2020"
+    source_bundle = "bundle"
+
+    pd.DataFrame(
+        {
+            "time_utc": ["2020-01-01T00:00:00Z", "2020-01-01T00:00:00Z"],
+            "scenario": ["installed_2024", "split_w00_s100"],
+            "load_mw": [10.0, 10.0],
+            "wind_mw": [1.0, 0.0],
+            "solar_mw": [2.0, 3.0],
+            "net_load_mw": [7.0, 7.0],
+        }
+    ).to_csv(source_root / f"FULL_{source_bundle}_{period}_scenario_metrics.csv", index=False)
+    pd.DataFrame(
+        {
+            "time_utc": ["2020-01-01T00:00:00Z"],
+            "scenario": ["installed_2024"],
+            "load_mw": [20.0],
+        }
+    ).to_csv(source_root / f"LOAD_ONLY_{source_bundle}_{period}_scenario_metrics.csv", index=False)
+    pd.DataFrame(
+        {
+            "time_utc": ["2020-01-01T00:00:00Z", "2020-01-01T00:00:00Z"],
+            "scenario": ["installed_2024", "split_w00_s100"],
+            "wind_mw": [4.0, 0.0],
+            "solar_mw": [0.0, 5.0],
+        }
+    ).to_csv(source_root / f"RENEW_ONLY_{source_bundle}_{period}_scenario_metrics.csv", index=False)
+    pd.DataFrame(
+        [
+            {
+                "ba": "FULL",
+                "scenario": "installed_2024",
+                "wind_installed_mw": 10.0,
+                "solar_installed_mw": 20.0,
+                "total_renew_installed_mw": 30.0,
+            },
+            {
+                "ba": "FULL",
+                "scenario": "split_w00_s100",
+                "wind_installed_mw": 0.0,
+                "solar_installed_mw": 30.0,
+                "total_renew_installed_mw": 30.0,
+            },
+            {
+                "ba": "LOAD_ONLY",
+                "scenario": "installed_2024",
+                "wind_installed_mw": 0.0,
+                "solar_installed_mw": 0.0,
+                "total_renew_installed_mw": 0.0,
+            },
+            {
+                "ba": "RENEW_ONLY",
+                "scenario": "installed_2024",
+                "wind_installed_mw": 40.0,
+                "solar_installed_mw": 0.0,
+                "total_renew_installed_mw": 40.0,
+            },
+            {
+                "ba": "RENEW_ONLY",
+                "scenario": "split_w00_s100",
+                "wind_installed_mw": 0.0,
+                "solar_installed_mw": 40.0,
+                "total_renew_installed_mw": 40.0,
+            },
+        ]
+    ).to_csv(source_root / f"scenario_manifest_{source_bundle}_{period}.csv", index=False)
+    config_path = tmp_path / "pool.yaml"
+    config_path.write_text(
+        "\n".join(
+            [
+                f"local_data_root: {tmp_path.as_posix()}",
+                f"source_bundle: {source_bundle}",
+                "start_year: 2020",
+                "end_year: 2020",
+                "generator_set: eia860_2024_operable",
+                "renewable_model_case: case",
+                f"scenario_metrics_root: {source_root.as_posix()}",
+                f"output_root: {output_root.as_posix()}",
+                "scenarios:",
+                "  split_wind_shares: [0.0]",
+                "pools:",
+                "  - region_code: MIXED_POOL",
+                "    members: [FULL, LOAD_ONLY, RENEW_ONLY]",
+            ]
+        ),
+        encoding="utf-8",
+    )
+
+    build_pooled_outputs(load_pool_config(config_path))
+    output = output_root / "mixed" / source_bundle / "eia860_2024_operable" / "case" / (
+        f"MIXED_POOL_{source_bundle}_{period}_scenario_metrics.csv"
+    )
+    frame = pd.read_csv(output)
+
+    assert frame["scenario"].tolist() == ["installed_2024", "split_w00_s100"]
+    assert frame["load_mw"].tolist() == [30.0, 30.0]
+    assert frame["wind_mw"].tolist() == [5.0, 0.0]
+    assert frame["solar_mw"].tolist() == [2.0, 7.0]
+    assert frame["net_load_mw"].tolist() == [23.0, 23.0]
+    assert np.allclose(frame["wind_cf"], [0.1, 0.1])
+    assert np.allclose(frame["solar_cf"], [0.1, 0.1])
+    assert np.allclose(frame["renew_cf_equiv"], [0.1, 0.1])
 
 
 def test_net_load_ba_specific_losses_override_global_defaults(tmp_path):
@@ -555,7 +1163,7 @@ def test_net_load_scenario_frame_only_splits_when_wind_and_solar_exist():
     assert len(mixed) == 12
     assert np.allclose(mixed["net_load_mw"], mixed["load_mw"] - mixed["wind_mw"] - mixed["solar_mw"])
     assert np.allclose(mixed["renew_cf_equiv"], (mixed["wind_mw"] + mixed["solar_mw"]) / 40.0)
-    assert "eia_860_2023_TEST_operable" in mixed["scenario"].unique()
+    assert "installed_2023" in mixed["scenario"].unique()
     assert list(mixed.columns) == [
         "time_utc",
         "scenario",
@@ -576,13 +1184,37 @@ def test_net_load_scenario_frame_only_splits_when_wind_and_solar_exist():
         wind_installed_mw=0.0,
         solar_installed_mw=30.0,
     )
-    assert solar_only["scenario"].drop_duplicates().tolist() == ["eia_860_2023_TEST_operable"]
+    assert solar_only["scenario"].drop_duplicates().tolist() == ["installed_2023", "split_w00_s100"]
     assert np.allclose(solar_only["solar_mw"], solar_only["solar_cf"] * 30.0)
+    assert "wind_cf" not in solar_only.columns
+
+    load_only = build_scenario_frame(
+        base[["time_utc", "load_mw"]],
+        ba="TEST",
+        year=2023,
+        window=window,
+        wind_installed_mw=0.0,
+        solar_installed_mw=0.0,
+    )
+    assert list(load_only.columns) == ["time_utc", "scenario", "load_mw"]
+    assert load_only["scenario"].drop_duplicates().tolist() == ["installed_2023"]
+
+    resource_only = build_scenario_frame(
+        base[["time_utc", "wind_cf", "solar_cf"]],
+        ba="TEST",
+        year=2023,
+        window=window,
+        wind_installed_mw=10.0,
+        solar_installed_mw=30.0,
+    )
+    assert "load_mw" not in resource_only.columns
+    assert "net_load_mw" not in resource_only.columns
+    assert "renew_cf_equiv" in resource_only.columns
 
 
 def test_net_load_installed_scenario_name_follows_filtered_eia860_convention():
-    assert installed_scenario_name("eia860_2024_operable", "MISO") == "eia_860_2024_MISO_operable"
-    assert installed_scenario_name("eia860_2022_operable", "MISO_0001") == "eia_860_2022_MISO_0001_operable"
+    assert installed_scenario_name("eia860_2024_operable", "MISO") == "installed_2024"
+    assert installed_scenario_name("eia860_2022_operable", "MISO_0001") == "installed_2022"
 
 
 def test_net_load_rejects_old_installed_actual_config_key(tmp_path):
@@ -726,8 +1358,11 @@ def test_net_load_miso_capacity_uses_workbook_when_h5_has_no_ba_code(tmp_path):
             "generator_set": ["eia860_2024_operable"] * 3,
             "source_key": ["sup3rcc_wind_mriesm20_ssp585"] * 3,
             "gid": ["101", "102", "103"],
+            "lat": ["46.0", "46.1", "45.5"],
+            "lon": ["-104.0", "-104.1", "-103.5"],
             "miso_lrz": ["LRZ1", "LRZ1", "LRZ4"],
-            "miso_subregion": ["MISO_0001", "MISO_0001", "MISO_0004"],
+            "ba_code": ["MISO_0001", "MISO_0001", "MISO_0004"],
+            "ba_number": ["0001", "0001", "0004"],
             "assignment_method": ["test"] * 3,
             "notes": [""] * 3,
         }
@@ -921,11 +1556,11 @@ def test_all_bas_load_forecast_dry_run_accepts_year_filter(capsys):
     assert "MISO_0027 load forecast 2007" in captured.out
 
 
-def test_all_bas_renewables_config_expands_without_direct_miso_subregions():
-    config_set = load_config_set("configs/ba/all_bas_2007_2059_renewables.yaml")
+def test_all_bas_wind_config_expands_without_direct_miso_subregions():
+    config_set = load_config_set("configs/ba/all_bas_2007_2059_wind.yaml")
     configs = {config.region_code: config for config in config_set.configs}
 
-    assert config_set.label == "ALL_BAS_2007_2059_RENEWABLES"
+    assert config_set.label == "ALL_BAS_2007_2059_WIND"
     assert {"MISO", "SWPP"}.issubset(configs)
     assert "MISO_0027" not in configs
     assert configs["MISO"].settings["renewables"]["miso_subregions"] is True
@@ -941,6 +1576,33 @@ def test_all_bas_renewables_config_expands_without_direct_miso_subregions():
     assert "MISO" in row_regions
     assert "MISO_0027" in row_regions
     assert "SWPP" in row_regions
+    assert row_regions.count("MISO_0027") == 1
+
+
+def test_all_bas_2007_2023_renewables_config_uses_regridded_source_of_record():
+    config_set = load_config_set("configs/ba/all_bas_2007_2023_renewables.yaml")
+    configs = {config.region_code: config for config in config_set.configs}
+    mapping_root = Path("inputs/regridded_points/eia860_2024_operable")
+    expected_regions = {
+        path.stem.rsplit("_", 1)[0]
+        for pattern in ("*_wtk.csv", "*_bchrrr.csv", "*_nsrdb.csv")
+        for path in mapping_root.glob(pattern)
+    }
+
+    assert config_set.label == "ALL_BAS_2007_2023_RENEWABLES"
+    assert set(configs) == expected_regions
+    assert {"AVRN", "CPLW", "GRIS", "GWA", "MISO", "WWA"}.issubset(configs)
+    assert "MISO_0027" not in configs
+    assert configs["MISO"].settings["renewables"]["miso_subregions"] is True
+    assert configs["AVRN"].target_years[0] == 2007
+    assert configs["AVRN"].target_years[-1] == 2023
+
+    rows = planned_weighted_cf_for_set(config_set, years={2023}, kinds={"solar"})
+    row_regions = [str(row["region_code"]) for row in rows]
+
+    assert "MISO" in row_regions
+    assert "MISO_0027" in row_regions
+    assert "AVRN" in row_regions
     assert row_regions.count("MISO_0027") == 1
 
 
@@ -995,7 +1657,7 @@ def test_all_bas_weighted_cf_dry_run_includes_miso_subregions_and_swpp(capsys):
             "weighted-cf",
             "compute",
             "--config",
-            "configs/ba/all_bas_2007_2059_renewables.yaml",
+            "configs/ba/all_bas_2007_2059_wind.yaml",
             "--years",
             "2007",
             "--kind",
@@ -1005,7 +1667,7 @@ def test_all_bas_weighted_cf_dry_run_includes_miso_subregions_and_swpp(capsys):
     captured = capsys.readouterr()
 
     assert exit_code == 0
-    assert "Region: ALL_BAS_2007_2059_RENEWABLES" in captured.out
+    assert "Region: ALL_BAS_2007_2059_WIND" in captured.out
     assert "MISO_0027 weighted wind CF 2007" in captured.out
     assert "SWPP weighted wind CF 2007" in captured.out
 
@@ -2125,6 +2787,37 @@ def test_partial_weather_h5_is_not_complete(tmp_path):
     assert not _complete_weather_h5(path, {"ghi": ("ghi",)})
 
 
+def test_complete_weather_h5_rejects_static_mapping_mismatch(tmp_path):
+    path = tmp_path / "site_weather.h5"
+    with h5py.File(path, "w") as h5_file:
+        h5_file.create_dataset("time_utc", data=_time_strings(["2022-01-01T00:00:00Z"]))
+        h5_file.create_dataset("gids", data=[1])
+        h5_file.create_dataset("nameplate_mw", data=[10.0])
+        h5_file.create_dataset("windspeed_100m", data=[[8.0]])
+
+    mapping = RegriddedMapping(
+        path=tmp_path / "mapping.csv",
+        gids=np.array([2], dtype=np.int64),
+        nameplate_mw=np.array([10.0]),
+        frame=pd.DataFrame(
+            {
+                "sup3rcc_wind_gid": [2],
+                "sup3rcc_wind_nameplate": [10.0],
+                "sup3rcc_wind_lat": [41.0],
+                "sup3rcc_wind_lon": [-93.0],
+            }
+        ),
+    )
+
+    assert not _complete_weather_h5(
+        path,
+        {"windspeed_100m": ("windspeed_100m",)},
+        mapping=mapping,
+        source="sup3rcc_wind",
+        kind="wind",
+    )
+
+
 def test_hsds_server_limit_errors_are_retryable():
     assert _should_retry(RuntimeError("Detected OSError/IOError from h5pyd due to HSDS server limits"))
 
@@ -2312,6 +3005,22 @@ def test_site_weather_nsrdb_reads_only_top_of_hour_rows(tmp_path, monkeypatch):
             "nsrdb_elevation": [300.0, 400.0],
         }
     ).to_csv(mapping_path, index=False)
+    site_map = tmp_path / "inputs" / "miso_subregions" / "eia860_2024_operable_miso_subregions.xlsx"
+    site_map.parent.mkdir(parents=True, exist_ok=True)
+    pd.DataFrame(
+        {
+            "generator_set": ["eia860_2024_operable", "eia860_2024_operable"],
+            "source_key": ["nsrdb", "nsrdb"],
+            "gid": [0, 1],
+            "lat": [35.0, 36.0],
+            "lon": [-100.0, -101.0],
+            "miso_lrz": ["LRZ1", "LRZ4"],
+            "ba_code": ["MISO_0001", "MISO_0004"],
+            "ba_number": ["0001", "0004"],
+            "assignment_method": ["test", "test"],
+            "notes": ["", ""],
+        }
+    ).to_excel(site_map, sheet_name="mapping", index=False)
     datasets = {
         variable: np.arange(8, dtype=float).reshape(4, 2) + offset
         for offset, variable in enumerate(("dni", "dhi", "ghi", "air_temperature", "wind_speed"))
@@ -2424,7 +3133,7 @@ def test_weighted_cf_writes_zero_for_empty_site_cf(tmp_path):
     assert list(frame["wind_cf"]) == [0.0, 0.0]
 
 
-def test_weighted_cf_subregion_uses_total_miso_site_cf_h5(tmp_path):
+def test_weighted_cf_subregion_uses_total_miso_site_cf_h5_and_workbook(tmp_path):
     config = _stage_config(tmp_path)
     selection = selections_for_year(config.source_windows, 2022)[0]
     total_cf_h5 = site_cf_h5_path(config, selection, kind="wind", source="bchrrr")
@@ -2433,8 +3142,23 @@ def test_weighted_cf_subregion_uses_total_miso_site_cf_h5(tmp_path):
         cf_name="wind_cf",
         values=[[0.2, 0.9], [0.4, 0.1]],
         nameplate=[10, 30],
-        ba_code=["MISO_0001", "MISO_0004"],
     )
+    site_map = tmp_path / "inputs" / "miso_subregions" / "eia860_2024_operable_miso_subregions.xlsx"
+    site_map.parent.mkdir(parents=True, exist_ok=True)
+    pd.DataFrame(
+        {
+            "generator_set": ["eia860_2024_operable", "eia860_2024_operable"],
+            "source_key": ["bchrrr", "bchrrr"],
+            "gid": [1, 2],
+            "lat": [46.0, 45.5],
+            "lon": [-104.0, -103.5],
+            "miso_lrz": ["LRZ1", "LRZ4"],
+            "ba_code": ["MISO_0001", "MISO_0004"],
+            "ba_number": ["0001", "0004"],
+            "assignment_method": ["test", "test"],
+            "notes": ["", ""],
+        }
+    ).to_excel(site_map, sheet_name="mapping", index=False)
     subregion = miso_renewable_subregion_config(
         config,
         {"ba_code": "MISO_0001", "miso_lrz": ("LRZ1",)},
@@ -2459,26 +3183,48 @@ def test_read_regridded_mapping_applies_miso_site_map(tmp_path):
             "nameplate_mw": [10.0, 20.0],
         }
     ).to_csv(mapping_path, index=False)
-    site_map = tmp_path / "inputs" / "miso_lrz" / "miso_renewable_gid_map.csv"
+    site_map = tmp_path / "inputs" / "miso_subregions" / "eia860_2024_operable_miso_subregions.xlsx"
     site_map.parent.mkdir(parents=True, exist_ok=True)
     pd.DataFrame(
         {
             "generator_set": ["eia860_2024_operable", "eia860_2024_operable"],
             "source_key": ["bchrrr", "bchrrr"],
             "gid": [101, 202],
+            "lat": [46.0, 45.5],
+            "lon": [-104.0, -103.5],
             "miso_lrz": ["LRZ1", "LRZ4"],
-            "ba_code": ["", ""],
-            "ba_number": ["", ""],
-            "assignment_source": ["test", "test"],
+            "ba_code": ["MISO_0001", "MISO_0004"],
+            "ba_number": ["0001", "0004"],
+            "assignment_method": ["test", "test"],
             "notes": ["", ""],
         }
-    ).to_csv(site_map, index=False)
+    ).to_excel(site_map, sheet_name="mapping", index=False)
 
     mapping = read_regridded_mapping(config, "bchrrr")
 
     assert list(mapping.frame["miso_lrz"]) == ["LRZ1", "LRZ4"]
     assert list(mapping.frame["ba_code"]) == ["MISO_0001", "MISO_0004"]
     assert list(mapping.frame["ba_number"]) == ["0001", "0004"]
+
+
+def test_read_miso_site_map_rejects_old_subregion_column(tmp_path):
+    site_map = tmp_path / "miso_map.xlsx"
+    pd.DataFrame(
+        {
+            "generator_set": ["eia860_2024_operable"],
+            "source_key": ["bchrrr"],
+            "gid": [101],
+            "lat": [46.0],
+            "lon": [-104.0],
+            "miso_lrz": ["LRZ1"],
+            "miso_subregion": ["MISO_0001"],
+            "assignment_method": ["test"],
+            "notes": [""],
+        }
+    ).to_excel(site_map, sheet_name="mapping", index=False)
+
+    with pytest.raises(ValueError, match="ba_code"):
+        read_miso_site_map(site_map)
 
 
 def test_site_cf_h5_preserves_miso_lrz_metadata(tmp_path):
@@ -2535,6 +3281,82 @@ def test_site_cf_h5_filters_legacy_solar_weather_to_top_of_hour(tmp_path):
         assert h5_file["solar_cf"].shape == (2, 2)
         assert list(h5_file["time_utc"].asstr()[:]) == ["2022-01-01T00:00:00Z", "2022-01-01T01:00:00Z"]
         assert np.allclose(h5_file["solar_cf"][:], [[0.1, 0.2], [0.3, 0.4]])
+
+
+def test_site_cf_h5_drops_feb29_for_wind_and_solar_copy_paths(tmp_path):
+    times = [
+        "2020-02-28T23:00:00Z",
+        "2020-02-29T00:00:00Z",
+        "2020-02-29T01:00:00Z",
+        "2020-03-01T00:00:00Z",
+    ]
+    for kind in ("wind", "solar"):
+        weather_path = tmp_path / f"MISO_{kind}_2020.h5"
+        cf_path = tmp_path / f"MISO_{kind}_2020_cf.h5"
+        with h5py.File(weather_path, "w") as h5_file:
+            h5_file.create_dataset("time_utc", data=times, dtype=h5py.string_dtype("utf-8"))
+            h5_file.create_dataset("gids", data=[1])
+            h5_file.create_dataset("nameplate_mw", data=[1.0])
+            h5_file.create_dataset(f"{kind}_cf", data=np.arange(4, dtype=np.float32).reshape(4, 1))
+
+        write_site_cf_h5(
+            weather_path,
+            cf_path,
+            kind=kind,
+            dataset_name=f"{kind}_cf",
+            sam_inputs=None,
+        )
+
+        with h5py.File(cf_path, "r") as h5_file:
+            assert list(h5_file["time_utc"].asstr()[:]) == [
+                "2020-02-28T23:00:00Z",
+                "2020-03-01T00:00:00Z",
+            ]
+            assert np.allclose(h5_file[f"{kind}_cf"][:, 0], [0.0, 3.0])
+
+
+def test_complete_site_cf_h5_rejects_stale_feb29_outputs(tmp_path):
+    cf_path = tmp_path / "stale_site_cf.h5"
+    with h5py.File(cf_path, "w") as h5_file:
+        h5_file.create_dataset(
+            "time_utc",
+            data=["2020-02-29T00:00:00Z"],
+            dtype=h5py.string_dtype("utf-8"),
+        )
+        h5_file.create_dataset("gids", data=[1])
+        h5_file.create_dataset("nameplate_mw", data=[1.0])
+        h5_file.create_dataset("wind_cf", data=[[0.5]])
+
+    assert not _complete_site_cf_h5(cf_path, "wind_cf")
+
+
+def test_complete_site_cf_h5_rejects_weather_metadata_mismatch(tmp_path):
+    weather_path = tmp_path / "weather.h5"
+    with h5py.File(weather_path, "w") as h5_file:
+        h5_file.create_dataset(
+            "time_utc",
+            data=["2022-01-01T00:00:00Z"],
+            dtype=h5py.string_dtype("utf-8"),
+        )
+        h5_file.create_dataset("gids", data=[2])
+        h5_file.create_dataset("nameplate_mw", data=[10.0])
+        h5_file.create_dataset("latitude", data=[41.0])
+        h5_file.create_dataset("longitude", data=[-93.0])
+
+    cf_path = tmp_path / "site_cf.h5"
+    with h5py.File(cf_path, "w") as h5_file:
+        h5_file.create_dataset(
+            "time_utc",
+            data=["2022-01-01T00:00:00Z"],
+            dtype=h5py.string_dtype("utf-8"),
+        )
+        h5_file.create_dataset("gids", data=[1])
+        h5_file.create_dataset("nameplate_mw", data=[10.0])
+        h5_file.create_dataset("latitude", data=[41.0])
+        h5_file.create_dataset("longitude", data=[-93.0])
+        h5_file.create_dataset("wind_cf", data=[[0.5]])
+
+    assert not _complete_site_cf_h5(cf_path, "wind_cf", weather_path=weather_path)
 
 
 def test_site_cf_h5_handles_empty_site_weather(tmp_path):
@@ -3300,3 +4122,11 @@ def test_publication_verification_metric_helpers():
     assert np.isclose(renewable["MBE_MW"], 1.0)
     assert np.isclose(renewable["RMSE_MW"], np.sqrt((4.0 + 4.0 + 9.0) / 3.0))
     assert np.isclose(load["RMS_ABS"], renewable["RMSE_MW"])
+    assert np.isclose(load["RMS_NORM"], load["RMS_ABS"] / actual.mean())
+
+
+def test_tell_model_selection_metric_requires_current_name():
+    stale_metric = "RMS_" + "NOR"
+    stats = pd.DataFrame([{stale_metric: 0.12}])
+
+    assert np.isnan(_metric_value(stats, "RMS_NORM"))

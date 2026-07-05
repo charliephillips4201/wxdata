@@ -1,7 +1,8 @@
-"""Build the reviewed MISO renewable subregion workbook.
+"""Build the reviewed MISO renewable subregion spreadsheet.
 
-The shapefile overlay creates the first-pass labels. The workbook is the file
-normal wxdata commands read, so any manually filled labels in it are respected.
+The shapefile overlay creates the first-pass BA-code assignments. The
+spreadsheet is the file normal wxdata commands read, so any manually filled
+assignments in it are respected.
 """
 
 from __future__ import annotations
@@ -17,7 +18,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from wxdata.miso import ba_code_for_miso_lrz, normalize_miso_lrz, read_miso_site_map  # noqa: E402
+from wxdata.miso import ba_code_for_miso_lrz, ba_number_for_ba_code, normalize_miso_lrz  # noqa: E402
 
 
 SOURCE_RE = re.compile(r"^MISO_(?!\d{4}_)(?P<source_key>.+)\.csv$", re.IGNORECASE)
@@ -28,7 +29,8 @@ MAPPING_COLUMNS = (
     "lat",
     "lon",
     "miso_lrz",
-    "miso_subregion",
+    "ba_code",
+    "ba_number",
     "assignment_method",
     "notes",
 )
@@ -36,7 +38,7 @@ MAPPING_COLUMNS = (
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="Create the MISO gid-to-subregion workbook from the MISO Market shapefile.",
+        description="Create the MISO gid-to-BA-code spreadsheet from the MISO Market shapefile.",
     )
     parser.add_argument("--generator-set", default="eia860_2024_operable")
     parser.add_argument(
@@ -138,6 +140,7 @@ def _mapping_rows(path: Path, *, generator_set: str, shapefile: Path) -> pd.Data
     lat_col = _pick_column(frame, "_lat", ("lat", "latitude"))
     lon_col = _pick_column(frame, "_lon", ("lon", "longitude"))
     lrz = _overlay_lrz(frame, lat_col=lat_col, lon_col=lon_col, shapefile=shapefile)
+    ba_code = lrz.map(ba_code_for_miso_lrz)
     out = pd.DataFrame(
         {
             "generator_set": generator_set,
@@ -146,7 +149,8 @@ def _mapping_rows(path: Path, *, generator_set: str, shapefile: Path) -> pd.Data
             "lat": pd.to_numeric(frame[lat_col], errors="coerce"),
             "lon": pd.to_numeric(frame[lon_col], errors="coerce"),
             "miso_lrz": lrz,
-            "miso_subregion": lrz.map(ba_code_for_miso_lrz),
+            "ba_code": ba_code,
+            "ba_number": ba_code.map(ba_number_for_ba_code),
             "assignment_method": lrz.where(lrz.eq(""), "shapefile_overlay"),
             "notes": "",
         }
@@ -158,14 +162,19 @@ def _mapping_rows(path: Path, *, generator_set: str, shapefile: Path) -> pd.Data
 def _comparison(new_map: pd.DataFrame, old_csv: Path) -> pd.DataFrame:
     if not old_csv.exists():
         return pd.DataFrame(columns=["status"])
-    old = read_miso_site_map(old_csv)
+    old = pd.read_csv(old_csv, dtype=str).fillna("")
+    required = {"generator_set", "source_key", "gid", "miso_lrz", "ba_code"}
+    missing = sorted(required - set(old.columns))
+    if missing:
+        raise ValueError(f"{old_csv} is missing required comparison columns: {', '.join(missing)}")
+    old["gid"] = pd.to_numeric(old["gid"], errors="coerce").astype("Int64")
     old = old.rename(
         columns={
             "miso_lrz": "old_miso_lrz",
-            "ba_code": "old_miso_subregion",
+            "ba_code": "old_ba_code",
         }
     )
-    keep = ["generator_set", "source_key", "gid", "old_miso_lrz", "old_miso_subregion"]
+    keep = ["generator_set", "source_key", "gid", "old_miso_lrz", "old_ba_code"]
     old = old.loc[:, [column for column in keep if column in old.columns]].copy()
     merged = new_map.merge(old, on=["generator_set", "source_key", "gid"], how="outer", indicator=True)
     merged["status"] = "match"
@@ -174,18 +183,21 @@ def _comparison(new_map: pd.DataFrame, old_csv: Path) -> pd.DataFrame:
     both = merged["_merge"].eq("both")
     changed = both & (
         merged["miso_lrz"].fillna("").ne(merged["old_miso_lrz"].fillna(""))
-        | merged["miso_subregion"].fillna("").ne(merged["old_miso_subregion"].fillna(""))
+        | merged["ba_code"].fillna("").ne(merged["old_ba_code"].fillna(""))
     )
     merged.loc[changed, "status"] = "changed"
     return merged.drop(columns=["_merge"])
 
 
 def _apply_existing_manual_overrides(mapping: pd.DataFrame, output: Path) -> pd.DataFrame:
-    """Keep hand-filled workbook labels if the builder is run again."""
+    """Keep hand-filled spreadsheet assignments if the builder is run again."""
 
     if not output.exists():
         return mapping
-    existing = read_miso_site_map(output)
+    existing = pd.read_excel(output, sheet_name="mapping", dtype=str).fillna("")
+    missing = [column for column in MAPPING_COLUMNS if column not in existing.columns]
+    if missing:
+        raise ValueError(f"{output} is missing required mapping columns: {', '.join(missing)}")
     if existing.empty:
         return mapping
     keep = [
@@ -193,7 +205,8 @@ def _apply_existing_manual_overrides(mapping: pd.DataFrame, output: Path) -> pd.
         "source_key",
         "gid",
         "miso_lrz",
-        "miso_subregion",
+        "ba_code",
+        "ba_number",
         "assignment_method",
         "notes",
     ]
@@ -201,21 +214,24 @@ def _apply_existing_manual_overrides(mapping: pd.DataFrame, output: Path) -> pd.
     existing = existing.rename(
         columns={
             "miso_lrz": "old_miso_lrz",
-            "miso_subregion": "old_miso_subregion",
+            "ba_code": "old_ba_code",
+            "ba_number": "old_ba_number",
             "assignment_method": "old_assignment_method",
             "notes": "old_notes",
         }
     )
     merged = mapping.merge(existing, on=["generator_set", "source_key", "gid"], how="left")
     old_lrz = merged["old_miso_lrz"].fillna("").astype(str).str.strip()
-    old_subregion = merged["old_miso_subregion"].fillna("").astype(str).str.strip()
+    old_ba_code = merged["old_ba_code"].fillna("").astype(str).str.strip()
+    old_ba_number = merged["old_ba_number"].fillna("").astype(str).str.strip()
     old_method = merged["old_assignment_method"].fillna("").astype(str).str.strip().str.lower()
-    has_old_label = old_lrz.ne("") | old_subregion.ne("")
+    has_old_label = old_lrz.ne("") | old_ba_code.ne("")
     should_keep = old_method.eq("manual_override") | (
         merged["assignment_method"].eq("unassigned") & has_old_label
     )
     merged.loc[should_keep, "miso_lrz"] = old_lrz[should_keep]
-    merged.loc[should_keep, "miso_subregion"] = old_subregion[should_keep]
+    merged.loc[should_keep, "ba_code"] = old_ba_code[should_keep]
+    merged.loc[should_keep, "ba_number"] = old_ba_number[should_keep]
     merged.loc[should_keep, "assignment_method"] = "manual_override"
     if "old_notes" in merged.columns:
         merged.loc[should_keep, "notes"] = merged.loc[should_keep, "old_notes"].fillna("")
@@ -257,7 +273,7 @@ def _write_validation_reports(
     )
 
 
-def write_workbook_and_reports(
+def write_spreadsheet_and_reports(
     *,
     generator_set: str,
     regridded_dir: Path,
@@ -306,7 +322,7 @@ def write_workbook_and_reports(
 
 def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
-    output = write_workbook_and_reports(
+    output = write_spreadsheet_and_reports(
         generator_set=args.generator_set,
         regridded_dir=args.regridded_dir,
         shapefile=args.shapefile,
@@ -314,7 +330,7 @@ def main(argv: list[str] | None = None) -> int:
         compare_csv=args.compare_csv,
         report_dir=args.report_dir,
     )
-    print(f"Wrote MISO subregion workbook to {output}")
+    print(f"Wrote MISO subregion spreadsheet to {output}")
     print(f"Wrote validation reports to {args.report_dir}")
     return 0
 
