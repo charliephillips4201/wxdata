@@ -3,8 +3,13 @@ net_load_config: ../net_load/all_tell_bas_2000_2099_taiesm1.yaml
 local_data_root: C:/wxdata_local/wxdata
 paper_data_root: "{repo_root}/paper_data"
 county_mapping: "{repo_root}/inputs/county_mapping/ba_service_territory_2019.csv"
-population: "{repo_root}/inputs/population/county_populations_2000_to_2020.csv"
+population: "{repo_root}/paper_data/data/source_inputs/population/static_county_population_2020_2000_2099.csv"
 gcam_data_dir: "{repo_root}/paper_data/data/source_inputs/gcam_usa"
+
+state_load:
+  population_year: 2020
+  population_weighting_method: static_pop_2020_tell_shaped
+  excluded_load_bas: [AMPL, CEA, HECO, NBSO, OVEC, SEPA]
 
 states:
   include: [ALL]

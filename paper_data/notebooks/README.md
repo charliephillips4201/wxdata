@@ -353,11 +353,12 @@ loss assumptions; net-load scenario output = CF after losses + MW + net load.
    EIA-930 actual load/wind/solar comparison.
 
 2. `state_scenario_metrics_generation.ipynb`
-   Creates an Iowa state scenario-metrics table from static 2020 population
-   BA-to-state load allocation, all eight GCAM-USA state load scenarios,
-   site-level wind/solar CF H5 files, and EIA-860 nameplate metadata. MISO
-   load uses only the six MISO subregions, never total MISO or
-   `MISO_SUBREGION_SUM`.
+   Mirrors the official TELL quickstarter forward-execution structure for an
+   Iowa state example: BA hourly load, county service-territory mapping,
+   TELL-shaped static 2020 county population, state hourly load, and GCAM-USA
+   scaling. It then extends the resulting state load into state wind/solar CF,
+   net load, and renewable scenario metrics. MISO load uses only the six MISO
+   subregions, never total MISO or `MISO_SUBREGION_SUM`.
 
 3. `state_pooled_region_scenario_metrics_generation.ipynb`
    Builds notebook-generated pooled state scenario metrics from packaged state

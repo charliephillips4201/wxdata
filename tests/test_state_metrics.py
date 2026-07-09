@@ -62,6 +62,58 @@ def test_state_county_weights_excludes_total_miso_and_keeps_subregions(tmp_path)
     assert set(weights["ba_code"]) == {"MISO_0001"}
     assert np.isclose(weights["county_share_of_ba"].sum(), 1.0)
     assert weights.set_index("state_abbr").loc["IA", "county_share_of_ba"] == 0.3
+    assert weights.set_index("state_abbr").loc["IA", "BA_Population_Fraction"] == 0.3
+
+
+def test_state_county_weights_accepts_tell_shaped_static_population_and_excludes_nonload_bas(tmp_path):
+    mapping = tmp_path / "mapping.csv"
+    population = tmp_path / "population.csv"
+    pd.DataFrame(
+        [
+            {
+                "Year": 2019,
+                "State_FIPS": 13000,
+                "State_Name": "Georgia",
+                "County_FIPS": 13007,
+                "County_Name": "Baker County",
+                "BA_Number": 1,
+                "BA_Code": "SOCO",
+            },
+            {
+                "Year": 2019,
+                "State_FIPS": 13000,
+                "State_Name": "Georgia",
+                "County_FIPS": 13007,
+                "County_Name": "Baker County",
+                "BA_Number": 2,
+                "BA_Code": "SEPA",
+            },
+            {
+                "Year": 2019,
+                "State_FIPS": 13000,
+                "State_Name": "Georgia",
+                "County_FIPS": 13009,
+                "County_Name": "Baldwin County",
+                "BA_Number": 1,
+                "BA_Code": "SOCO",
+            },
+        ]
+    ).to_csv(mapping, index=False)
+    pd.DataFrame(
+        [
+            {"County_FIPS": 13007, "Year": 2020, "Population": 10},
+            {"County_FIPS": 13009, "Year": 2020, "Population": 30},
+            {"County_FIPS": 13007, "Year": 2030, "Population": 999},
+            {"County_FIPS": 13009, "Year": 2030, "Population": 999},
+        ]
+    ).to_csv(population, index=False)
+
+    weights = state_county_weights(mapping, population, miso_subregions=(), population_year=2020, excluded_load_bas=("SEPA",))
+
+    assert set(weights["ba_code"]) == {"SOCO"}
+    assert weights["Population"].sum() == 40
+    assert np.isclose(weights["BA_Population_Fraction"].sum(), 1.0)
+    assert weights.set_index("county_FIPS").loc[13007, "BA_Population_Fraction"] == 0.25
 
 
 def test_read_gcam_state_targets_uses_filename_slug_and_interpolates(tmp_path):

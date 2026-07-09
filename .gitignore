@@ -21,7 +21,12 @@
 /release/
 /validation_outputs/
 /notebooks/
-/paper_data/data/
+/paper_data/data/**
+!/paper_data/data/
+!/paper_data/data/source_inputs/
+/paper_data/data/source_inputs/**
+!/paper_data/data/source_inputs/population/
+!/paper_data/data/source_inputs/population/static_county_population_2020_2000_2099.csv
 /paper_data/notebook_outputs/
 /paper_data/manifests/*.csv
 /paper_data/*.zip

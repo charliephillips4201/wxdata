@@ -87,6 +87,11 @@ STATE_BUILD_MANIFEST_COLUMNS = (
     "state_name",
     "status",
     "skip_or_failure_reason",
+    "modeled_load_bas",
+    "excluded_load_bas",
+    "missing_required_load_bas",
+    "population_weighting_method",
+    "state_load_coverage_note",
     "output_path",
     "load_path",
     "wind_cf_path",
@@ -125,6 +130,7 @@ STATE_SCALING_COLUMNS = (
     "load_case",
     "population_source",
     "population_year",
+    "population_weighting_method",
     "gcam_scenario",
     "gcam_target_year",
     "raw_state_annual_load_twh",
@@ -157,6 +163,9 @@ class StateMetricsConfig:
     net_load_config: NetLoadConfig
     county_mapping_path: Path
     population_path: Path
+    population_year: int
+    population_weighting_method: str
+    excluded_load_bas: tuple[str, ...]
     gcam_data_dir: Path
     states: tuple[str, ...]
     include_dc: bool
@@ -233,6 +242,8 @@ def load_state_metrics_config(path: str | Path) -> StateMetricsConfig:
     states = _parse_state_selection(states_settings.get("include", ["ALL"]), states_settings.get("exclude", []), include_dc=include_dc)
     pool = raw.get("pool", {})
     pool = pool if isinstance(pool, dict) else {}
+    state_load = raw.get("state_load", {})
+    state_load = state_load if isinstance(state_load, dict) else {}
     return StateMetricsConfig(
         config_path=config_path,
         repo_root=repo_root,
@@ -242,6 +253,9 @@ def load_state_metrics_config(path: str | Path) -> StateMetricsConfig:
         net_load_config=net_config,
         county_mapping_path=county_mapping,
         population_path=population,
+        population_year=int(state_load.get("population_year", 2020)),
+        population_weighting_method=str(state_load.get("population_weighting_method") or "static_pop_2020_tell_shaped"),
+        excluded_load_bas=_parse_ba_codes(state_load.get("excluded_load_bas", [])),
         gcam_data_dir=gcam_dir,
         states=states,
         include_dc=include_dc,
@@ -305,8 +319,19 @@ def build_state_metric_outputs(config: StateMetricsConfig, *, years: set[int] | 
         config.population_path,
         miso_subregions=config.net_load_config.miso_subregions,
         include_dc=config.include_dc,
+        population_year=config.population_year,
+        excluded_load_bas=config.excluded_load_bas,
     )
     weights = weights[weights["state_abbr"].isin(states)].copy()
+    all_weights = state_county_weights(
+        config.county_mapping_path,
+        config.population_path,
+        miso_subregions=config.net_load_config.miso_subregions,
+        include_dc=config.include_dc,
+        population_year=config.population_year,
+    )
+    all_weights = all_weights[all_weights["state_abbr"].isin(states)].copy()
+    coverage = _state_load_coverage(all_weights, weights, excluded_load_bas=config.excluded_load_bas)
     gcam_targets = read_gcam_state_targets(config.gcam_data_dir, states=states, years=selected)
     load_frames, load_missing, scaling_rows = build_state_load_frames(config, weights, gcam_targets, selected)
     wind_frames, wind_capacity, wind_missing = build_state_cf_frames(config, states, selected, kind="wind")
@@ -319,6 +344,9 @@ def build_state_metric_outputs(config: StateMetricsConfig, *, years: set[int] | 
         started = time.time()
         state_name = ABBREVIATION_TO_STATE.get(state, state)
         missing = sorted(set(load_missing.get(state, ())) | set(wind_missing.get(state, ())) | set(solar_missing.get(state, ())))
+        coverage_row = coverage.get(state, {})
+        if not coverage_row.get("modeled_load_bas", ""):
+            missing = sorted({*missing, "no modeled load BA contributors remain after exclusions"})
         load_frame = load_frames.get(state, pd.DataFrame())
         wind_frame = wind_frames.get(state, pd.DataFrame())
         solar_frame = solar_frames.get(state, pd.DataFrame())
@@ -369,12 +397,18 @@ def build_state_metric_outputs(config: StateMetricsConfig, *, years: set[int] | 
         }
         summary_rows.append(summary)
         metadata_rows.extend(_state_metadata_rows(config, selected, scenario, summary))
+        missing_required_load_bas = _missing_load_bas(missing)
         build_rows.append(
             {
                 "state_abbr": state,
                 "state_name": state_name,
                 "status": "incomplete" if missing else ("ok" if not scenario.empty else "skipped"),
                 "skip_or_failure_reason": "|".join(missing),
+                "modeled_load_bas": coverage_row.get("modeled_load_bas", ""),
+                "excluded_load_bas": coverage_row.get("excluded_load_bas", ""),
+                "missing_required_load_bas": "|".join(missing_required_load_bas),
+                "population_weighting_method": config.population_weighting_method,
+                "state_load_coverage_note": coverage_row.get("state_load_coverage_note", ""),
                 "output_path": str(output_path if not scenario.empty else ""),
                 "load_path": str(load_path if not load_frame.empty else ""),
                 "wind_cf_path": str(wind_path if not wind_frame.empty else ""),
@@ -431,42 +465,113 @@ def state_county_weights(
     *,
     miso_subregions: tuple[str, ...],
     include_dc: bool = True,
+    population_year: int = 2020,
+    excluded_load_bas: tuple[str, ...] = (),
 ) -> pd.DataFrame:
     """Return county rows with population shares within each BA/subregion."""
 
     mapping = pd.read_csv(county_mapping_path)
-    population = pd.read_csv(population_path)
+    population = _read_population_for_year(population_path, population_year)
     required_mapping = {"State_Name", "County_FIPS", "County_Name", "BA_Code"}
-    required_population = {"county_FIPS", "pop_2020"}
     missing_mapping = sorted(required_mapping - set(mapping.columns))
-    missing_population = sorted(required_population - set(population.columns))
     if missing_mapping:
         raise ValueError(f"{county_mapping_path} is missing required columns: {', '.join(missing_mapping)}")
-    if missing_population:
-        raise ValueError(f"{population_path} is missing required columns: {', '.join(missing_population)}")
     mapping = mapping.loc[:, ["State_Name", "County_FIPS", "County_Name", "BA_Code"]].drop_duplicates()
     mapping["county_FIPS"] = pd.to_numeric(mapping["County_FIPS"], errors="coerce").astype("Int64")
     mapping["ba_code"] = mapping["BA_Code"].astype(str).str.strip().str.upper()
     mapping = mapping[~mapping["ba_code"].isin(MISO_TOTAL_CODES)].copy()
+    if excluded_load_bas:
+        mapping = mapping[~mapping["ba_code"].isin(excluded_load_bas)].copy()
     missing_miso_subregions = sorted(set(miso_subregions) - set(mapping["ba_code"]))
     if missing_miso_subregions:
         raise ValueError(f"county mapping is missing MISO subregion code(s): {', '.join(missing_miso_subregions)}")
-    population = population.loc[:, ["county_FIPS", "pop_2020"]].copy()
-    population["county_FIPS"] = pd.to_numeric(population["county_FIPS"], errors="coerce").astype("Int64")
-    population["pop_2020"] = pd.to_numeric(population["pop_2020"], errors="coerce")
     merged = mapping.merge(population, on="county_FIPS", how="left")
     merged["state_abbr"] = merged["State_Name"].map(STATE_ABBREVIATIONS)
     if not include_dc:
         merged = merged[merged["state_abbr"].ne("DC")].copy()
-    if merged[["state_abbr", "pop_2020"]].isna().any().any():
-        raise ValueError("county mapping could not be joined to state abbreviations and pop_2020 for every row.")
-    merged["ba_pop_2020"] = merged.groupby("ba_code")["pop_2020"].transform("sum")
-    merged = merged[merged["ba_pop_2020"] > 0].copy()
-    merged["county_share_of_ba"] = merged["pop_2020"] / merged["ba_pop_2020"]
+    if merged[["state_abbr", "Population"]].isna().any().any():
+        raise ValueError("county mapping could not be joined to state abbreviations and population for every row.")
+    merged["BA_Population_Sum"] = merged.groupby("ba_code")["Population"].transform("sum")
+    merged = merged[merged["BA_Population_Sum"] > 0].copy()
+    merged["BA_Population_Fraction"] = merged["Population"] / merged["BA_Population_Sum"]
+    merged["pop_2020"] = merged["Population"]
+    merged["county_share_of_ba"] = merged["BA_Population_Fraction"]
     return merged.rename(columns={"State_Name": "state_name", "County_Name": "county_name"}).loc[
         :,
-        ["state_abbr", "state_name", "county_FIPS", "county_name", "ba_code", "pop_2020", "county_share_of_ba"],
+        [
+            "state_abbr",
+            "state_name",
+            "county_FIPS",
+            "county_name",
+            "ba_code",
+            "Population",
+            "BA_Population_Sum",
+            "BA_Population_Fraction",
+            "pop_2020",
+            "county_share_of_ba",
+        ],
     ]
+
+
+def _read_population_for_year(population_path: Path, population_year: int) -> pd.DataFrame:
+    """Read either TELL-shaped long population or the legacy wide population table."""
+
+    population = pd.read_csv(population_path)
+    tell_columns = {"County_FIPS", "Year", "Population"}
+    if tell_columns.issubset(population.columns):
+        subset = population[pd.to_numeric(population["Year"], errors="coerce").eq(int(population_year))].copy()
+        if subset.empty:
+            raise ValueError(f"{population_path} has no population rows for {population_year}.")
+        subset = subset.loc[:, ["County_FIPS", "Population"]].rename(columns={"County_FIPS": "county_FIPS"})
+    else:
+        fips_column = "county_FIPS" if "county_FIPS" in population.columns else "County_FIPS" if "County_FIPS" in population.columns else None
+        population_column = f"pop_{population_year}" if f"pop_{population_year}" in population.columns else "pop_2020" if "pop_2020" in population.columns else None
+        if fips_column is None or population_column is None:
+            raise ValueError(
+                f"{population_path} must contain either County_FIPS, Year, Population "
+                f"or county_FIPS and pop_{population_year}/pop_2020."
+            )
+        subset = population.loc[:, [fips_column, population_column]].rename(columns={fips_column: "county_FIPS", population_column: "Population"})
+    subset["county_FIPS"] = pd.to_numeric(subset["county_FIPS"], errors="coerce").astype("Int64")
+    subset["Population"] = pd.to_numeric(subset["Population"], errors="coerce")
+    if subset[["county_FIPS", "Population"]].isna().any().any():
+        raise ValueError(f"{population_path} has missing county_FIPS or Population values for {population_year}.")
+    return subset.drop_duplicates("county_FIPS")
+
+
+def _state_load_coverage(all_weights: pd.DataFrame, modeled_weights: pd.DataFrame, *, excluded_load_bas: tuple[str, ...]) -> dict[str, dict[str, str]]:
+    """Summarize modeled and excluded BA contributors by state."""
+
+    excluded = set(excluded_load_bas)
+    states = sorted(set(all_weights["state_abbr"].astype(str)) | set(modeled_weights["state_abbr"].astype(str)))
+    rows: dict[str, dict[str, str]] = {}
+    for state in states:
+        all_bas = set(all_weights.loc[all_weights["state_abbr"].eq(state), "ba_code"].astype(str))
+        modeled_bas = sorted(set(modeled_weights.loc[modeled_weights["state_abbr"].eq(state), "ba_code"].astype(str)))
+        excluded_bas = sorted(all_bas & excluded)
+        if modeled_bas and excluded_bas:
+            note = "excluded non-load/out-of-scope BA contributors are not required for state load construction"
+        elif modeled_bas:
+            note = "all mapped BA contributors are modeled load contributors"
+        elif excluded_bas:
+            note = "no modeled load BA contributors remain after exclusions"
+        else:
+            note = "no mapped BA contributors"
+        rows[state] = {
+            "modeled_load_bas": "|".join(modeled_bas),
+            "excluded_load_bas": "|".join(excluded_bas),
+            "state_load_coverage_note": note,
+        }
+    return rows
+
+
+def _missing_load_bas(missing_reasons: list[str]) -> list[str]:
+    bas = set()
+    for reason in missing_reasons:
+        parts = str(reason).split()
+        if len(parts) >= 3 and parts[0] == "missing" and parts[1] == "load":
+            bas.add(parts[2])
+    return sorted(bas)
 
 
 def read_gcam_state_targets(gcam_data_dir: Path, *, states: tuple[str, ...], years: tuple[int, ...]) -> pd.DataFrame:
@@ -516,7 +621,7 @@ def build_state_load_frames(
     state_names = weights.drop_duplicates("state_abbr").set_index("state_abbr")["state_name"].to_dict()
     state_year_frames = {state: [] for state in states}
     missing = {state: [] for state in states}
-    state_shares = weights.groupby(["ba_code", "state_abbr"], as_index=False).agg(state_share=("county_share_of_ba", "sum"))
+    state_shares = weights.groupby(["ba_code", "state_abbr"], as_index=False).agg(state_share=("BA_Population_Fraction", "sum"))
     for year in years:
         year_sums: dict[str, pd.Series] = {}
         window = source_window_for_year(config.net_load_config, year)
@@ -554,6 +659,9 @@ def build_state_load_frames(
                     raw_value,
                     raw_value,
                     1.0,
+                    population_source=_population_manifest_source(config),
+                    population_year=config.population_year,
+                    population_weighting_method=config.population_weighting_method,
                 )
             )
         state_targets = gcam_targets[gcam_targets["state_abbr"].eq(state)]
@@ -572,6 +680,9 @@ def build_state_load_frames(
                         raw_value,
                         float(row.gcam_state_annual_load_twh),
                         factor,
+                        population_source=_population_manifest_source(config),
+                        population_year=config.population_year,
+                        population_weighting_method=config.population_weighting_method,
                     )
                 )
             frame[f"load_mw__{load_case}"] = frame["load_mw__raw"] * frame["year"].map(factor_by_year)
@@ -833,6 +944,13 @@ def state_pool_members_manifest_path(config: StateMetricsConfig, years: tuple[in
     return config.paper_data_root / "manifests" / f"state_pool_members_manifest_{config.source_bundle}_{years[0]}_{years[-1]}.csv"
 
 
+def _population_manifest_source(config: StateMetricsConfig) -> str:
+    try:
+        return str(config.population_path.relative_to(config.repo_root)).replace("\\", "/")
+    except ValueError:
+        return str(config.population_path)
+
+
 def _state_scenario_metrics_dir(config: StateMetricsConfig) -> Path:
     return config.local_data_root / "state_scenario_metrics" / "mixed" / config.source_bundle / config.generator_set / config.model_case
 
@@ -974,14 +1092,19 @@ def _scaling_row(
     raw_twh: float,
     target_twh: float,
     factor: float,
+    *,
+    population_source: str,
+    population_year: int,
+    population_weighting_method: str,
 ) -> dict[str, object]:
     return {
         "state_abbr": state,
         "state_name": state_name,
         "year": int(year),
         "load_case": load_case,
-        "population_source": "inputs/population/county_populations_2000_to_2020.csv",
-        "population_year": 2020,
+        "population_source": population_source,
+        "population_year": population_year,
+        "population_weighting_method": population_weighting_method,
         "gcam_scenario": "" if load_case == "raw" else load_case.removeprefix("gcam_"),
         "gcam_target_year": "" if load_case == "raw" else int(year),
         "raw_state_annual_load_twh": raw_twh,
@@ -1017,7 +1140,7 @@ def _read_site_metadata(path: Path, *, kind: str) -> pd.DataFrame:
         out["longitude"] = np.nan
     else:
         out["longitude"] = pd.to_numeric(out["longitude"], errors="coerce")
-    out = out.dropna(subset=["gid", "state_abbr"]).copy()
+    out = out.dropna(subset=["gid"]).copy()
     out["gid"] = out["gid"].astype(int)
     if out["gid"].duplicated().any():
         states_per_gid = out.groupby("gid")["state_abbr"].nunique()
@@ -1025,10 +1148,15 @@ def _read_site_metadata(path: Path, *, kind: str) -> pd.DataFrame:
         if not mixed.empty:
             sample = ", ".join(str(value) for value in mixed.index[:5])
             raise ValueError(f"{path} has {kind} gids assigned to multiple states: {sample}")
+
+        def first_state_or_nan(values: pd.Series) -> object:
+            non_null = values.dropna()
+            return non_null.iloc[0] if not non_null.empty else np.nan
+
         out = (
             out.groupby("gid", as_index=False)
             .agg(
-                state_abbr=("state_abbr", "first"),
+                state_abbr=("state_abbr", first_state_or_nan),
                 nameplate_mw=("nameplate_mw", "sum"),
                 latitude=("latitude", "first"),
                 longitude=("longitude", "first"),
@@ -1172,6 +1300,18 @@ def _state_to_abbr_or_nan(value: object) -> str | float:
         return _state_to_abbr(value)
     except ConfigError:
         return np.nan
+
+
+def _parse_ba_codes(raw: object) -> tuple[str, ...]:
+    if raw in (None, ""):
+        return ()
+    if isinstance(raw, str):
+        values = raw.replace(",", " ").split()
+    elif isinstance(raw, list):
+        values = raw
+    else:
+        raise ConfigError("BA code selections must be strings or lists.")
+    return tuple(sorted({str(value).strip().upper() for value in values if str(value).strip()}))
 
 
 def _parse_load_cases(raw: object) -> tuple[str, ...]:

@@ -138,6 +138,7 @@ manifests, plots, and model work files.
 | county centroid grid IDs | `inputs/county_centroids/county_population_centroids_regridded.csv` |
 | county-to-BA mapping | `inputs/county_mapping/ba_service_territory_2019.csv` |
 | county populations | `inputs/population/county_populations_2000_to_2020.csv` |
+| TELL-shaped static county population | `paper_data/data/source_inputs/population/static_county_population_2020_2000_2099.csv` |
 | TELL load history | `inputs/load_actuals/{BA_CODE}_hourly_load.csv` |
 | renewable site grid IDs | `inputs/regridded_points/{generator_set}/{BA_CODE}_{source_label}.csv` |
 | MISO renewable subregions | `inputs/miso_subregions/{generator_set}_miso_subregions.xlsx` |
@@ -146,8 +147,14 @@ MISO has both direct total-BA products and six direct subregion products. The
 pipeline does not save a summed-subregion MISO output; that comparison belongs
 in analysis notebooks or validation reports.
 
-State load construction uses the same county-to-BA mapping plus static
-`pop_2020` population shares to allocate BA/subregion load to states and DC.
+State load construction uses the same county-to-BA mapping plus a TELL-shaped
+static population table where `Population = pop_2020` is repeated for each year
+from 2000 through 2099. This keeps the state-load code aligned with the TELL
+quickstarter population-forward-execution pattern while making the static
+population assumption explicit. The state builder excludes non-load or
+out-of-scope BA contributors listed in config, recomputes
+`BA_Population_Fraction`, and then allocates modeled BA/subregion load to
+states and DC.
 For MISO state load, only the six explicit MISO subregion codes are valid
 inputs; total `MISO` and `MISO_SUBREGION_SUM` are excluded. State load outputs
 keep raw load as `load_mw__raw` and GCAM-USA scaled load cases as
