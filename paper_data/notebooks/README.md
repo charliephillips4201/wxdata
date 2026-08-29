@@ -1,16 +1,17 @@
-# Paper Data Notebooks
+# Development Notebook Sources
 
-These notebooks are publication-facing companions to the paper data package. The
-copies in this folder are the public versions used for the Zenodo archive. They
-are organized around the same data flow as the paper: load forecast creation,
-wind/solar capacity-factor creation, and net-load scenario analysis.
+This folder retains the detailed development notebooks from which the shorter
+public route was assembled. The canonical GitHub companion is organized under
+`paper_data/data_flow/`, `paper_data/validation/`, and `paper_data/analysis/`;
+start with `paper_data/documentation/START_HERE.md`. No notebooks are included
+in the Zenodo data deposit.
 
-The notebooks are written to run from the extracted Zenodo package. They read
-archived run inputs under `paper_data/data/wtk_bchrrr_nsrdb_2007_2023/`, shared
-source inputs under `paper_data/data/source_inputs/`, and write scratch outputs
-under `paper_data/notebook_outputs/wtk_bchrrr_nsrdb_2007_2023/`.
+These development notebooks use the same local layout as the canonical set.
+Large curated data are downloaded from Zenodo into `paper_data/data/`, selected
+small source inputs are committed under `paper_data/data/source_inputs/`, and
+scratch outputs are written under the ignored `paper_data/notebook_outputs/`.
 
-BA weather and load-forecast notebooks use the native HSDS-style BA weather
+BA and state weather products use the native HSDS-style weather
 columns: `temperature_2m`, `specifichumidity_2m`, `windspeed_10m`, `ghi`,
 `relativehumidity_2m`, and `pressure_0m`.
 
@@ -58,6 +59,7 @@ reviewer-facing form.
 |---|---|---|---|---|
 | County weather points | Population-weighted county centroids and nearest HSDS grid points | `county_weather_point_selection.ipynb` | County population and TIGER internal-point processing | `data/source_inputs/county_weather_provenance/` |
 | BA weather | BA-hour weather inputs for load forecasting | `county_hsds_download_and_ba_weather_aggregation.ipynb` | `wxdata county-weather download` and `wxdata county-weather aggregate` | `data/wtk_bchrrr_nsrdb_2007_2023/ba_weather/` |
+| State weather | CONUS-plus-DC hourly population-weighted weather context using the BA schema | Appendix C of `county_hsds_download_and_ba_weather_aggregation.ipynb` | `wxdata state weather --config <state-config> --execute` | `data/{source_bundle}_{period}/state_weather/` as CSV |
 | EIA-930 actuals | Hourly load, wind, and solar actuals | `eia930_actuals_download.ipynb` | `wxdata data download-actuals --config configs/ba/miso_pilot.yaml --execute` | `data/source_inputs/load_actuals/` and `data/source_inputs/renewable_actuals/` |
 | TELL load forecasts | BA-hour load forecasts | `tell_load_forecast_data_flow.ipynb` | `wxdata load forecast --config configs/ba/all_bas_2007_2023_load.yaml --execute` | `data/wtk_bchrrr_nsrdb_2007_2023/ba_load/` |
 | Load validation | 2023 forecast-vs-actual validation tables | `all_ba_2023_load_forecast_validation.ipynb` and `miso_subregion_load_forecast_validation.ipynb` | EIA-930 cleaned actuals plus packaged BA forecasts | Validation outputs under `notebook_outputs/` |
@@ -65,12 +67,14 @@ reviewer-facing form.
 | Site weather and site CF | Renewable site-weather H5 and site-CF H5 | `power_curve_site_cf_validation.ipynb` | `wxdata site-weather download` and `wxdata rev-cf compute` | Validation H5 files under `data/source_inputs/eia860_2022_validation_*`; publication BA CFs under `data/wtk_bchrrr_nsrdb_2007_2023/ba_wind_cf/` and `data/wtk_bchrrr_nsrdb_2007_2023/ba_solar_cf/` |
 | Weighted BA CF | BA-hour wind and solar CF | `power_curve_site_cf_validation.ipynb` | `wxdata weighted-cf compute --config configs/ba/all_bas_2007_2023_renewables.yaml --execute` | `data/wtk_bchrrr_nsrdb_2007_2023/ba_wind_cf/` and `data/wtk_bchrrr_nsrdb_2007_2023/ba_solar_cf/` |
 | BA scenario metrics | Load, wind MW, solar MW, net load, and renewable-equivalent CF by scenario | `ba_scenario_metrics_generation.ipynb` | `wxdata net-load build --config configs/net_load/all_bas_2007_2023.yaml --execute` | `data/wtk_bchrrr_nsrdb_2007_2023/ba_scenario_metrics/` |
-| State scenario metrics | State load, GCAM-scaled load, state wind/solar CF, net load, and renewable-equivalent CF by scenario | `state_scenario_metrics_generation.ipynb` | `wxdata state build --config configs/state/all_tell_states_2000_2099_taiesm1.yaml --execute` | `data/{source_bundle}_{period}/state_scenario_metrics/` as Parquet |
+| State load | CONUS + DC state hourly load, with raw-only historical products and GCAM-scaled TAIESM products | `state_load_generation.ipynb` | `wxdata state build --config configs/state/all_tell_states_2007_2023_wtk_bchrrr_nsrdb.yaml --execute` and `wxdata state build --config configs/state/all_tell_states_2000_2099_taiesm1.yaml --execute` | `data/{source_bundle}_{period}/state_load/` as Parquet |
+| State weighted CF | Nameplate-weighted CONUS + DC state wind and solar CF products | `state_weighted_cf_generation.ipynb` | `wxdata state build --config configs/state/all_tell_states_2007_2023_wtk_bchrrr_nsrdb.yaml --execute` and `wxdata state build --config configs/state/all_tell_states_2000_2099_taiesm1.yaml --execute` | `data/{source_bundle}_{period}/state_wind_cf/` and `data/{source_bundle}_{period}/state_solar_cf/` as Parquet |
+| State scenario metrics | State load, state wind/solar CF, net load, and renewable-equivalent CF by scenario | `state_scenario_metrics_generation.ipynb` | `wxdata state build --config configs/state/all_tell_states_2007_2023_wtk_bchrrr_nsrdb.yaml --execute` and `wxdata state build --config configs/state/all_tell_states_2000_2099_taiesm1.yaml --execute` | `data/{source_bundle}_{period}/state_scenario_metrics/` as Parquet |
 | Pooled-region scenario metrics | Copper-plate pooled load, renewable MW, net load, and renewable-equivalent CF | `pooled_region_scenario_metrics_generation.ipynb` | `wxdata pool build --config configs/pool/miso_subregion_sum_2007_2023.yaml --execute` | `data/wtk_bchrrr_nsrdb_2007_2023/pooled_scenario_metrics/` |
-| State pooled-region scenario metrics | Copper-plate pooled state load, renewable MW, net load, and renewable-equivalent CF | `state_pooled_region_scenario_metrics_generation.ipynb` | `wxdata state build --config configs/state/all_tell_states_2000_2099_taiesm1.yaml --execute` with `pool.include: true` | `data/{source_bundle}_{period}/state_pooled_scenario_metrics/` as Parquet |
+| State pooled-region scenario metrics | Copper-plate pooled state load, renewable MW, net load, and renewable-equivalent CF | `supplemental_state_notebooks/state_pooled_region_scenario_metrics_generation.ipynb` | `wxdata state build --config configs/state/all_tell_states_2000_2099_taiesm1.yaml --execute` with `pool.include: true` | `data/{source_bundle}_{period}/state_pooled_scenario_metrics/` as Parquet |
 | Stress-event catalogs | High-load, high-net-load, and low-renewable-CF stress events | `ba_stress_event_catalog.ipynb` | Notebook analysis from packaged or pooled scenario metrics | `notebook_outputs/ba_stress_event_catalog/` |
-| State stress and pooling analysis | State analogs of BA stress events, pairwise pooling, coalition paths, and seasonal pooling maps | `state_stress_event_catalog.ipynb`, `state_pairwise_pooling_heatmap.ipynb`, `state_reference_coalition_paths.ipynb`, and `state_seasonal_reference_pooling_benefit_maps.ipynb` | Notebook analysis from packaged state scenario metrics | Figure tables and plots under `notebook_outputs/` |
-| State load-growth planning | Iowa GCAM load-growth resilience and Iowa-centered state pooling benefits | `state_load_growth_resilience_planning.ipynb` and `state_load_growth_pooling_benefits.ipynb` | Notebook analysis from packaged state scenario metrics | Planning tables under `notebook_outputs/` |
+| State stress, pooling, and model comparison | CONUS-plus-DC stress-event catalogs, state pairwise pooling, and BA/state historical-vs-Sup3rCC model comparison | `state_stress_event_catalog.ipynb`, `state_pairwise_pooling_heatmap.ipynb`, and `model_comparison.ipynb` | Notebook analysis from packaged state weather, state metrics, and BA metrics; `scripts/package_state_products.py` copies exact state products | `data/{source_bundle}_{period}/state_stress_event_catalog/` plus model-comparison tables and plots under `notebook_outputs/` |
+| State load-growth planning | Iowa seasonal stress-hour evolution and added wind/solar capacity needs across nine load trajectories | `state_load_growth_resilience_planning.ipynb` | Packaged TAIESM state scenario metrics; historical validation remains in `model_comparison.ipynb` | One 270-row planning table and standalone figures under `notebook_outputs/` |
 | Pairwise pooling analysis | Ordered-pair avoided shortfall heatmaps | `pairwise_pooling_heatmap.ipynb` | Notebook analysis from packaged scenario metrics | Figure tables and plots under `notebook_outputs/` |
 | Coalition and seasonal pooling analysis | ERCOT coalition frontier and seasonal partner-benefit maps | `reference_ba_coalition_paths.ipynb` and `seasonal_reference_pooling_benefit_maps.ipynb` | Notebook analysis from packaged scenario metrics | Figure tables and plots under `notebook_outputs/` |
 
@@ -85,7 +89,7 @@ the notebook folder.
 | Notebook step | Notebook | What the notebook shows | Main handoff |
 |---|---|---|---|
 | 1 | `county_weather_point_selection.ipynb` | County population centroids and nearest HSDS grid-point selection | County-to-weather-point tables |
-| 2 | `county_hsds_download_and_ba_weather_aggregation.ipynb` | County HSDS weather staging and population-weighted BA aggregation | BA weather table |
+| 2 | `county_hsds_download_and_ba_weather_aggregation.ipynb` | County HSDS weather staging, population-weighted BA aggregation, and a compact Iowa state-weighting appendix | BA weather table and state-weather method |
 | 3 | `eia930_actuals_download.ipynb` | EIA-930 load, wind, and solar actual downloads for one BA | Raw actual load and renewable generation |
 | 4 | `tell_load_forecast_data_flow.ipynb` | One-BA TELL load forecast workflow from EIA-930 load, BA weather, and calendar predictors | BA load forecast |
 | 5 | `all_ba_2023_load_forecast_validation.ipynb` | All-BA 2023 forecast-vs-actual validation | Load validation metrics |
@@ -93,19 +97,19 @@ the notebook folder.
 | 7 | `eia860_regridding_methodology.ipynb` | EIA-860 renewable filtering, weather-grid matching, and MISO subregion mapping workbook | Regridded renewable site tables |
 | 8 | `power_curve_site_cf_validation.ipynb` | Site weather, site CF, weighted BA CF, and 2022 actual-generation validation | Weighted BA wind/solar CF |
 | 9 | `ba_scenario_metrics_generation.ipynb` | Load, wind CF, solar CF, capacity, losses, MW conversion, net load, and renewable-equivalent CF for one selected BA | BA scenario-metrics table |
-| 10 | `state_scenario_metrics_generation.ipynb` | Iowa state load scaling, state wind/solar CF, capacity scenarios, raw net load, and GCAM net load | State scenario-metrics table |
-| 11 | `pooled_region_scenario_metrics_generation.ipynb` | Pooled-region load, renewable MW, net load, renewable-equivalent CF, and pooled manifests | Pooled BA scenario-metrics table |
-| 12 | `state_pooled_region_scenario_metrics_generation.ipynb` | Pooled state load, renewable MW, net load, renewable-equivalent CF, and operational comparison | Pooled state scenario-metrics table |
-| 13 | `ba_stress_event_catalog.ipynb` | Isolated-BA and pooled-region stress-event catalogs, monthly event counts, monthly risk hours, and weather context | Stress-event catalog and figures |
-| 14 | `state_stress_event_catalog.ipynb` | State analog of the BA stress-event catalog using raw state load and net load | State stress-event catalog |
-| 15 | `pairwise_pooling_heatmap.ipynb` | Ordered BA-pair avoided shortfall energy and avoided shortfall hours | Pairwise BA pooling heatmaps |
-| 16 | `state_pairwise_pooling_heatmap.ipynb` | Ordered state-pair avoided shortfall energy and avoided shortfall hours | Pairwise state pooling heatmaps |
-| 17 | `reference_ba_coalition_paths.ipynb` | ERCOT coalition paths and best-frontier calculation | Coalition path figure |
-| 18 | `state_reference_coalition_paths.ipynb` | Iowa state coalition paths and best-frontier calculation | State coalition path figure |
-| 19 | `seasonal_reference_pooling_benefit_maps.ipynb` | Seasonal ERCOT partner-benefit maps | Seasonal BA pooling maps |
-| 20 | `state_seasonal_reference_pooling_benefit_maps.ipynb` | Seasonal Iowa partner-benefit maps | Seasonal state pooling maps |
-| 21 | `state_load_growth_resilience_planning.ipynb` | Iowa load-growth stress emergence and renewable buildout sensitivity across GCAM cases | State planning table |
-| 22 | `state_load_growth_pooling_benefits.ipynb` | Iowa-centered pooling benefits across GCAM load-growth cases | State pooling planning table |
+| 10 | `state_load_generation.ipynb` | Iowa case-study view of CONUS + DC state load construction, raw historical load, and TAIESM GCAM scaling | State load table |
+| 11 | `state_weighted_cf_generation.ipynb` | Iowa case-study view of state weighted wind and solar CF products | State wind/solar CF tables |
+| 12 | `state_scenario_metrics_generation.ipynb` | Iowa case-study view of state capacity scenarios, raw net load, and GCAM net load | State scenario-metrics table |
+| 13 | `pooled_region_scenario_metrics_generation.ipynb` | Pooled-region load, renewable MW, net load, renewable-equivalent CF, and pooled manifests | Pooled BA scenario-metrics table |
+| 14 | `model_comparison.ipynb` | BA-traceable historical-weather versus Sup3rCC comparison of Iowa components, extended events, BA/state pooling, and Iowa-neighbor support over 2007-2023 | Model-comparison diagnostics |
+| 15 | `ba_stress_event_catalog.ipynb` | Isolated-BA and pooled-region stress-event catalogs, monthly event counts, monthly risk hours, and weather context | Stress-event catalog and figures |
+| 16 | `state_stress_event_catalog.ipynb` | State analog of the BA stress-event catalog for all lower-48 states plus DC and both weather products | State stress-event catalogs packaged as exact CSVs |
+| 17 | `pairwise_pooling_heatmap.ipynb` | Ordered BA-pair avoided shortfall energy and avoided shortfall hours | Pairwise BA pooling heatmaps |
+| 18 | `state_pairwise_pooling_heatmap.ipynb` | Ordered state-pair avoided shortfall energy and avoided shortfall hours | Pairwise state pooling heatmaps |
+| 19 | `reference_ba_coalition_paths.ipynb` | ERCOT coalition paths and best-frontier calculation | Coalition path figure |
+| 20 | `state_load_growth_resilience_planning.ipynb` | Iowa seasonal stress hours followed by a 270-case added-capacity comparison using stored net load | State planning table and figures |
+| 21 | `seasonal_reference_pooling_benefit_maps.ipynb` | Seasonal ERCOT partner-benefit maps | Seasonal BA pooling maps |
+| 22 | `supplemental_state_notebooks/` | Deferred state coalition, seasonal pooling, pooled-region generation, and load-growth pooling extensions | Supplemental state analyses |
 
 ## Notebook Flow Gaps
 
@@ -254,6 +258,19 @@ Avoid generic run-settings cells. Define constants where they first become part 
 
 Prefer passing explicit metadata tables or dictionaries into notebook functions instead of deriving extra control variables from the dataset inside the function. If a script needs details such as source columns, BA type, scenario membership, risk direction, threshold settings, or capacity metadata, make those details visible in a DataFrame or dictionary first, then let the function consume that input directly. This keeps reviewer-facing code closer to the written method and avoids hidden inference scattered through helper logic.
 
+Keep publication-facing notebooks self-contained. Do not move notebook-specific
+method logic into local sidecar helper modules or scripts just to shorten the
+notebook; helper functions should live in the notebook unless they are part of
+the installed `wxdata` package or a normal third-party dependency. Prefer making
+the workflow shorter by narrowing scope, removing scaffolding, and consolidating
+repeated notebook code.
+
+Use procedural markdown in reviewer-facing analysis notebooks. Before each major
+transformation, briefly state the purpose of the step, the inputs being used,
+and the handoff it creates. A longer notebook is acceptable when the additional
+markdown makes the method easier to audit; avoid compressing the workflow into
+opaque setup or helper sections.
+
 When reviewing notebooks for cleanup, identify scaffolding aggressively but
 confirm borderline removals before deleting them. Scaffolding includes duplicate
 aliases, generic output inventories, permissive "use whatever exists" filters,
@@ -343,6 +360,16 @@ The renewable CF layer is intentionally separate from the loss layer:
 weighted BA CF CSV = reference resource availability; net-load build config =
 loss assumptions; net-load scenario output = CF after losses + MW + net load.
 
+The state notebooks mirror the BA method notebooks with only the state-specific
+construction differences separated out.
+
+| BA notebook or step | State analog |
+|---|---|
+| TELL BA load forecast and forward execution | `state_load_generation.ipynb` |
+| County-to-BA weather aggregation | Appendix C of `county_hsds_download_and_ba_weather_aggregation.ipynb` and `wxdata state weather` |
+| BA weighted-CF step in `power_curve_site_cf_validation.ipynb` | `state_weighted_cf_generation.ipynb` |
+| `ba_scenario_metrics_generation.ipynb` | `state_scenario_metrics_generation.ipynb` |
+
 1. `ba_scenario_metrics_generation.ipynb`
    Creates notebook-generated BA scenario metrics from load, wind CF, solar CF,
    loss assumptions, and EIA-860 2024 operable capacity metadata. MISO is the
@@ -352,54 +379,91 @@ loss assumptions; net-load scenario output = CF after losses + MW + net load.
    BA scenario-metrics table. A 2022 appendix keeps the MISO-specific
    EIA-930 actual load/wind/solar comparison.
 
-2. `state_scenario_metrics_generation.ipynb`
+2. `state_load_generation.ipynb`
    Mirrors the official TELL quickstarter forward-execution structure for an
    Iowa state example: BA hourly load, county service-territory mapping,
    TELL-shaped static 2020 county population, state hourly load, and GCAM-USA
-   scaling. It then extends the resulting state load into state wind/solar CF,
-   net load, and renewable scenario metrics. MISO load uses only the six MISO
+   scaling. This notebook is load-only. MISO load uses only the six MISO
    subregions, never total MISO or `MISO_SUBREGION_SUM`.
 
-3. `state_pooled_region_scenario_metrics_generation.ipynb`
-   Builds notebook-generated pooled state scenario metrics from packaged state
-   scenario metrics, using a selected state load case such as `raw`. It
-   compares against the operational `wxdata state build` pooled output when
-   that file is available.
+3. `state_weighted_cf_generation.ipynb`
+   Is the state analog of the BA weighted-CF step in
+   `power_curve_site_cf_validation.ipynb`. It reads the packaged Iowa state wind
+   and solar CF Parquets, checks source-site capacity metadata, and includes a
+   compact appendix with the site-CF H5 reconstruction equation.
 
-4. `pooled_region_scenario_metrics_generation.ipynb`
+4. `state_scenario_metrics_generation.ipynb`
+   Is the state analog of `ba_scenario_metrics_generation.ipynb`. It combines
+   packaged state load, state wind CF, state solar CF, and state capacity
+   metadata into raw and GCAM-specific net-load scenario metrics.
+
+5. `model_comparison.ipynb`
+   Compares the historical-weather WTK/BCHRRR/NSRDB products with the shared
+   2007-2023 slice of the Sup3rCC TAIESM product at both BA and state levels.
+   It first compares Iowa population-weighted temperature, raw TELL load, wind
+   CF, and all-hour solar CF, including separate seasonal-diurnal figures for
+   load, wind, and solar. Extended-event counts use the BA catalog's bridge rule
+   and a 12-hour elapsed-duration minimum, while hourly risk and shortfall
+   metrics retain every threshold crossing. The pairwise section copies the two
+   governing functions verbatim from `pairwise_pooling_heatmap.ipynb`; the diff
+   audit enforces their equality. Pairwise MISO uses `MISO_SUBREGION_SUM`, while
+   the BA event comparison uses direct `MISO`. Absolute event validation applies
+   the historical P95 to both products; pairwise ranks use each product's own
+   P95, with the historical-reference-P95 correlation retained as a sensitivity.
+   Appendix A reverses the directional calculation to treat Iowa as the
+   supporting partner for its six bordering states under each product's stored
+   fixed-total 50% wind / 50% solar scenario. Shared-scale, mean-load-normalized
+   heatmaps and an Iowa-support bar chart focus the comparison on weather-driven
+   timing without implying perfect meteorological isolation or feasible exports.
+
+6. `pooled_region_scenario_metrics_generation.ipynb`
    Builds notebook-generated pooled-region scenario metrics from packaged BA
    scenario metrics, with `MISO_SUBREGION_SUM` as the default pooled example. It
    defines the pooled members, pools load and renewable MW, and writes the
    notebook copy under the run-scoped notebook outputs folder.
 
-5. `ba_stress_event_catalog.ipynb`
+7. `ba_stress_event_catalog.ipynb`
    Builds BA stress event catalogs for high-risk load/net-load and
    low-renewable-CF periods using grouped thresholds. Figure 10 counts monthly
    events, Figure 11 reconstructs monthly raw risk hours from the catalogs, and
    an appendix links one long stress event to satellite and NARR weather
    context.
 
-6. `state_stress_event_catalog.ipynb`, `state_pairwise_pooling_heatmap.ipynb`,
-   `state_reference_coalition_paths.ipynb`, and
-   `state_seasonal_reference_pooling_benefit_maps.ipynb`
-   are raw state analogs of the BA stress and pooling notebooks. Their intended
-   method differences are limited to configuration, state input paths, state
-   output paths, region labels, and reading `load_mw__raw` /
-   `net_load_mw__raw`. `notebook_diff_audit.py` checks code-cell differences
-   against the BA notebooks.
+8. `state_stress_event_catalog.ipynb` and
+   `state_pairwise_pooling_heatmap.ipynb` are raw state analogs of the BA stress
+   and pairwise pooling notebooks. Their intended method differences are limited
+   to configuration, state input paths, state output paths, region labels, and
+   reading `load_mw__raw` / `net_load_mw__raw`. `notebook_diff_audit.py` checks
+   code-cell differences against the BA notebooks. The catalog notebook runs
+   sequentially over all lower-48 states plus DC for both packaged weather
+   products, validates complete existing catalogs before skipping them, and
+   writes a 98-row coverage report. `scripts/package_state_products.py` copies
+   the exact 98 catalog CSVs into the two source-bundle data directories and
+   updates their dataset, checksum, and validation manifests.
 
-7. `state_load_growth_resilience_planning.ipynb`
-   Uses Iowa's raw and GCAM-scaled state net-load columns to evaluate when
-   stress hours emerge in rolling 10-year windows and how much added renewable
-   capacity is needed under sliding wind/solar mixes. P95 is the default
-   threshold, with P90 and P99 kept in the threshold table.
+9. `state_load_growth_resilience_planning.ipynb`
+   separates TAIESM fixed-capacity stress evolution from load-growth planning.
+   Historical-weather validation is handled only by `model_comparison.ipynb`.
+   Part 1 reads hourly Iowa TAIESM scenario metrics and counts every hour with
+   net load at or above the pooled six-portfolio 2000-2099 P95 or renewable-
+   equivalent CF at or below 10%. It reports seasonal stress hours across five
+   planning periods for each fixed-capacity portfolio without grouping hours
+   into events. Part 2 reads the nine installed-portfolio net-load trajectories
+   directly from the scenario-metrics Parquet, keeps the 2024 portfolio in
+   place, and tests six mixes for new capacity. One visible helper searches
+   whole-GW builds from 0 through 1,000 GW and returns all 270 period, load-case,
+   and added-mix results. The notebook displays six 9-by-5 portfolio tables and
+   the same six-mix capacity comparison for all nine load scenarios. The
+   100-hour target is illustrative, not implied by P95 or a formal resource-
+   adequacy standard.
 
-8. `state_load_growth_pooling_benefits.ipynb`
-   Applies the same threshold-relative pooling setup to Iowa and selected state
-   partners across the raw and GCAM load cases. It writes Iowa-centered pooling
-   planning tables with avoided stress hours and avoided stress MWh.
+10. `supplemental_state_notebooks/`
+   Holds deferred state extensions: pooled state-region generation, Iowa
+   coalition paths, seasonal state partner maps, and Iowa load-growth pooling
+   benefits. These notebooks are useful but outside the main Iowa-first planning
+   sequence for now.
 
-9. `pairwise_pooling_heatmap.ipynb`
+11. `pairwise_pooling_heatmap.ipynb`
    Measures avoided shortfall energy and avoided shortfall hours for ordered BA
    pairs. It is the method-reference pooling notebook: a simple two-BA example
    defines the helper functions, then the notebook applies those helpers to all
@@ -407,14 +471,14 @@ loss assumptions; net-load scenario output = CF after losses + MW + net load.
    mean-load-normalized avoided-energy-shortfall heatmap for synthetic
    wind/solar portfolio scenarios.
 
-10. `reference_ba_coalition_paths.ipynb`
+12. `reference_ba_coalition_paths.ipynb`
    Measures how ERCOT's residual shortfall changes as more partner BAs are
    allowed to pool with ERCOT. It follows the same raw and mean-load-normalized
    input structure as the pairwise notebook, keeps a compact worked
    ERCOT-plus-one-partner coalition example, evaluates every ERCOT coalition,
    and builds the global-best frontier for Figure 7.
 
-11. `seasonal_reference_pooling_benefit_maps.ipynb`
+13. `seasonal_reference_pooling_benefit_maps.ipynb`
    Applies the pairwise ordered-pair helper to ERCOT and one partner BA at a
    time after filtering hours to summer or winter. It reports only the
    mean-load-normalized branch, writes the ranked seasonal partner-benefit CSVs,

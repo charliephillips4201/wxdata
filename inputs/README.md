@@ -22,8 +22,10 @@ outputs should be written under `C:/wxdata_local/wxdata`, not here.
 | `load_actuals/` | Reference actual-load inputs for validation notebooks and checks. |
 | `verification/` | Reference publication-verification outputs. This is a future rename candidate because the files are reference outputs rather than primary inputs. |
 
-## Paper Package Note
+## Notebook Companion Note
 
-The Zenodo paper package copies selected source/provenance inputs into
-`paper_data/data/source_inputs/`. The `inputs/` folder is the working repository
-area for source and reference files; it is not the final data archive.
+The GitHub notebook companion copies selected, reasonably sized
+source/provenance inputs into `paper_data/data/source_inputs/`. The `inputs/`
+folder remains the working repository area for source and reference files. The
+large curated analysis datasets are distributed through Zenodo rather than
+committed to GitHub.

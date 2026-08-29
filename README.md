@@ -148,7 +148,7 @@ in the filename source label. The `analysis_period` label is derived from
 `source_bundle`, `start_year`, and `end_year`. The `renewable_model_case` folder
 is a concise config label such as `standard_no_losses`; the exact wind CF
 dataset, solar CF dataset, and SAM JSON files are written to package manifests
-and the source inputs package. Optional `ba_losses` entries in the net-load
+and the GitHub supporting-input inventory. Optional `ba_losses` entries in the net-load
 config override the global wind/solar scalar-loss percentages for specific BAs.
 
 Hourly CSVs intentionally omit file-level and scenario-level metadata to reduce
@@ -165,6 +165,28 @@ production commands. They read generated `wxdata` outputs, show the equations
 plainly, and calculate percentiles, isolated risk, pairwise pooling, and anchor
 paths directly from hourly net-load files. Percentile thresholds are calculated
 over the full period first; annual summaries are calculated afterward.
+
+## GitHub Notebook Companion
+
+The canonical public route contains 17 editable notebooks under
+`paper_data/data_flow/`, `paper_data/validation/`, and `paper_data/analysis/`.
+GitHub also carries the small supporting inputs and metadata required by those
+notebooks. The two large hourly datasets remain in the Zenodo data release at
+[10.5281/zenodo.21844870](https://doi.org/10.5281/zenodo.21844870) and are
+extracted into the Git-ignored `paper_data/data/` directory after cloning.
+
+Start with [`paper_data/documentation/START_HERE.md`](paper_data/documentation/START_HERE.md),
+then consult the per-notebook input map in
+[`paper_data/documentation/NOTEBOOK_INPUTS.md`](paper_data/documentation/NOTEBOOK_INPUTS.md).
+Before committing notebook changes, run:
+
+```powershell
+python scripts/check_github_notebooks.py
+```
+
+After extracting both Zenodo archives, add `--require-data` to verify the full
+runnable layout. Generated notebook-output directories, HDF5 acquisition
+caches, and the extracted Zenodo data are intentionally ignored by Git.
 
 ## Paper Dataset Package
 

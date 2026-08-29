@@ -1,0 +1,18 @@
+category,release_notebook,source_notebook,role
+data_flow,county_weather_point_selection.ipynb,notebooks/county_weather_point_selection.ipynb,County population-weighted weather point selection
+data_flow,county_hsds_download_and_ba_weather_aggregation.ipynb,notebooks/county_hsds_download_and_ba_weather_aggregation.ipynb,County HSDS download and BA/state aggregation
+data_flow,tell_load_forecast_data_flow.ipynb,notebooks/tell_load_forecast_data_flow.ipynb,TELL BA load forecast procedure
+data_flow,eia860_regridding_methodology.ipynb,notebooks/eia860_regridding_methodology.ipynb,EIA-860 renewable site regridding
+data_flow,site_cf_generation_ba_weighting_validation.ipynb,notebooks/power_curve_site_cf_validation.ipynb + notebooks/state_weighted_cf_generation.ipynb,Site CF generation and BA/state weighting
+data_flow,ba_scenario_metrics_generation.ipynb,notebooks/ba_scenario_metrics_generation.ipynb + notebooks/pooled_region_scenario_metrics_generation.ipynb,BA and MISO pooled portfolio scenario metrics
+data_flow,ba_stress_event_catalog.ipynb,notebooks/ba_stress_event_catalog.ipynb,BA and pooled-region stress-event catalogs
+data_flow,state_load_generation.ipynb,notebooks/state_load_generation.ipynb,Iowa state load and GCAM scaling
+validation,all_ba_2023_load_forecast_validation.ipynb,notebooks/all_ba_2023_load_forecast_validation.ipynb,All-BA load validation
+validation,miso_subregion_load_forecast_validation.ipynb,notebooks/miso_subregion_load_forecast_validation.ipynb,MISO subregion load validation
+validation,miso_wind_solar_load_validation.ipynb,src/wxdata/publication_verification.py + notebooks/power_curve_site_cf_validation.ipynb,MISO wind solar and load loss-sensitivity validation
+validation,state_historical_taiesm_validation.ipynb,notebooks/model_comparison.ipynb,Iowa historical/TAIESM validation
+analysis,miso_load_duration_curve.ipynb,src/wxdata/publication_verification.py,MISO 2023 load-duration curve
+analysis,pairwise_pooling_heatmap.ipynb,notebooks/pairwise_pooling_heatmap.ipynb,Figures 5 and 6
+analysis,ba_state_figure_10_11.ipynb,notebooks/ba_stress_event_catalog.ipynb + notebooks/state_stress_event_catalog.ipynb,Combined BA/state Figures 10 and 11
+analysis,plot_satellite_and_reanalysis.ipynb,notebooks/plot_satellite_and_reanalysis.ipynb,February 2021 weather context
+analysis,state_seasonal_risk_hours.ipynb,notebooks/state_load_growth_resilience_planning.ipynb,Iowa seasonal risk hours

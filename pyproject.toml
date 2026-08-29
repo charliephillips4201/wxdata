@@ -28,6 +28,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest", "ruff"]
+notebooks = ["jupyterlab", "ipykernel"]
 
 [project.scripts]
 wxdata = "wxdata.cli:main"
